@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-30T16:04:34-08:00",
- "generatedAtLabel": "Mon Nov 30, 2026 4:04 PM PT",
+ "generatedAt": "2026-12-01T09:54:16-08:00",
+ "generatedAtLabel": "Tue Dec 1, 2026 9:54 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 46,
+ "rawRows": 45,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -38,19 +38,18 @@
  "posts": [
   {
    "client": "SactoMoFo",
-   "datetime": "2026-11-30T17:30",
-   "date": "2026-11-30",
-   "time": "5:30 PM",
+   "datetime": "2026-12-01T10:15",
+   "date": "2026-12-01",
+   "time": "10:15 AM",
    "platforms": [
-    "FB",
-    "IG"
+    "GBP"
    ],
    "video": false,
-   "caption": "Food trucks make any gathering better. Great food, happy guests and less stress for you.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449755531-ZrYEo37yzI.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
+   "caption": "Planning a January company kickoff or all-hands meeting in Sacramento? Food truck catering brings a hot, made-to-order lunch to your team, and one truck typically serves 60 to 80 guests per hour. Book 3 to 4 weeks ahead for more truck and menu options. Our new blog covers timing, truck count, and planning for winter weather.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1796056825101-VUMpBEYB5.jpg",
+   "images": 1,
+   "kind": "single",
+   "rows": 1
   },
   {
    "client": "RHR",
@@ -147,7 +146,7 @@
    ],
    "video": false,
    "caption": "This kitchen is all about contrast. Cream cabinets, black marble, and glass globe pendants over the island.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578016386-a5qXeqzKy.jpg",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578023835-3WSrdwUcc.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 4
@@ -232,7 +231,7 @@
    ],
    "video": false,
    "caption": "Soft blue-gray cabinets, gold fixtures, and a makeup vanity with a little stool in the middle. The details are what make this bathroom.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578041313-PyIqczRZA.jpg",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578033862-oi7jrG5xt.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 5

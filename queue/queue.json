@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-29T16:02:13-08:00",
- "generatedAtLabel": "Sun Nov 29, 2026 4:02 PM PT",
+ "generatedAt": "2026-11-30T16:04:34-08:00",
+ "generatedAtLabel": "Mon Nov 30, 2026 4:04 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 49,
+ "rawRows": 46,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,9 +17,9 @@
    "furthest": "2026-12-09"
   },
   "East Lawn": {
-   "total": 7,
+   "total": 6,
    "video": 0,
-   "nonvideo": 7,
+   "nonvideo": 6,
    "furthest": "2026-12-18"
   },
   "RHR": {
@@ -36,23 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-11-30T13:00",
-   "date": "2026-11-30",
-   "time": "1:00 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP Elk Grove"
-   ],
-   "video": false,
-   "caption": "East Lawn Elk Grove Memorial Park stretches across more than 100 acres of open lawns and quiet grounds.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800505824-eZWPZFnU1.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 3
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-11-30T17:30",
@@ -164,7 +147,7 @@
    ],
    "video": false,
    "caption": "This kitchen is all about contrast. Cream cabinets, black marble, and glass globe pendants over the island.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578023835-3WSrdwUcc.jpg",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578016386-a5qXeqzKy.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 4
@@ -249,7 +232,7 @@
    ],
    "video": false,
    "caption": "Soft blue-gray cabinets, gold fixtures, and a makeup vanity with a little stool in the middle. The details are what make this bathroom.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578033862-oi7jrG5xt.jpg",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578041313-PyIqczRZA.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 5

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-01T15:59:24-08:00",
- "generatedAtLabel": "Tue Dec 1, 2026 3:59 PM PT",
+ "generatedAt": "2026-12-01T21:47:05-08:00",
+ "generatedAtLabel": "Tue Dec 1, 2026 9:47 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 44,
+ "rawRows": 56,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,10 +17,10 @@
    "furthest": "2026-12-09"
   },
   "East Lawn": {
-   "total": 6,
-   "video": 0,
+   "total": 9,
+   "video": 3,
    "nonvideo": 6,
-   "furthest": "2026-12-18"
+   "furthest": "2026-12-26"
   },
   "RHR": {
    "total": 4,
@@ -29,13 +29,45 @@
    "furthest": "2026-12-09"
   },
   "SactoMoFo": {
-   "total": 2,
-   "video": 0,
+   "total": 5,
+   "video": 3,
    "nonvideo": 2,
-   "furthest": "2026-12-06"
+   "furthest": "2026-12-14"
   }
  },
  "posts": [
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-02T10:00",
+   "date": "2026-12-02",
+   "time": "10:00 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Join us for a peaceful evening of reflection at East Lawn's Luminary Remembrance Program.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/b122a4ab-68e2-487e-b8ba-ee3a0ca9ab16.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-02T11:30",
+   "date": "2026-12-02",
+   "time": "11:30 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "There is nothing quite like walking up to a food truck window and getting a hot, fresh plate handed straight to you. From crispy fried chicken and wood-fired pizza to loaded fries and burgers, SactoMoFo brings Sacramento's favorite mobile kitchens right to your guests.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1796189432731-A7O4TKAuQo.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
   {
    "client": "RHR",
    "datetime": "2026-12-02T12:30",
@@ -67,39 +99,6 @@
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/6533348d-3144-4343-abcd-7a60a16e78b8.jpeg",
    "images": 0,
    "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-03T11:00",
-   "date": "2026-12-03",
-   "time": "11:00 AM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP Sierra Hills"
-   ],
-   "video": false,
-   "caption": "At East Lawn Sierra Hills, on Greenback and I-80, memorials sit among rolling hills with the foothills beyond.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800523433-aMl23hgP0.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 3
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-03T12:30",
-   "date": "2026-12-03",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Hungry crowds and happy faces. Food trucks bring the kind of food people talk about long after the event is over.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449774418-ZEUfFI410.jpg",
-   "images": 4,
-   "kind": "carousel",
    "rows": 2
   },
   {
@@ -138,20 +137,36 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-06T10:00",
-   "date": "2026-12-06",
-   "time": "10:00 AM",
+   "datetime": "2026-12-05T11:00",
+   "date": "2026-12-05",
+   "time": "11:00 AM",
    "platforms": [
     "FB",
     "IG",
-    "GBP South Sac"
+    "GBP Sierra Hills"
    ],
    "video": false,
-   "caption": "East Lawn South Sacramento welcomes families of all faiths, and often serves veterans as well.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800529017-O_zj3fwyA.webp",
+   "caption": "At East Lawn Sierra Hills, on Greenback and I-80, memorials sit among rolling hills with the foothills beyond.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800523433-aMl23hgP0.webp",
    "images": 3,
    "kind": "carousel",
    "rows": 3
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-05T12:30",
+   "date": "2026-12-05",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Hungry crowds and happy faces. Food trucks bring the kind of food people talk about long after the event is over.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449774418-ZEUfFI410.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
   },
   {
    "client": "Bella Bru",
@@ -171,22 +186,6 @@
    "rows": 3
   },
   {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-06T11:30",
-   "date": "2026-12-06",
-   "time": "11:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Great events start with great food, and there is something for every guest to enjoy.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449793686-GCDmWffpd.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
-  {
    "client": "RHR",
    "datetime": "2026-12-06T12:30",
    "date": "2026-12-06",
@@ -202,6 +201,38 @@
    "images": 0,
    "kind": "video",
    "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-08T16:30",
+   "date": "2026-12-08",
+   "time": "4:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Late autumn sunlight brings a quiet warmth to the lawns and mature trees at East Lawn Sierra Hills. Beneath the turning leaves and open blue skies, the grounds offer a peaceful place to pause, reflect, and remember.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/4813d263-3052-4312-a2bf-da57b67b7bd2.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-08T17:30",
+   "date": "2026-12-08",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Food truck catering is not just about lunch and dinner. Iced coffee, blended drinks, churro desserts, and specialty beverages give guests something fun to grab at any hour of your event.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/b3d747e3-d0c4-48d6-9ab8-340fc53bfa80.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
   },
   {
    "client": "RHR",
@@ -240,8 +271,73 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-09T13:00",
-   "date": "2026-12-09",
+   "datetime": "2026-12-11T10:00",
+   "date": "2026-12-11",
+   "time": "10:00 AM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP South Sac"
+   ],
+   "video": false,
+   "caption": "East Lawn South Sacramento welcomes families of all faiths, and often serves veterans as well.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800529017-O_zj3fwyA.webp",
+   "images": 3,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-11T11:30",
+   "date": "2026-12-11",
+   "time": "11:30 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Great events start with great food, and there is something for every guest to enjoy.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449793686-GCDmWffpd.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-14T09:00",
+   "date": "2026-12-14",
+   "time": "9:00 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "From sunny park gatherings to busy job-site crew lunches, food trucks turn any crowd into a real event. Street tacos, banh mi, loaded fries, burgers, and more - all served fast and fresh so everyone gets what they want.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/828d7ff9-3855-42de-8c9b-78ff8b5b6074.jpeg",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-14T12:30",
+   "date": "2026-12-14",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Shaded walkways, tall pines, and open green lawns give East Lawn East Sacramento a timeless sense of calm. Every corner of the historic grounds reflects generations of care for the families who gather here.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1796189158297-T-0ZSXhHI.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-17T13:00",
+   "date": "2026-12-17",
    "time": "1:00 PM",
    "platforms": [
     "FB",
@@ -256,8 +352,8 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-12T17:00",
-   "date": "2026-12-12",
+   "datetime": "2026-12-20T17:00",
+   "date": "2026-12-20",
    "time": "5:00 PM",
    "platforms": [
     "FB",
@@ -273,8 +369,8 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-15T10:00",
-   "date": "2026-12-15",
+   "datetime": "2026-12-23T10:00",
+   "date": "2026-12-23",
    "time": "10:00 AM",
    "platforms": [
     "FB",
@@ -289,8 +385,8 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-18T13:00",
-   "date": "2026-12-18",
+   "datetime": "2026-12-26T13:00",
+   "date": "2026-12-26",
    "time": "1:00 PM",
    "platforms": [
     "FB",

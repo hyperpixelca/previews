@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T07:04:10-08:00",
- "generatedAtLabel": "Wed Dec 2, 2026 7:04 AM PT",
+ "generatedAt": "2026-12-02T07:08:58-08:00",
+ "generatedAtLabel": "Wed Dec 2, 2026 7:08 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 56,
+ "rawRows": 55,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -107,7 +107,6 @@
    "date": "2026-12-04",
    "time": "8:30 AM",
    "platforms": [
-    "FB",
     "IG"
    ],
    "video": true,
@@ -115,7 +114,7 @@
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/9ce844e4-03c5-4191-abfb-338c39e429bb.jpeg",
    "images": 0,
    "kind": "video",
-   "rows": 2
+   "rows": 1
   },
   {
    "client": "RHR",

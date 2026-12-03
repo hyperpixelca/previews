@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T07:08:58-08:00",
- "generatedAtLabel": "Wed Dec 2, 2026 7:08 AM PT",
+ "generatedAt": "2026-12-02T16:01:43-08:00",
+ "generatedAtLabel": "Wed Dec 2, 2026 4:01 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 55,
+ "rawRows": 49,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,74 +17,25 @@
    "furthest": "2026-12-09"
   },
   "East Lawn": {
-   "total": 9,
-   "video": 3,
+   "total": 8,
+   "video": 2,
    "nonvideo": 6,
    "furthest": "2026-12-26"
   },
   "RHR": {
-   "total": 4,
-   "video": 2,
+   "total": 3,
+   "video": 1,
    "nonvideo": 2,
    "furthest": "2026-12-09"
   },
   "SactoMoFo": {
-   "total": 5,
-   "video": 3,
+   "total": 4,
+   "video": 2,
    "nonvideo": 2,
    "furthest": "2026-12-14"
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-02T10:00",
-   "date": "2026-12-02",
-   "time": "10:00 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Join us for a peaceful evening of reflection at East Lawn's Luminary Remembrance Program.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/b122a4ab-68e2-487e-b8ba-ee3a0ca9ab16.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-02T11:30",
-   "date": "2026-12-02",
-   "time": "11:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "There is nothing quite like walking up to a food truck window and getting a hot, fresh plate handed straight to you. From crispy fried chicken and wood-fired pizza to loaded fries and burgers, SactoMoFo brings Sacramento's favorite mobile kitchens right to your guests.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1796189432731-A7O4TKAuQo.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "RHR",
-   "datetime": "2026-12-02T12:30",
-   "date": "2026-12-02",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "LinkedIn"
-   ],
-   "video": true,
-   "caption": "We're back out in Fair Oaks, and this whole-home remodel is really opening up.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e597cc99-b37e-4d65-b1f8-b7539af94c58.jpeg",
-   "images": 0,
-   "kind": "video",
-   "rows": 3
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-02T17:30",
@@ -107,6 +58,7 @@
    "date": "2026-12-04",
    "time": "8:30 AM",
    "platforms": [
+    "FB",
     "IG"
    ],
    "video": true,
@@ -114,7 +66,7 @@
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/9ce844e4-03c5-4191-abfb-338c39e429bb.jpeg",
    "images": 0,
    "kind": "video",
-   "rows": 1
+   "rows": 2
   },
   {
    "client": "RHR",

@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cultivation Salon | Hair Salon in Midtown Sacramento (REVIEW preview)</title>
+  <meta name="description" content="Cultivation Salon in Midtown Sacramento. Lived-in color, dimensional blondes, balayage, curly cuts and personalized haircuts by 16 independent stylists.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sand: #F6EEE7;
+      --sand-deep: #EFE1D4;
+      --ink: #2B211C;
+      --ink-soft: #5A4A40;
+      --muted: #6E5F55;
+      --ochre: #8E5E01;
+      --ochre-hover: #6F4900;
+      --gold: #F2C46B;
+      --white: #FFFFFF;
+      --radius: 18px;
+      --shadow: 0 12px 32px rgba(43, 33, 28, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--sand);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    /* Review banner */
+    .rv {
+      background: var(--ink);
+      color: var(--sand);
+      font-size: 12px;
+      text-align: center;
+      padding: 9px 16px;
+      letter-spacing: .01em;
+    }
+    .rv b { color: var(--gold); }
+    .rv a { color: var(--gold); text-decoration: underline; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 238, 231, .94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(43, 33, 28, .08);
+    }
+    .nav-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-name {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 600;
+      font-size: 23px;
+      letter-spacing: -.01em;
+      color: var(--ink);
+    }
+    .brand-loc {
+      font-size: 10.5px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+    .nav-links a {
+      text-decoration: none;
+      transition: color .15s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ochre);
+      color: var(--white) !important;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background .15s, transform .15s;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--ochre-hover); transform: translateY(-1px); }
+    .burger {
+      display: none;
+      background: transparent;
+      border: 1.5px solid rgba(43,33,28,.25);
+      border-radius: 10px;
+      padding: 8px 11px;
+      color: var(--ink);
+      font: 600 13px Inter, sans-serif;
+      cursor: pointer;
+    }
+    .mob-drawer {
+      display: none;
+      background: var(--sand);
+      border-bottom: 1px solid rgba(43,33,28,.1);
+      padding: 16px 22px 22px;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .mob-drawer.open { display: flex; }
+    .mob-drawer a { text-decoration: none; font-weight: 500; font-size: 16px; }
+
+    /* Shared layout */
+    .wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--ochre);
+    }
+    h1, h2, h3 {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      margin: 0;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--ochre);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      transition: background .15s, transform .15s;
+    }
+    .btn-primary:hover { background: var(--ochre-hover); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid rgba(43,33,28,.35);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      transition: border-color .15s, background .15s;
+    }
+    .btn-outline:hover { border-color: var(--ink); background: rgba(43,33,28,.05); }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 72px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(42px, 5.2vw, 66px);
+      line-height: 1.05;
+      margin: 14px 0 20px;
+      color: var(--ink);
+    }
+    .hero h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--ochre);
+    }
+    .hero-lead {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--ink-soft);
+      max-width: 520px;
+      margin: 0 0 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(43,33,28,.12);
+    }
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .trust-val {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .trust-stars { color: var(--ochre); font-size: 15px; letter-spacing: 1px; margin-right: 4px; }
+    .trust-lbl { font-size: 12.5px; color: var(--muted); }
+
+    .hero-media {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 18px;
+      align-items: end;
+    }
+    .hero-main-img {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 22px 48px rgba(43,33,28,.14);
+      aspect-ratio: 4 / 5;
+    }
+    .hero-main-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+    .hero-side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .hero-sub-img {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3;
+    }
+    .hero-sub-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-badge-card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .hero-badge-card .eyebrow { font-size: 10.5px; margin-bottom: 6px; }
+    .hero-badge-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    /* Section headers */
+    .sec { padding: 76px 0; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .sec-head h2 {
+      font-size: clamp(32px, 4vw, 46px);
+      line-height: 1.1;
+      margin-top: 8px;
+    }
+    .sec-head p {
+      max-width: 480px;
+      color: var(--ink-soft);
+      margin: 0;
+      font-size: 16px;
+    }
+
+    /* Services grid */
+    .services-sec { background: var(--white); }
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .svc-card {
+      background: var(--sand);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s, box-shadow .18s;
+    }
+    .svc-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .svc-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .svc-body {
+      padding: 20px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .svc-body h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+    .svc-body p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 0 0 16px;
+      line-height: 1.5;
+    }
+    .svc-link {
+      margin-top: auto;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ochre);
+    }
+
+    /* Find Your Stylist dark showcase */
+    .stylist-sec {
+      background: var(--ink);
+      color: var(--sand);
+    }
+    .stylist-sec .eyebrow { color: var(--gold); }
+    .stylist-sec .sec-head p { color: rgba(246,238,231,.78); }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .pill-row a {
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--sand);
+      border: 1px solid rgba(246,238,231,.28);
+      padding: 9px 18px;
+      border-radius: 999px;
+      transition: background .15s, border-color .15s;
+    }
+    .pill-row a:hover {
+      background: var(--ochre);
+      border-color: var(--ochre);
+    }
+    .st-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .st-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(246,238,231,.12);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .st-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .st-body {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .st-body h3 {
+      font-size: 22px;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .st-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .st-tags span {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(242,196,107,.16);
+      color: var(--gold);
+    }
+    .st-btn {
+      margin-top: auto;
+      display: block;
+      text-align: center;
+      background: var(--ochre);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 11px;
+      border-radius: 10px;
+    }
+    .st-btn:hover { background: var(--ochre-hover); }
+    .st-footer {
+      text-align: center;
+      margin-top: 38px;
+    }
+    .st-footer .btn-primary {
+      background: var(--gold);
+      color: var(--ink);
+    }
+    .st-footer .btn-primary:hover { background: #e8b352; }
+
+    /* Reviews */
+    .rev-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .rev-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 30px 32px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .rev-stars {
+      color: var(--ochre);
+      font-size: 16px;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+    .rev-quote {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 19px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0 0 20px;
+      font-weight: 400;
+    }
+    .rev-meta {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding-top: 14px;
+      border-top: 1px solid rgba(43,33,28,.08);
+    }
+    .rev-stylist {
+      font-weight: 600;
+      color: var(--ochre);
+    }
+
+    /* Vibe gallery + Join our team */
+    .vibe-sec { background: var(--sand-deep); }
+    .gallery-strip {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .gallery-strip img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+    .team-banner {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 40px 44px;
+      display: grid;
+      grid-template-columns: 1.4fr auto;
+      gap: 32px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    .team-banner h3 {
+      font-size: clamp(26px, 3vw, 34px);
+      margin: 8px 0 10px;
+    }
+    .team-banner p {
+      margin: 0;
+      color: var(--ink-soft);
+      max-width: 640px;
+      font-size: 15.5px;
+    }
+
+    /* Visit / Footer */
+    .visit-sec { background: var(--sand); }
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .visit-box {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: var(--shadow);
+    }
+    .visit-list {
+      list-style: none;
+      padding: 0;
+      margin: 22px 0 28px;
+      display: grid;
+      gap: 14px;
+    }
+    .visit-list li {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .visit-k {
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      font-weight: 600;
+    }
+    .visit-v {
+      font-size: 16.5px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .visit-img {
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3;
+    }
+    .visit-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    .notes {
+      max-width: 1256px;
+      margin: 0 auto 48px;
+      padding: 18px 24px;
+      border: 1.5px dashed #B3261E;
+      border-radius: 14px;
+      font-size: 13px;
+      line-height: 1.55;
+      background: var(--white);
+      color: var(--ink-soft);
+    }
+    .notes h4 { margin: 0 0 6px; color: var(--ink); font-family: Inter, sans-serif; font-size: 13.5px; }
+
+    footer {
+      background: var(--ink);
+      color: rgba(246,238,231,.75);
+      padding: 36px 0;
+      font-size: 13.5px;
+    }
+    .foot-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .foot-links a { text-decoration: none; color: rgba(246,238,231,.82); }
+    .foot-links a:hover { color: var(--gold); }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .svc-grid, .st-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-strip { grid-template-columns: repeat(2, 1fr); }
+      .visit-grid { grid-template-columns: 1fr; }
+      .team-banner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .nav-inner { padding: 12px 18px; }
+      .nav-links { display: none; }
+      .burger { display: inline-flex; }
+      .wrap { padding: 0 18px; }
+      .hero { padding: 28px 0 48px; }
+      .hero-media { grid-template-columns: 1fr; }
+      .hero-side-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .hero-badge-card { padding: 14px; }
+      .sec { padding: 52px 0; }
+      .svc-grid, .st-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .svc-body, .st-body { padding: 14px; }
+      .svc-body h3, .st-body h3 { font-size: 18px; }
+      .rev-grid { grid-template-columns: 1fr; }
+      .rev-card { padding: 22px; }
+      .rev-quote { font-size: 17px; }
+      .gallery-strip { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .gallery-strip img { height: 180px; }
+      .team-banner { padding: 26px 22px; }
+      .visit-box { padding: 26px 22px; }
+      .notes { margin: 0 18px 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="rv">
+    <b>Hyper Pixel REVIEW preview</b> - New homepage concept for Cultivation Salon. All photos and client quotes are from their current site. <a href="find-your-stylist.html">Open Find Your Stylist demo</a>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-name">Cultivation Salon</span>
+        <span class="brand-loc">Midtown Sacramento</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="find-your-stylist.html">Find Your Stylist</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#join">Join Our Team</a>
+        <a href="#visit">Visit Us</a>
+        <a class="nav-cta" href="find-your-stylist.html">Book Now</a>
+      </nav>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobDrawer" id="burgerBtn">Menu</button>
+    </div>
+    <nav class="mob-drawer" id="mobDrawer" aria-label="Mobile navigation">
+      <a href="#services">Services</a>
+      <a href="find-your-stylist.html">Find Your Stylist</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#join">Join Our Team</a>
+      <a href="#visit">Visit Us</a>
+      <a class="nav-cta" href="find-your-stylist.html">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Midtown Sacramento · 2512 J Street</div>
+            <h1>Where <em>good hair days</em> begin.</h1>
+            <p class="hero-lead">Lived-in color, dimensional blondes, balayage, curly cuts, and personalized haircuts by 16 independent stylists in a warm, welcoming Midtown space.</p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="find-your-stylist.html">Find Your Stylist</a>
+              <a class="btn-outline" href="tel:9169060249">Call (916) 906-0249</a>
+            </div>
+            <div class="trust-row">
+              <div class="trust-item">
+                <span class="trust-val"><span class="trust-stars" aria-hidden="true">★★★★★</span>4.6</span>
+                <span class="trust-lbl">96 Google reviews</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-val">16 Stylists</span>
+                <span class="trust-lbl">Direct one-tap booking</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-val">Midtown</span>
+                <span class="trust-lbl">2512 J Street, Sacramento</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-main-img">
+              <img src="img/home/01_hero_oval.webp" alt="Stylist finishing a fresh textured haircut at Cultivation Salon in Midtown Sacramento">
+            </div>
+            <div class="hero-side-stack">
+              <div class="hero-sub-img">
+                <img src="img/home/13_DSCF3311.webp" alt="Inside Cultivation Salon in Midtown Sacramento with natural light and plants">
+              </div>
+              <div class="hero-badge-card">
+                <div class="eyebrow">New to Cultivation?</div>
+                <p>Filter our 16 stylists by specialty and book straight into their calendar in one tap.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="sec services-sec" id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">What We Do Best</div>
+            <h2>Crafted for your hair, your texture, your pace.</h2>
+          </div>
+          <p>Each specialty will link to its own service page with real starting prices, FAQs, and before-and-after galleries so Sacramento clients find you on Google and AI search.</p>
+        </div>
+
+        <div class="svc-grid">
+          <a class="svc-card" href="find-your-stylist.html">
+            <img src="img/home/12_IMG3839.webp" alt="Lived-in balayage waves by Cultivation Salon">
+            <div class="svc-body">
+              <h3>Lived-In Color &amp; Balayage</h3>
+              <p>Soft, seamless dimension designed to grow out gracefully between appointments.</p>
+              <span class="svc-link">See color specialists &rarr;</span>
+            </div>
+          </a>
+
+          <a class="svc-card" href="find-your-stylist.html">
+            <img src="img/home/10_IMG6340.webp" alt="Dimensional blonde bob by Cultivation Salon">
+            <div class="svc-body">
+              <h3>Dimensional Blondes</h3>
+              <p>Custom foil work, toning, and bond-safe lightening that keeps hair bright and healthy.</p>
+              <span class="svc-link">See blonde specialists &rarr;</span>
+            </div>
+          </a>
+
+          <a class="svc-card" href="find-your-stylist.html">
+            <img src="img/home/11_IMG5550.webp" alt="Personalized layered haircut at Cultivation Salon">
+            <div class="svc-body">
+              <h3>Personalized Haircuts</h3>
+              <p>Precision, textured, and curly cuts tailored to how you actually style your hair at home.</p>
+              <span class="svc-link">See cut specialists &rarr;</span>
+            </div>
+          </a>
+
+          <a class="svc-card" href="find-your-stylist.html">
+            <img src="img/home/03_IMG6047.webp" alt="Rich copper color and gloss by Cultivation Salon">
+            <div class="svc-body">
+              <h3>Rich Color, Copper &amp; Gloss</h3>
+              <p>Vibrant coppers, deep brunettes, gray blending, and shine-boosting gloss refreshes.</p>
+              <span class="svc-link">Find your match &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Find Your Stylist Preview -->
+    <section class="sec stylist-sec" id="stylists">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">16 Independent Stylists</div>
+            <h2>Find the right stylist in seconds.</h2>
+          </div>
+          <p>No more dead links or guessing who specializes in what. Filter by service and book directly with your stylist.</p>
+        </div>
+
+        <div class="pill-row">
+          <a href="find-your-stylist.html">Balayage</a>
+          <a href="find-your-stylist.html">Dimensional Blondes</a>
+          <a href="find-your-stylist.html">Lived-In Color</a>
+          <a href="find-your-stylist.html">Curly Cuts</a>
+          <a href="find-your-stylist.html">Color Correction</a>
+          <a href="find-your-stylist.html">Extensions</a>
+        </div>
+
+        <div class="st-grid">
+          <article class="st-card">
+            <img src="img/cultivation-salon-stylist-krysten-c.webp" alt="Krysten C., stylist at Cultivation Salon">
+            <div class="st-body">
+              <h3>Krysten C.</h3>
+              <div class="st-tags"><span>Balayage</span><span>Highlights</span></div>
+              <a class="st-btn" href="find-your-stylist.html">View &amp; Book</a>
+            </div>
+          </article>
+
+          <article class="st-card">
+            <img src="img/cultivation-salon-stylist-asra-m.webp" alt="Asra M., stylist at Cultivation Salon">
+            <div class="st-body">
+              <h3>Asra M.</h3>
+              <div class="st-tags"><span>Wavy &amp; Textured Cuts</span><span>Natural Styling</span></div>
+              <a class="st-btn" href="find-your-stylist.html">View &amp; Book</a>
+            </div>
+          </article>
+
+          <article class="st-card">
+            <img src="img/cultivation-salon-stylist-victoria-k.webp" alt="Victoria K., stylist at Cultivation Salon">
+            <div class="st-body">
+              <h3>Victoria K.</h3>
+              <div class="st-tags"><span>Precision Cuts</span><span>Healthy Hair</span></div>
+              <a class="st-btn" href="find-your-stylist.html">View &amp; Book</a>
+            </div>
+          </article>
+
+          <article class="st-card">
+            <img src="img/cultivation-salon-stylist-sierra-b.webp" alt="Sierra B., stylist at Cultivation Salon">
+            <div class="st-body">
+              <h3>Sierra B.</h3>
+              <div class="st-tags"><span>Lived-In Color</span><span>Cuts</span></div>
+              <a class="st-btn" href="find-your-stylist.html">View &amp; Book</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="st-footer">
+          <a class="btn-primary" href="find-your-stylist.html">Browse All 16 Stylists &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="sec" id="reviews">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">4.6 Stars · 96 Reviews</div>
+            <h2>Loved by Sacramento clients.</h2>
+          </div>
+          <p>Real client reviews from Cultivation Salon's community, highlighting individual stylists so new guests book with confidence.</p>
+        </div>
+
+        <div class="rev-grid">
+          <article class="rev-card">
+            <div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="rev-quote">"Asra was fantastic, I got a haircut and she listened to my concerns and did not try to sway me in any crazy direction. I have thick wavy hair and loved that she styled me with my natural waves before I left. I will definitely be back!"</p>
+            <div class="rev-meta"><span>Verified Salon Client</span><span class="rev-stylist">Stylist: Asra</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="rev-quote">"Krysten is amazing! She is so talented with color, especially highlights and balayage. She really knows how to create beautiful, natural-looking dimension. I highly recommend her if you're looking for a great colorist in Sacramento!"</p>
+            <div class="rev-meta"><span>Verified Salon Client</span><span class="rev-stylist">Stylist: Krysten</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="rev-quote">"I have gotten my hair done by Victoria many times and always love it and leave so happy! I don't trust anyone else but her. My hair feels so healthy and I always get what I want."</p>
+            <div class="rev-meta"><span>Verified Salon Client</span><span class="rev-stylist">Stylist: Victoria</span></div>
+          </article>
+
+          <article class="rev-card">
+            <div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="rev-quote">"Been going here for about four years now, Sierra is amazing and always does an excellent job! The atmosphere is chill and I always leave with my hair looking happier and healthier!"</p>
+            <div class="rev-meta"><span>Verified Salon Client</span><span class="rev-stylist">Stylist: Sierra</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vibe + Join Our Team -->
+    <section class="sec vibe-sec" id="join">
+      <div class="wrap">
+        <div class="gallery-strip">
+          <img src="img/home/04_DSCF3557.webp" alt="Relaxing hair wash at Cultivation Salon">
+          <img src="img/home/07_CAC5A.webp" alt="Soft blonde dimension by Cultivation Salon">
+          <img src="img/home/08_DSC1394.webp" alt="Warm brunette layers by Cultivation Salon">
+          <img src="img/home/09_4F137.webp" alt="Glossy brunette waves by Cultivation Salon">
+        </div>
+
+        <div class="team-banner">
+          <div>
+            <div class="eyebrow">For Independent Stylists</div>
+            <h3>Looking for a creative home in Midtown?</h3>
+            <p>We offer chair rentals in a bright, supportive J Street salon with great energy and zero drama. Reach out to tour the space, talk chair options, and meet the team.</p>
+          </div>
+          <div>
+            <a class="btn-primary" href="mailto:cultivationhair@gmail.com?subject=Chair%20Rental%20Inquiry">Inquire About a Chair</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Us -->
+    <section class="sec visit-sec" id="visit">
+      <div class="wrap">
+        <div class="visit-grid">
+          <div class="visit-box">
+            <div class="eyebrow">Come Hang Out</div>
+            <h2 style="font-size:clamp(30px,3.6vw,42px);margin-top:8px;">In the heart of Midtown Sacramento.</h2>
+            <ul class="visit-list">
+              <li>
+                <span class="visit-k">Address</span>
+                <span class="visit-v">2512 J Street, Sacramento, CA 95816</span>
+              </li>
+              <li>
+                <span class="visit-k">Phone</span>
+                <a class="visit-v" href="tel:9169060249">(916) 906-0249</a>
+              </li>
+              <li>
+                <span class="visit-k">Email</span>
+                <a class="visit-v" href="mailto:cultivationhair@gmail.com">cultivationhair@gmail.com</a>
+              </li>
+              <li>
+                <span class="visit-k">Instagram</span>
+                <a class="visit-v" href="https://www.instagram.com/cultivationhair/" target="_blank" rel="noopener">@cultivationhair</a>
+              </li>
+            </ul>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="btn-primary" href="find-your-stylist.html">Book an Appointment</a>
+              <a class="btn-outline" href="https://maps.google.com/?q=2512+J+Street+Sacramento+CA+95816" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+          </div>
+
+          <div class="visit-img">
+            <img src="img/home/13_DSCF3311.webp" alt="Cultivation Salon interior on J Street in Midtown Sacramento">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="notes">
+      <h4>Hyper Pixel review notes (remove before launch)</h4>
+      Every photo, client review, address, phone number, and email on this preview comes directly from Cultivation Salon's live site. Stylist specialty tags shown in the 4-card preview are placeholders until each stylist confirms their top specialties and working booking links. Hours will be added to the Visit Us card once Cultivation confirms Sunday hours (Google vs. Apple Maps mismatch).
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <div><strong>Cultivation Salon</strong> · 2512 J Street, Midtown Sacramento</div>
+      <div class="foot-links">
+        <a href="#services">Services</a>
+        <a href="find-your-stylist.html">Find Your Stylist</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#join">Join Our Team</a>
+        <a href="tel:9169060249">(916) 906-0249</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var b = document.getElementById('burgerBtn'), d = document.getElementById('mobDrawer');
+      if (!b || !d) return;
+      b.addEventListener('click', function(){
+        var open = d.classList.toggle('open');
+        b.setAttribute('aria-expanded', open ? 'true' : 'false');
+        b.textContent = open ? 'Close' : 'Menu';
+      });
+      d.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          d.classList.remove('open');
+          b.setAttribute('aria-expanded', 'false');
+          b.textContent = 'Menu';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

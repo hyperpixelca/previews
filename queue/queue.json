@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T16:01:43-08:00",
- "generatedAtLabel": "Wed Dec 2, 2026 4:01 PM PT",
+ "generatedAt": "2026-12-03T07:01:46-08:00",
+ "generatedAtLabel": "Thu Dec 3, 2026 7:01 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 49,
+ "rawRows": 47,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,8 +11,8 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 4,
-   "video": 2,
+   "total": 3,
+   "video": 1,
    "nonvideo": 2,
    "furthest": "2026-12-09"
   },
@@ -36,22 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-02T17:30",
-   "date": "2026-12-02",
-   "time": "5:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Come for the drinks, take home a pie.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/6533348d-3144-4343-abcd-7a60a16e78b8.jpeg",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-04T08:30",

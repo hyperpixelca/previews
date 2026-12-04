@@ -187,50 +187,102 @@
     }
     .btn-outline:hover { border-color: var(--ink); background: rgba(43,33,28,.05); }
 
-    /* Hero */
+    /* Full-bleed Hero */
     .hero {
-      padding: 52px 0 72px;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 56px;
+      position: relative;
+      min-height: 620px;
+      display: flex;
       align-items: center;
+      overflow: hidden;
+      background: #1C140F;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% 32%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(96deg,
+        rgba(24, 17, 13, .88) 0%,
+        rgba(24, 17, 13, .70) 38%,
+        rgba(24, 17, 13, .28) 68%,
+        rgba(24, 17, 13, .08) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 84px 0 88px;
+    }
+    .hero-copy {
+      max-width: 590px;
+    }
+    .hero .eyebrow {
+      color: var(--gold);
     }
     .hero h1 {
-      font-size: clamp(42px, 5.2vw, 66px);
-      line-height: 1.05;
+      font-size: clamp(44px, 5.4vw, 68px);
+      line-height: 1.04;
       margin: 14px 0 20px;
-      color: var(--ink);
+      color: var(--white);
+      text-shadow: 0 2px 18px rgba(0, 0, 0, .25);
     }
     .hero h1 em {
       font-style: italic;
       font-weight: 400;
-      color: var(--ochre);
+      color: var(--gold);
     }
     .hero-lead {
       font-size: 18px;
-      line-height: 1.6;
-      color: var(--ink-soft);
+      line-height: 1.62;
+      color: rgba(246, 238, 231, .92);
       max-width: 520px;
-      margin: 0 0 28px;
+      margin: 0 0 30px;
     }
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 34px;
+    }
+    .hero .btn-primary {
+      background: var(--gold);
+      color: var(--ink);
+    }
+    .hero .btn-primary:hover {
+      background: #e8b352;
+    }
+    .hero .btn-outline {
+      color: var(--white);
+      border-color: rgba(246, 238, 231, .55);
+      background: rgba(24, 17, 13, .28);
+      backdrop-filter: blur(6px);
+    }
+    .hero .btn-outline:hover {
+      border-color: var(--white);
+      background: rgba(24, 17, 13, .48);
+    }
+
+    /* Trust strip directly beneath hero */
+    .trust-bar {
+      background: var(--sand);
+      border-bottom: 1px solid rgba(43, 33, 28, .09);
+      padding: 22px 0;
     }
     .trust-row {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(43,33,28,.12);
     }
     .trust-item {
       display: flex;
-      flex-direction: column;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
     }
     .trust-val {
       font-family: Fraunces, Georgia, serif;
@@ -240,56 +292,7 @@
       line-height: 1.2;
     }
     .trust-stars { color: var(--ochre); font-size: 15px; letter-spacing: 1px; margin-right: 4px; }
-    .trust-lbl { font-size: 12.5px; color: var(--muted); }
-
-    .hero-media {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 18px;
-      align-items: end;
-    }
-    .hero-main-img {
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: 0 22px 48px rgba(43,33,28,.14);
-      aspect-ratio: 4 / 5;
-    }
-    .hero-main-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 20%;
-    }
-    .hero-side-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-    .hero-sub-img {
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      aspect-ratio: 4 / 3;
-    }
-    .hero-sub-img img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .hero-badge-card {
-      background: var(--white);
-      border-radius: 18px;
-      padding: 20px 22px;
-      box-shadow: var(--shadow);
-    }
-    .hero-badge-card .eyebrow { font-size: 10.5px; margin-bottom: 6px; }
-    .hero-badge-card p {
-      margin: 0;
-      font-size: 14px;
-      color: var(--ink-soft);
-      line-height: 1.45;
-    }
+    .trust-lbl { font-size: 13.5px; color: var(--muted); }
 
     /* Section headers */
     .sec { padding: 76px 0; }
@@ -612,7 +615,7 @@
 
     /* Responsive */
     @media (max-width: 1080px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+      .trust-row { grid-template-columns: repeat(3, 1fr); gap: 16px; }
       .svc-grid, .st-grid { grid-template-columns: repeat(2, 1fr); }
       .gallery-strip { grid-template-columns: repeat(2, 1fr); }
       .visit-grid { grid-template-columns: 1fr; }
@@ -623,10 +626,18 @@
       .nav-links { display: none; }
       .burger { display: inline-flex; }
       .wrap { padding: 0 18px; }
-      .hero { padding: 28px 0 48px; }
-      .hero-media { grid-template-columns: 1fr; }
-      .hero-side-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-      .hero-badge-card { padding: 14px; }
+      .hero { min-height: 540px; align-items: flex-end; }
+      .hero-bg { object-position: 68% 22%; }
+      .hero-scrim {
+        background: linear-gradient(180deg,
+          rgba(24, 17, 13, .18) 0%,
+          rgba(24, 17, 13, .55) 45%,
+          rgba(24, 17, 13, .90) 100%);
+      }
+      .hero-inner { padding: 140px 0 36px; }
+      .hero-lead { font-size: 16px; margin-bottom: 22px; }
+      .trust-bar { padding: 18px 0; }
+      .trust-row { grid-template-columns: 1fr; gap: 10px; }
       .sec { padding: 52px 0; }
       .svc-grid, .st-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
       .svc-body, .st-body { padding: 14px; }
@@ -674,11 +685,13 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- Full-Bleed Hero -->
     <section class="hero">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div>
+      <img class="hero-bg" src="img/home/02_DSC3387.webp" alt="Sunlit lived-in blonde waves styled at Cultivation Salon in Midtown Sacramento">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="wrap">
+          <div class="hero-copy">
             <div class="eyebrow">Midtown Sacramento · 2512 J Street</div>
             <h1>Where <em>good hair days</em> begin.</h1>
             <p class="hero-lead">Lived-in color, dimensional blondes, balayage, curly cuts, and personalized haircuts by 16 independent stylists in a warm, welcoming Midtown space.</p>
@@ -686,39 +699,30 @@
               <a class="btn-primary" href="find-your-stylist.html">Find Your Stylist</a>
               <a class="btn-outline" href="tel:9169060249">Call (916) 906-0249</a>
             </div>
-            <div class="trust-row">
-              <div class="trust-item">
-                <span class="trust-val"><span class="trust-stars" aria-hidden="true">★★★★★</span>4.6</span>
-                <span class="trust-lbl">96 Google reviews</span>
-              </div>
-              <div class="trust-item">
-                <span class="trust-val">16 Stylists</span>
-                <span class="trust-lbl">Direct one-tap booking</span>
-              </div>
-              <div class="trust-item">
-                <span class="trust-val">Midtown</span>
-                <span class="trust-lbl">2512 J Street, Sacramento</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-media">
-            <div class="hero-main-img">
-              <img src="img/home/01_hero_oval.webp" alt="Stylist finishing a fresh textured haircut at Cultivation Salon in Midtown Sacramento">
-            </div>
-            <div class="hero-side-stack">
-              <div class="hero-sub-img">
-                <img src="img/home/13_DSCF3311.webp" alt="Inside Cultivation Salon in Midtown Sacramento with natural light and plants">
-              </div>
-              <div class="hero-badge-card">
-                <div class="eyebrow">New to Cultivation?</div>
-                <p>Filter our 16 stylists by specialty and book straight into their calendar in one tap.</p>
-              </div>
-            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-bar">
+      <div class="wrap">
+        <div class="trust-row">
+          <div class="trust-item">
+            <span class="trust-val"><span class="trust-stars" aria-hidden="true">★★★★★</span>4.6</span>
+            <span class="trust-lbl">96 Google reviews</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-val">16 Stylists</span>
+            <span class="trust-lbl">Direct one-tap booking</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-val">Midtown</span>
+            <span class="trust-lbl">2512 J Street, Sacramento</span>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Services -->
     <section class="sec services-sec" id="services">

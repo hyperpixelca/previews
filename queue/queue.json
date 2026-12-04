@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-03T07:01:46-08:00",
- "generatedAtLabel": "Thu Dec 3, 2026 7:01 AM PT",
+ "generatedAt": "2026-12-03T16:01:23-08:00",
+ "generatedAtLabel": "Thu Dec 3, 2026 4:01 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 47,
+ "rawRows": 46,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -210,7 +210,6 @@
    "date": "2026-12-11",
    "time": "10:00 AM",
    "platforms": [
-    "FB",
     "IG",
     "GBP South Sac"
    ],
@@ -219,7 +218,7 @@
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800529017-O_zj3fwyA.webp",
    "images": 3,
    "kind": "carousel",
-   "rows": 3
+   "rows": 2
   },
   {
    "client": "SactoMoFo",

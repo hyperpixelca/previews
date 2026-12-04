@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cultivation Salon | Meeting Agenda &amp; Action Plan (REVIEW)</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sand: #F6EEE7;
+      --sand-deep: #EFE1D4;
+      --ink: #2B211C;
+      --ink-soft: #5A4A40;
+      --muted: #6E5F55;
+      --ochre: #8E5E01;
+      --ochre-hover: #6F4900;
+      --gold: #F2C46B;
+      --white: #FFFFFF;
+      --red: #B3261E;
+      --red-bg: #FDECEB;
+      --green: #235D3A;
+      --green-bg: #E7F3EC;
+      --radius: 18px;
+      --shadow: 0 10px 28px rgba(43, 33, 28, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--sand);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+
+    /* Review banner */
+    .rv {
+      background: var(--ink);
+      color: var(--sand);
+      font-size: 12px;
+      text-align: center;
+      padding: 9px 16px;
+    }
+    .rv b { color: var(--gold); }
+
+    /* Header */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(246, 238, 231, .95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(43, 33, 28, .09);
+    }
+    .top-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      line-height: 1.1;
+    }
+    .brand-main {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .brand-sub {
+      font-size: 10.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .chip-link {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(43,33,28,.22);
+      color: var(--ink);
+      transition: background .15s, border-color .15s;
+    }
+    .chip-link:hover { border-color: var(--ink); background: rgba(43,33,28,.05); }
+    .chip-link.primary {
+      background: var(--ochre);
+      border-color: var(--ochre);
+      color: var(--white);
+    }
+    .chip-link.primary:hover { background: var(--ochre-hover); border-color: var(--ochre-hover); }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--ochre);
+    }
+    h1, h2, h3 {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 600;
+      letter-spacing: -.015em;
+      margin: 0;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 32px;
+    }
+    .hero h1 {
+      font-size: clamp(34px, 4.6vw, 52px);
+      line-height: 1.08;
+      margin: 10px 0 14px;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--ink-soft);
+      max-width: 720px;
+      margin: 0 0 28px;
+    }
+
+    /* Preview showcase cards */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .pcard {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid transparent;
+      transition: transform .15s, border-color .15s;
+    }
+    .pcard:hover { transform: translateY(-3px); border-color: var(--ochre); }
+    .pcard.dark {
+      background: var(--ink);
+      color: var(--sand);
+    }
+    .pcard.dark .pcard-desc { color: rgba(246, 238, 231, .80); }
+    .pcard.dark .pcard-tag { background: rgba(242, 196, 107, .18); color: var(--gold); }
+    .pcard.dark .pcard-cta { color: var(--gold); }
+    .pcard-tag {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--sand-deep);
+      color: var(--ochre);
+      margin-bottom: 12px;
+    }
+    .pcard h3 { font-size: 22px; margin-bottom: 8px; }
+    .pcard-desc {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 0 0 18px;
+      line-height: 1.5;
+    }
+    .pcard-cta {
+      margin-top: auto;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ochre);
+    }
+
+    /* Snapshot stats */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+    .stat {
+      background: var(--sand-deep);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .stat-num {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+    .stat-num.alert { color: var(--red); }
+    .stat-lbl {
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      margin-top: 4px;
+    }
+
+    /* Section */
+    .sec {
+      padding: 20px 0 40px;
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .sec-head h2 {
+      font-size: clamp(26px, 3.2vw, 36px);
+      margin-top: 4px;
+    }
+    .progress-pill {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      background: var(--white);
+      padding: 8px 14px;
+      border-radius: 999px;
+      box-shadow: 0 2px 10px rgba(43,33,28,.06);
+    }
+
+    /* Phase group */
+    .phase-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 26px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .phase-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(43,33,28,.12);
+    }
+
+    /* Action cards */
+    .action-list {
+      display: grid;
+      gap: 14px;
+    }
+    .acard {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 18px;
+      align-items: start;
+      transition: opacity .15s;
+    }
+    .acard.done {
+      opacity: .62;
+    }
+    .acard.done h3 {
+      text-decoration: line-through;
+    }
+    .chk-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding-top: 2px;
+    }
+    .num-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: var(--gold);
+      font-family: Fraunces, Georgia, serif;
+      font-size: 17px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .chk {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--ochre);
+      cursor: pointer;
+    }
+    .acard-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .acard h3 { font-size: 21px; }
+    .badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--sand-deep);
+      color: var(--ink-soft);
+    }
+    .badge.urgent { background: var(--red-bg); color: var(--red); }
+    .badge.ready { background: var(--green-bg); color: var(--green); }
+    .acard p {
+      margin: 0 0 12px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .acard-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 10px;
+      border-top: 1px solid rgba(43,33,28,.08);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .acard-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: var(--ochre);
+      text-decoration: none;
+    }
+    .acard-link:hover { text-decoration: underline; }
+
+    /* Two-column bottom: Needed from Salon + Recommended Start Order */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 20px;
+      margin-top: 12px;
+    }
+    .panel {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+    }
+    .panel.dark {
+      background: var(--ink);
+      color: var(--sand);
+    }
+    .panel.dark .eyebrow { color: var(--gold); }
+    .panel.dark p, .panel.dark li { color: rgba(246, 238, 231, .86); }
+    .panel h3 {
+      font-size: 24px;
+      margin: 6px 0 14px;
+    }
+    .clean-list {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .clean-list strong { color: var(--ink); }
+    .panel.dark .clean-list strong { color: var(--white); }
+
+    footer {
+      margin-top: 44px;
+      background: var(--ink);
+      color: rgba(246,238,231,.75);
+      padding: 28px 0;
+      font-size: 13px;
+    }
+    .foot-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .foot-links a { text-decoration: none; color: var(--gold); font-weight: 500; }
+
+    @media (max-width: 900px) {
+      .preview-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .bottom-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .wrap, .top-inner, .foot-inner { padding-left: 16px; padding-right: 16px; }
+      .hero { padding: 28px 0 20px; }
+      .acard { padding: 18px; gap: 12px; }
+      .acard h3 { font-size: 18.5px; }
+      .panel { padding: 22px 20px; }
+    }
+    @media print {
+      .rv, .top-bar, .chk { display: none !important; }
+      body { background: #fff; }
+      .acard, .pcard, .panel { box-shadow: none; border: 1px solid #ddd; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="rv">
+    <b>Hyper Pixel REVIEW</b> - Internal meeting agenda and clickable demo hub for Cultivation Salon (Dec 3, 2026). Noindexed.
+  </div>
+
+  <header class="top-bar">
+    <div class="top-inner">
+      <a class="brand" href="#">
+        <span class="brand-main">Cultivation Salon</span>
+        <span class="brand-sub">Hyper Pixel Meeting Hub</span>
+      </a>
+      <nav class="top-nav" aria-label="Quick links">
+        <a class="chip-link primary" href="index.html">Homepage Preview</a>
+        <a class="chip-link" href="find-your-stylist.html">Find Your Stylist Demo</a>
+        <a class="chip-link" href="https://www.cultivationhair.com" target="_blank" rel="noopener">Current Live Site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Meeting Agenda &amp; Action Plan · Midtown Sacramento</div>
+      <h1>What to show, what to fix first, and how to grow bookings.</h1>
+      <p class="hero-sub">Cultivation Salon already has strong hair work, 16 independent stylists, and a 4.6-star reputation across 96 reviews. The biggest wins are fixing broken booking paths, unifying how new clients pick a stylist, and turning their stylists' talent into search and Instagram reach.</p>
+
+      <!-- Live Webpages Linked -->
+      <div class="preview-grid">
+        <a class="pcard dark" href="index.html">
+          <span class="pcard-tag">Show First · Live Preview</span>
+          <h3>New Homepage Concept</h3>
+          <p class="pcard-desc">Full-bleed hero image, above-the-fold Find Your Stylist and Call buttons, service cards, real 4.6-star proof, and clean mobile layout.</p>
+          <span class="pcard-cta">Open Homepage Preview &rarr;</span>
+        </a>
+
+        <a class="pcard" href="find-your-stylist.html">
+          <span class="pcard-tag">Show Second · Live Demo</span>
+          <h3>Find Your Stylist Page</h3>
+          <p class="pcard-desc">All 16 stylists with a working service filter, real portraits, starting prices, and broken live booking links flagged in red.</p>
+          <span class="pcard-cta">Open Stylist Finder Demo &rarr;</span>
+        </a>
+
+        <a class="pcard" href="https://www.cultivationhair.com" target="_blank" rel="noopener">
+          <span class="pcard-tag">Before Comparison</span>
+          <h3>Current Live Site</h3>
+          <p class="pcard-desc">Open side-by-side to show the 404 header Book Now button, mobile hero shapes covering the headline, and missing stylist filters.</p>
+          <span class="pcard-cta">Open cultivationhair.com &rarr;</span>
+        </a>
+      </div>
+
+      <!-- Quick Audit Snapshot -->
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-num">4.6 ★ / 96</div>
+          <div class="stat-lbl">Strong review base to feature</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num alert">404 Error</div>
+          <div class="stat-lbl">Header "Book Now" button on every page</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num alert">6 of 15</div>
+          <div class="stat-lbl">Stylist booking links currently broken</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5+ Systems</div>
+          <div class="stat-lbl">Split Square, GlossGenius &amp; text links</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ranked Action Items -->
+    <section class="sec" id="agenda">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Ranked Action Items</div>
+          <h2>8-step plan to cover in the meeting</h2>
+        </div>
+        <div class="progress-pill" id="progPill">0 of 8 covered</div>
+      </div>
+
+      <div class="phase-label">Phase 1 - Immediate Wins (Start Here)</div>
+      <div class="action-list">
+        <article class="acard" data-id="a1">
+          <div class="chk-wrap">
+            <div class="num-badge">1</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 1 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Fix every broken booking link this week</h3>
+              <div class="badges">
+                <span class="badge urgent">High Priority</span>
+                <span class="badge">Week 1</span>
+              </div>
+            </div>
+            <p>The main header <strong>BOOK NOW</strong> button goes to <code>/services/booking</code> and returns a 404 on every page. On the stylist page, 6 of 15 booking links fail: Caitlin's and Jennae's URLs are malformed and 404, three stylists loop back to the homepage, and Jessica's opens a text to a cell number. Fixing these is fast, reversible, and recovers lost bookings immediately.</p>
+            <div class="acard-foot">
+              <span>Live audit proof: broken links are flagged in red on the stylist demo</span>
+              <a class="acard-link" href="find-your-stylist.html">See red flags on demo &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-id="a2">
+          <div class="chk-wrap">
+            <div class="num-badge">2</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 2 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Launch a single "Find Your Stylist" booking hub</h3>
+              <div class="badges">
+                <span class="badge ready">Demo Built</span>
+                <span class="badge">Conversion</span>
+              </div>
+            </div>
+            <p>Today booking is split across 5+ Square and GlossGenius pages, and stylists are listed by name only with copy-pasted alt text and no specialties. Give each of the 16 stylists a card with their real specialties, 2-3 photos of their own work, starting prices, and one working Book button, filterable by service (balayage, blondes, curly cuts, color correction, extensions).</p>
+            <div class="acard-foot">
+              <span>Clickable preview ready with all 16 WebP portraits and live filter</span>
+              <a class="acard-link" href="find-your-stylist.html">Open Find Your Stylist &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-id="a3">
+          <div class="chk-wrap">
+            <div class="num-badge">3</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 3 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Refresh the homepage and visual hierarchy</h3>
+              <div class="badges">
+                <span class="badge ready">Preview Built</span>
+                <span class="badge">Brand &amp; UX</span>
+              </div>
+            </div>
+            <p>Replace the small oval hero and mobile floating shapes (which cover the headline with no Book button above the fold) with a full-bleed hair hero, clear Book / Find Your Stylist CTAs, a readable logo and type system, and real 4.6-star / 96-review proof instead of anonymous gray "Recent Client" boxes.</p>
+            <div class="acard-foot">
+              <span>Matches the Find Your Stylist palette and links straight into it</span>
+              <a class="acard-link" href="index.html">Open Homepage Preview &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="phase-label">Phase 2 - Search, AI Visibility &amp; Social Reach</div>
+      <div class="action-list">
+        <article class="acard" data-id="a4">
+          <div class="chk-wrap">
+            <div class="num-badge">4</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 4 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Build standalone service pages that rank on Google &amp; AI</h3>
+              <div class="badges">
+                <span class="badge">SEO &amp; AIO</span>
+              </div>
+            </div>
+            <p>Right now all services sit on one text-only menu page, and Cultivation does not show up for searches like "best balayage Sacramento." Create dedicated pages for Balayage, Dimensional Blondes, Curly Cuts, Color Correction, and Extensions with starting prices, FAQs, and before-and-after galleries.</p>
+            <div class="acard-foot">
+              <span>Service cards on the homepage preview are ready to wire into these pages</span>
+              <a class="acard-link" href="index.html#services">View service cards &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-id="a5">
+          <div class="chk-wrap">
+            <div class="num-badge">5</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 5 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Fix AI search markup and local listing mismatches</h3>
+              <div class="badges">
+                <span class="badge">Local &amp; AI Search</span>
+              </div>
+            </div>
+            <p>Add <code>HairSalon</code> / <code>LocalBusiness</code> schema, a proper homepage H1, and image alt text so Google and AI tools can read the salon clearly. Align conflicting listings: Google shows closed Sunday while Apple Maps says open 10-7 daily, and the Kevin Murphy locator lists an old phone number <code>(916) 548-6272</code> and outdated product line (salon now carries EVO, Innersense, and REF).</p>
+            <div class="acard-foot">
+              <span>Good baseline: FAQ content is solid and AI crawlers are not blocked</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-id="a6">
+          <div class="chk-wrap">
+            <div class="num-badge">6</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 6 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Turn the 16 stylists into a salon Instagram &amp; video engine</h3>
+              <div class="badges">
+                <span class="badge">Social &amp; Video</span>
+              </div>
+            </div>
+            <p>Clients follow the stylists more than <code>@cultivationhair</code> (~3.1K followers). Launch Instagram Collab transformation reels named for each service (shows in both feeds), film 20-second "Meet Your Stylist" videos for the booking page, run a monthly in-salon shoot day, turn named reviews into stylist spotlights, point the bio straight to Find Your Stylist, and post weekly on Google Business Profile.</p>
+            <div class="acard-foot">
+              <span>Also builds on their existing "last-minute openings" emails and new-stylist promos</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="phase-label">Phase 3 - Chair Recruiting &amp; Site Cleanup</div>
+      <div class="action-list">
+        <article class="acard" data-id="a7">
+          <div class="chk-wrap">
+            <div class="num-badge">7</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 7 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Make "Join Our Team" actually recruit chair renters</h3>
+              <div class="badges">
+                <span class="badge">Recruiting</span>
+              </div>
+            </div>
+            <p>Chair-rental membership info is currently trapped inside a flyer image on a page with no copy, no meta description, and no inquiry form, so Google and AI tools cannot read it. Add clean chair-rental copy, perks, and a one-minute tour inquiry form.</p>
+            <div class="acard-foot">
+              <span>Preview includes a recruiting banner on the homepage</span>
+              <a class="acard-link" href="index.html#join">View recruiting section &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-id="a8">
+          <div class="chk-wrap">
+            <div class="num-badge">8</div>
+            <input class="chk" type="checkbox" aria-label="Mark item 8 covered">
+          </div>
+          <div>
+            <div class="acard-top">
+              <h3>Clean up unfinished pages, typos, and price conflicts</h3>
+              <div class="badges">
+                <span class="badge">Quick Polish</span>
+              </div>
+            </div>
+            <p>Unpublish or finish the live <code>/shop</code> "Store 2" template page (still showing placeholder text), reconcile conflicting haircut prices (short cut $85 vs. long cut $80; FAQ says starting at $80), fix the "OOur pricing" typo in the FAQ, and clean up duplicate <code>/homepage</code> and <code>/store</code> URLs.</p>
+            <div class="acard-foot">
+              <span>Quick Squarespace cleanup once we have site access</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bottom decision & intake panels -->
+    <section class="bottom-grid">
+      <div class="panel">
+        <div class="eyebrow">Ask In The Meeting</div>
+        <h3>What we need from Cultivation to launch</h3>
+        <ul class="clean-list">
+          <li><strong>Stylist details:</strong> Each stylist's top 2-3 specialties, starting prices, and 2-3 photos of their own work.</li>
+          <li><strong>Missing booking links:</strong> Working booking links for Dev, Jessica, Nick, and Liz (and confirm Caitlin &amp; Jennae's URLs).</li>
+          <li><strong>Hours &amp; brands:</strong> Confirm real Sunday hours (Google vs. Apple Maps) and current retail lines (EVO, Innersense, REF).</li>
+          <li><strong>Access &amp; scope:</strong> Squarespace admin access and agreement on starting with the booking + homepage sprint.</li>
+        </ul>
+      </div>
+
+      <div class="panel dark">
+        <div class="eyebrow">Recommended Rollout</div>
+        <h3>Best order if they say yes</h3>
+        <ol class="clean-list">
+          <li><strong>Sprint 1 (Weeks 1-2):</strong> Fix all broken booking links (#1), finalize and launch Find Your Stylist (#2), and publish the refreshed homepage (#3) + site cleanup (#8).</li>
+          <li><strong>Sprint 2 (Weeks 3-4):</strong> Launch top 3-5 standalone service pages (#4), add HairSalon schema + fix Google/Apple listings (#5), and upgrade Join Our Team (#7).</li>
+          <li><strong>Ongoing Monthly:</strong> Monthly in-salon shoot day, Instagram Collab reels, 20-second stylist intros, and weekly GBP posts (#6).</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <div><strong>Hyper Pixel</strong> · Cultivation Salon Meeting Hub (Dec 3, 2026)</div>
+      <div class="foot-links">
+        <a href="index.html">Homepage Preview</a>
+        <a href="find-your-stylist.html">Find Your Stylist Demo</a>
+        <a href="https://www.cultivationhair.com" target="_blank" rel="noopener">Live Site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var key = 'hypx_cultivation_agenda_v1';
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch(e) {}
+      var cards = document.querySelectorAll('.acard');
+      var pill = document.getElementById('progPill');
+      function update(){
+        var done = 0;
+        cards.forEach(function(c){
+          var cb = c.querySelector('.chk');
+          var isDone = !!cb.checked;
+          c.classList.toggle('done', isDone);
+          saved[c.dataset.id] = isDone;
+          if (isDone) done++;
+        });
+        pill.textContent = done + ' of ' + cards.length + ' covered';
+        try { localStorage.setItem(key, JSON.stringify(saved)); } catch(e) {}
+      }
+      cards.forEach(function(c){
+        var cb = c.querySelector('.chk');
+        if (saved[c.dataset.id]) cb.checked = true;
+        cb.addEventListener('change', update);
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-04T07:06:27-08:00",
- "generatedAtLabel": "Fri Dec 4, 2026 7:06 AM PT",
+ "generatedAt": "2026-12-04T15:54:31-08:00",
+ "generatedAtLabel": "Fri Dec 4, 2026 3:54 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 47,
+ "rawRows": 45,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,8 +11,8 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 3,
-   "video": 1,
+   "total": 2,
+   "video": 0,
    "nonvideo": 2,
    "furthest": "2026-12-09"
   },
@@ -36,22 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-04T08:30",
-   "date": "2026-12-04",
-   "time": "8:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Your neighborhood cafe in Carmichael and Natomas.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/9ce844e4-03c5-4191-abfb-338c39e429bb.jpeg",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "RHR",
    "datetime": "2026-12-04T18:30",

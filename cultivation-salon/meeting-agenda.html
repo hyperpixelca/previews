@@ -365,6 +365,89 @@
     }
     .acard-link:hover { text-decoration: underline; }
 
+    /* Detailed Playbooks (Social + Paid Ads) */
+    .playbook-sec {
+      padding: 16px 0 36px;
+    }
+    .playbook-box {
+      background: var(--white);
+      border-radius: 22px;
+      padding: 32px 34px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .playbook-box.ads-box {
+      background: var(--ink);
+      color: var(--sand);
+    }
+    .playbook-box.ads-box .eyebrow { color: var(--gold); }
+    .playbook-box.ads-box .pb-intro { color: rgba(246, 238, 231, .82); }
+    .pb-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .pb-head h2 {
+      font-size: clamp(26px, 3vw, 34px);
+      margin-top: 4px;
+    }
+    .pb-intro {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      max-width: 680px;
+      margin: 8px 0 0;
+    }
+    .pb-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .pb-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .pb-step {
+      background: var(--sand);
+      border-radius: 16px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+    }
+    .playbook-box.ads-box .pb-step {
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid rgba(246, 238, 231, .12);
+    }
+    .pb-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--ochre);
+      margin-bottom: 6px;
+    }
+    .playbook-box.ads-box .pb-kicker { color: var(--gold); }
+    .pb-step h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+    .playbook-box.ads-box .pb-step h3 { color: var(--white); }
+    .pb-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+    }
+    .pb-list strong { color: var(--ink); }
+    .playbook-box.ads-box .pb-list { color: rgba(246, 238, 231, .84); }
+    .playbook-box.ads-box .pb-list strong { color: var(--white); }
+
     /* Two-column bottom: Needed from Salon + Recommended Start Order */
     .bottom-grid {
       display: grid;
@@ -423,6 +506,8 @@
       .preview-grid { grid-template-columns: 1fr; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .bottom-grid { grid-template-columns: 1fr; }
+      .pb-grid-3, .pb-grid-2 { grid-template-columns: 1fr; }
+      .playbook-box { padding: 24px 20px; }
     }
     @media (max-width: 600px) {
       .wrap, .top-inner, .foot-inner { padding-left: 16px; padding-right: 16px; }
@@ -452,7 +537,9 @@
       <nav class="top-nav" aria-label="Quick links">
         <a class="chip-link primary" href="index.html">Homepage Preview</a>
         <a class="chip-link" href="find-your-stylist.html">Find Your Stylist Demo</a>
-        <a class="chip-link" href="https://www.cultivationhair.com" target="_blank" rel="noopener">Current Live Site</a>
+        <a class="chip-link" href="#social-plan">Social Plan</a>
+        <a class="chip-link" href="#ads-plan">Paid Ads Plan</a>
+        <a class="chip-link" href="https://www.cultivationhair.com" target="_blank" rel="noopener">Live Site</a>
       </nav>
     </div>
   </header>
@@ -685,6 +772,103 @@
             </div>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Detailed Social Plan & Paid Ads Launch Plan -->
+    <section class="playbook-sec" id="social-plan">
+      <div class="playbook-box">
+        <div class="pb-head">
+          <div>
+            <div class="eyebrow">Deep Dive · Organic Social &amp; Video</div>
+            <h2>Detailed Social Plan</h2>
+            <p class="pb-intro">Turn all 16 stylists into a consistent salon content engine without asking chair renters to give up their own audiences, then use organic winners to guide paid ad spend.</p>
+          </div>
+        </div>
+
+        <div class="pb-grid-3">
+          <div class="pb-step">
+            <div class="pb-kicker">Step 1 · Weeks 1-2</div>
+            <h3>Setup &amp; Asset Pipeline</h3>
+            <ul class="pb-list">
+              <li><strong>Connect accounts:</strong> Link <code>@cultivationhair</code> (Instagram + Facebook) and Google Business Profile to SocialPilot, plus set up a shared Drive drop folder for stylists.</li>
+              <li><strong>One stylist intake:</strong> Gather 3-5 top work photos, real specialties, and verified booking links from all 16 stylists - powers both Find Your Stylist and month one of social.</li>
+              <li><strong>Monthly shoot day:</strong> Lock in one 2-hour in-salon shoot per month for vertical video (transformations, salon vibe, 20-second "meet your stylist" clips) plus a simple before/after photo guide.</li>
+            </ul>
+          </div>
+
+          <div class="pb-step">
+            <div class="pb-kicker">Step 2 · Ongoing Weekly</div>
+            <h3>Publishing Cadence (3-4/week)</h3>
+            <ul class="pb-list">
+              <li><strong>2 Instagram Collab Reels/week:</strong> Co-authored with individual stylists so each reel reaches both <code>@cultivationhair</code> and the stylist's own followers (balayage, blondes, curly cuts, intros).</li>
+              <li><strong>1-2 Carousels or Singles/week:</strong> Before/after sets, stylist spotlights, 4.6-star review features naming the stylist, and fill-the-chair last-minute opening posts.</li>
+              <li><strong>1 Google Business Profile post/week:</strong> Real hair photo with a Book button pointing straight to Find Your Stylist.</li>
+              <li><strong>Conversion wiring:</strong> Point the Instagram bio link and every GBP CTA directly to Find Your Stylist once booking links are fixed.</li>
+            </ul>
+          </div>
+
+          <div class="pb-step">
+            <div class="pb-kicker">Step 3 · Weeks 2-4 Bridge</div>
+            <h3>How Social Feeds Paid Ads</h3>
+            <ul class="pb-list">
+              <li><strong>Test organically first:</strong> Run Collab Reels for 2-4 weeks to see which specialties and stylists earn the highest saves, shares, and profile clicks.</li>
+              <li><strong>Promote proven winners:</strong> Move the top organic reels into Meta Ads only after the Meta Pixel and working booking links are live so ad spend never hits a 404 or dead link.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="playbook-box ads-box" id="ads-plan">
+        <div class="pb-head">
+          <div>
+            <div class="eyebrow">Deep Dive · Paid Media Launch</div>
+            <h2>How We Start Running Ads (Meta + Google)</h2>
+            <p class="pb-intro">Fix conversion leaks and tracking first, start lean on local Meta Ads with proven transformation Reels, then layer in high-intent Google Search once service pages are live.</p>
+          </div>
+        </div>
+
+        <div class="pb-grid-2">
+          <div class="pb-step">
+            <div class="pb-kicker">Step 1 · Weeks 1-2 (Pre-Flight)</div>
+            <h3>Prerequisites &amp; Conversion Tracking</h3>
+            <ul class="pb-list">
+              <li><strong>Fix the landing path first:</strong> Repair the 404 header Book Now button and broken stylist links and launch Find Your Stylist before spending a dollar.</li>
+              <li><strong>Client-owned accounts:</strong> Connect Cultivation-owned Meta Business Manager / Ad Account, Google Ads, and Google Business Profile (Hyper Pixel added as partner).</li>
+              <li><strong>Full tracking on Squarespace:</strong> Install Google Tag Manager, GA4, and the Meta Pixel with click tracking on every stylist Book button, consultation click, and phone tap (critical because booking completes off-site on Square and GlossGenius).</li>
+            </ul>
+          </div>
+
+          <div class="pb-step">
+            <div class="pb-kicker">Step 2 · Weeks 3-4 (Phase 1)</div>
+            <h3>Launch Local Meta Ads First</h3>
+            <ul class="pb-list">
+              <li><strong>Visual-first creative:</strong> Hair sells visually - promote the top-performing organic Collab Reels and before/after carousels from Weeks 1-2 instead of cold stock graphics.</li>
+              <li><strong>Tight Midtown radius:</strong> Target 5-8 miles around Midtown Sacramento (Midtown, East Sac, Land Park, Curtis Park, Downtown).</li>
+              <li><strong>Clean structure:</strong> 1 local campaign driving clicks straight to Find Your Stylist across 2-3 specialty ad sets (Balayage / Lived-In Color, Blondes, Curly Cuts), plus a small retargeting layer for IG engagers and site visitors featuring the 4.6-star / 96-review proof.</li>
+            </ul>
+          </div>
+
+          <div class="pb-step">
+            <div class="pb-kicker">Step 3 · Weeks 4-6 / Month 2 (Phase 2)</div>
+            <h3>Layer In High-Intent Google Search Ads</h3>
+            <ul class="pb-list">
+              <li><strong>Wait for matching landing pages:</strong> Turn on Google Search once standalone service pages (or service-filtered Find Your Stylist views) are live so clicks never land on a generic menu.</li>
+              <li><strong>High-intent Sacramento keywords:</strong> Target "balayage Sacramento," "lived-in color Midtown Sacramento," "curly hair stylist Sacramento," and "blonde specialist Sacramento" with tight negative keywords (DIY, beauty school, supply store, jobs).</li>
+              <li><strong>Local ad assets:</strong> Attach Google Business Profile location assets, tap-to-call extensions, and sitelinks to Find Your Stylist and top services.</li>
+            </ul>
+          </div>
+
+          <div class="pb-step">
+            <div class="pb-kicker">Step 4 · Month 2+ (Scale &amp; Optimize)</div>
+            <h3>Starter Budget, Approvals &amp; Reporting</h3>
+            <ul class="pb-list">
+              <li><strong>Start lean:</strong> Begin with a focused test budget (for example, $500-$1,000/month on Meta first, then layering in Google Search once service pages are live) rather than spreading thin.</li>
+              <li><strong>Bi-weekly optimization:</strong> Track cost per Book-Now click and phone tap by specialty every 2 weeks, cut underperformers, and rotate in fresh Reels from the monthly shoot day.</li>
+              <li><strong>Full approval &amp; recruiting option:</strong> Every ad, audience, and budget is approved before launch. Once Join Our Team is rebuilt with text and a form, we can optionally add a small separate Meta campaign to recruit local chair renters.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 

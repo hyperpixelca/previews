@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-04T15:54:31-08:00",
- "generatedAtLabel": "Fri Dec 4, 2026 3:54 PM PT",
+ "generatedAt": "2026-12-05T06:56:45-08:00",
+ "generatedAtLabel": "Sat Dec 5, 2026 6:56 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 45,
+ "rawRows": 41,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -23,9 +23,9 @@
    "furthest": "2026-12-26"
   },
   "RHR": {
-   "total": 3,
+   "total": 2,
    "video": 1,
-   "nonvideo": 2,
+   "nonvideo": 1,
    "furthest": "2026-12-09"
   },
   "SactoMoFo": {
@@ -36,24 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "RHR",
-   "datetime": "2026-12-04T18:30",
-   "date": "2026-12-04",
-   "time": "6:30 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "LinkedIn",
-    "GBP"
-   ],
-   "video": false,
-   "caption": "This kitchen is all about contrast. Cream cabinets, black marble, and glass globe pendants over the island.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795578023835-3WSrdwUcc.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 4
-  },
   {
    "client": "East Lawn",
    "datetime": "2026-12-05T11:00",

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-05T07:00:59-08:00",
- "generatedAtLabel": "Sat Dec 5, 2026 7:00 AM PT",
+ "generatedAt": "2026-12-05T15:56:59-08:00",
+ "generatedAtLabel": "Sat Dec 5, 2026 3:56 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 41,
+ "rawRows": 36,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,9 +17,9 @@
    "furthest": "2026-12-09"
   },
   "East Lawn": {
-   "total": 8,
+   "total": 7,
    "video": 2,
-   "nonvideo": 6,
+   "nonvideo": 5,
    "furthest": "2026-12-26"
   },
   "RHR": {
@@ -29,46 +29,13 @@
    "furthest": "2026-12-09"
   },
   "SactoMoFo": {
-   "total": 4,
+   "total": 3,
    "video": 2,
-   "nonvideo": 2,
+   "nonvideo": 1,
    "furthest": "2026-12-14"
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-05T11:00",
-   "date": "2026-12-05",
-   "time": "11:00 AM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP Sierra Hills"
-   ],
-   "video": false,
-   "caption": "At East Lawn Sierra Hills, on Greenback and I-80, memorials sit among rolling hills with the foothills beyond.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800523433-aMl23hgP0.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 3
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-05T12:30",
-   "date": "2026-12-05",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Hungry crowds and happy faces. Food trucks bring the kind of food people talk about long after the event is over.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449774418-ZEUfFI410.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-06T11:30",

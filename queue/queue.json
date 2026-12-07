@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T07:00:46-08:00",
- "generatedAtLabel": "Sun Dec 6, 2026 7:00 AM PT",
+ "generatedAt": "2026-12-06T16:03:14-08:00",
+ "generatedAtLabel": "Sun Dec 6, 2026 4:03 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 36,
+ "rawRows": 30,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,9 +11,9 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 2,
+   "total": 1,
    "video": 0,
-   "nonvideo": 2,
+   "nonvideo": 1,
    "furthest": "2026-12-09"
   },
   "East Lawn": {
@@ -23,8 +23,8 @@
    "furthest": "2026-12-26"
   },
   "RHR": {
-   "total": 2,
-   "video": 1,
+   "total": 1,
+   "video": 0,
    "nonvideo": 1,
    "furthest": "2026-12-09"
   },
@@ -36,40 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-06T11:30",
-   "date": "2026-12-06",
-   "time": "11:30 AM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP"
-   ],
-   "video": false,
-   "caption": "Sunday hangout mode: on.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449711978-PO6UUD7bA.png",
-   "images": 1,
-   "kind": "single",
-   "rows": 3
-  },
-  {
-   "client": "RHR",
-   "datetime": "2026-12-06T12:30",
-   "date": "2026-12-06",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "LinkedIn"
-   ],
-   "video": true,
-   "caption": "The grout is in on this Saltillo tile deck. Each clay tile is hand-painted and hand-glazed, and the color really comes through once the joints are filled.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/c5e8a191-1a16-4608-99d9-db4048b39095.jpeg",
-   "images": 0,
-   "kind": "video",
-   "rows": 3
-  },
   {
    "client": "East Lawn",
    "datetime": "2026-12-08T16:30",

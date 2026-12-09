@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T15:58:29-08:00",
- "generatedAtLabel": "Tue Dec 8, 2026 3:58 PM PT",
+ "generatedAt": "2026-12-09T06:59:43-08:00",
+ "generatedAtLabel": "Wed Dec 9, 2026 6:59 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 30,
+ "rawRows": 26,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,8 +17,8 @@
    "furthest": "2026-12-09"
   },
   "East Lawn": {
-   "total": 7,
-   "video": 2,
+   "total": 6,
+   "video": 1,
    "nonvideo": 5,
    "furthest": "2026-12-26"
   },
@@ -29,45 +29,13 @@
    "furthest": "2026-12-09"
   },
   "SactoMoFo": {
-   "total": 3,
-   "video": 2,
+   "total": 2,
+   "video": 1,
    "nonvideo": 1,
    "furthest": "2026-12-14"
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-08T16:30",
-   "date": "2026-12-08",
-   "time": "4:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Late autumn sunlight brings a quiet warmth to the lawns and mature trees at East Lawn Sierra Hills. Beneath the turning leaves and open blue skies, the grounds offer a peaceful place to pause, reflect, and remember.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/4813d263-3052-4312-a2bf-da57b67b7bd2.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-08T17:30",
-   "date": "2026-12-08",
-   "time": "5:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Food truck catering is not just about lunch and dinner. Iced coffee, blended drinks, churro desserts, and specialty beverages give guests something fun to grab at any hour of your event.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/b3d747e3-d0c4-48d6-9ab8-340fc53bfa80.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "RHR",
    "datetime": "2026-12-09T08:30",

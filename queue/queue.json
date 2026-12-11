@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T06:55:49-08:00",
- "generatedAtLabel": "Fri Dec 11, 2026 6:55 AM PT",
+ "generatedAt": "2026-12-11T15:56:26-08:00",
+ "generatedAtLabel": "Fri Dec 11, 2026 3:56 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 18,
+ "rawRows": 17,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,10 +17,10 @@
    "furthest": null
   },
   "East Lawn": {
-   "total": 6,
-   "video": 1,
-   "nonvideo": 5,
-   "furthest": "2026-12-26"
+   "total": 7,
+   "video": 3,
+   "nonvideo": 4,
+   "furthest": "2026-12-29"
   },
   "RHR": {
    "total": 0,
@@ -29,46 +29,13 @@
    "furthest": null
   },
   "SactoMoFo": {
-   "total": 2,
+   "total": 1,
    "video": 1,
-   "nonvideo": 1,
+   "nonvideo": 0,
    "furthest": "2026-12-14"
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-11T10:00",
-   "date": "2026-12-11",
-   "time": "10:00 AM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP South Sac"
-   ],
-   "video": false,
-   "caption": "East Lawn South Sacramento welcomes families of all faiths, and often serves veterans as well.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800529017-O_zj3fwyA.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 3
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-11T11:30",
-   "date": "2026-12-11",
-   "time": "11:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Great events start with great food, and there is something for every guest to enjoy.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1794449793686-GCDmWffpd.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-14T09:00",
@@ -103,8 +70,24 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-17T13:00",
-   "date": "2026-12-17",
+   "datetime": "2026-12-16T17:30",
+   "date": "2026-12-16",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Every family brings their own culture, rites, and traditions when honoring a loved one. At East Lawn, our role is to listen first and build a service around what matters most to them.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e96d67ec-4b85-40c3-97ff-32bc48bdc246.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-18T13:00",
+   "date": "2026-12-18",
    "time": "1:00 PM",
    "platforms": [
     "FB",
@@ -119,8 +102,8 @@
   },
   {
    "client": "East Lawn",
-   "datetime": "2026-12-20T17:00",
-   "date": "2026-12-20",
+   "datetime": "2026-12-21T17:00",
+   "date": "2026-12-21",
    "time": "5:00 PM",
    "platforms": [
     "FB",
@@ -164,6 +147,22 @@
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800552261-GF7kJC_h5.webp",
    "images": 1,
    "kind": "single",
+   "rows": 2
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-29T10:30",
+   "date": "2026-12-29",
+   "time": "10:30 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Walking in to see a loved one for the first time is deeply personal, and thoughtful details can bring real comfort. At East Lawn, we honor all cultures, rites, and traditions so every family feels truly welcomed and at ease.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/ae95b210-8ef8-484d-b4f6-24abe5a0193e.png",
+   "images": 0,
+   "kind": "video",
    "rows": 2
   }
  ]

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12T07:00:16-08:00",
- "generatedAtLabel": "Sat Dec 12, 2026 7:00 AM PT",
+ "generatedAt": "2026-12-12T15:56:36-08:00",
+ "generatedAtLabel": "Sat Dec 12, 2026 3:56 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 26,
+ "rawRows": 23,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -23,8 +23,8 @@
    "furthest": "2026-12-29"
   },
   "RHR": {
-   "total": 3,
-   "video": 3,
+   "total": 2,
+   "video": 2,
    "nonvideo": 0,
    "furthest": "2026-12-18"
   },
@@ -36,23 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "RHR",
-   "datetime": "2026-12-12T08:00",
-   "date": "2026-12-12",
-   "time": "8:00 AM",
-   "platforms": [
-    "FB",
-    "IG",
-    "LinkedIn"
-   ],
-   "video": true,
-   "caption": "Fresh out of El Dorado Hills: this bathroom makeover came with a few challenges, a metal-stud framed home with MC cable throughout, and nothing we couldn't handle.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/13b97413-020e-4f69-aeb4-d7f525b8bd1f.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 3
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-14T09:00",

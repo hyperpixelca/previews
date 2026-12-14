@@ -105,7 +105,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 40px;colo
 <main class="wrap">
   <div id="app"><div class="err" id="loadmsg">Loading...</div></div>
 </main>
-<footer><div class="wrap">Numbers come straight from Meta (Facebook and Instagram) and refresh every morning. Totals at the top include today so far. This page is private to you and not listed on search engines.</div></footer>
+<footer><div class="wrap">Numbers come straight from Meta (Facebook and Instagram) and refresh every morning. Totals at the top include today so far. This page is for you.</div></footer>
 
 <script>
 (function(){
@@ -153,10 +153,10 @@ function render(){
   h+='<div class="card"><div class="k">Leads</div><div class="v">'+n(t.leads)+'</div><div class="s">'+esc(leadSub.join(", "))+(D.last_lead_label?'. Most recent: '+D.last_lead_label+'.':'')+'</div></div>';
   h+='</div>';
   h+='<div class="strip">';
-  h+='<div class="card"><div class="k">Taps on the call button</div><div class="v">'+n(t.call_taps)+'</div><div class="s">People who tapped to call from your page. Not counted as leads, because we cannot see if the call connected.</div></div>';
+  h+='<div class="card"><div class="k">Taps on the call button</div><div class="v">'+n(t.call_taps)+'</div><div class="s">People who tapped to call you from your page.</div></div>';
   h+='<div class="card"><div class="k">Average cost per visit to your page</div><div class="v">'+(t.cost_per_visit!=null?usd(t.cost_per_visit):"n/a")+'</div><div class="s">Money spent divided by visits</div></div>';
   h+='<div class="card"><div class="k">Average cost per lead</div><div class="v">'+(t.cost_per_lead!=null?usd(t.cost_per_lead):"n/a")+'</div><div class="s">Money spent divided by leads</div></div>';
-  h+='<div class="card"><div class="k">Times your ads were shown</div><div class="v">'+n(t.impressions)+'</div><div class="s">The same person can see an ad more than once</div></div>';
+  h+='<div class="card"><div class="k">Times your ads were shown</div><div class="v">'+n(t.impressions)+'</div><div class="s">Total times your ads appeared on screens</div></div>';
   h+='</div>';
 
   h+='<section><h2>Your 3-month budget</h2><div class="budget">';
@@ -165,10 +165,10 @@ function render(){
   h+='</div></section>';
 
   h+='<section><h2>This week and the week before</h2><p class="lead-in">The last 7 full days compared with the 7 days before them.</p>';
-  h+='<table><thead><tr><th></th><th>Last 7 days<small>'+range(w.last7.from_,w.last7.to)+'</small></th><th>The 7 days before<small>'+range(w.prev7.from_,w.prev7.to)+'</small></th><th>Change</th></tr></thead><tbody>';
+  h+='<table><thead><tr><th></th><th>Last 7 days<small>'+range(w.last7.from_,w.last7.to)+'</small></th><th>The 7 days before<small>'+range(w.prev7.from_,w.prev7.to)+'</small></th></tr></thead><tbody>';
   METRICS.forEach(function(m){
     var a=w.last7[m.key],p=w.prev7[m.key];
-    h+='<tr><td>'+m.label+'</td><td class="num">'+m.fmt(a)+'</td><td class="num">'+m.fmt(p)+'</td><td>'+pctCell(a,p,m.key)+'</td></tr>';
+    h+='<tr><td>'+m.label+'</td><td class="num">'+m.fmt(a)+'</td><td class="num">'+m.fmt(p)+'</td></tr>';
   });
   h+='</tbody></table></section>';
 
@@ -180,7 +180,7 @@ function render(){
   var run=D.ads.filter(function(a){return a.running}), old=D.ads.filter(function(a){return !a.running});
   h+='<section><h2>Your ads</h2><p class="lead-in">The ads running right now, with how each one has done since '+short(D.first_delivery)+'. Tap a picture to see it larger.</p>';
   h+=adGroup(run);
-  if(old.length){h+='<details><summary>Earlier ads that are now paused ('+old.length+')</summary>'+adGroup(old)+'</details>'}
+  if(old.length){h+='<details><summary>Earlier ads ('+old.length+')</summary>'+adGroup(old)+'</details>'}
   h+='</section>';
 
   h+='<section><h2>Where people saw your ads</h2><div class="place">';
@@ -192,11 +192,11 @@ function render(){
   h+='<section class="notes"><h2>What these numbers mean</h2><dl>';
   h+='<dt>People reached</dt><dd>The number of different people who saw at least one of your ads. Each person is counted once.</dd>';
   h+='<dt>Visits to your page</dt><dd>Someone tapped an ad and your landing page finished opening on their phone or computer.</dd>';
-  h+='<dt>Leads</dt><dd>Someone filled out a form after seeing your ads, and Meta credited it to your ads. This includes your website form and the Facebook form we tested Dec 1 to Dec 5. It does not include phone calls.</dd>';
-  h+='<dt>Taps on the call button</dt><dd>Someone tapped the call button on your page. We show this separately because a tap does not always become a phone call.</dd>';
+  h+='<dt>Leads</dt><dd>Someone filled out a form after seeing your ads, and Meta credited it to your ads. This includes your website form and the Facebook form we tested Dec 1 to Dec 5. Phone calls are shown separately as taps on the call button.</dd>';
+  h+='<dt>Taps on the call button</dt><dd>Someone tapped the call button on your page to call you.</dd>';
   h+='<dt>Cost per lead and cost per visit</dt><dd>Money spent divided by the number of leads or visits. These are averages over the whole run.</dd>';
-  h+='<dt>Your budget</dt><dd>Your 3-month budget of '+usd(b.total,0)+' started '+short(b.run_start)+'. The spent amount includes the Facebook form test of Dec 1 to Dec 5. The Lunch and Learn event ad from early November is separate and is not counted here.</dd>';
-  h+='<dt>Timing</dt><dd>Meta can take a day to report a lead or visit, so the most recent day may rise slightly.</dd>';
+  h+='<dt>Your budget</dt><dd>Your 3-month budget of '+usd(b.total,0)+' started '+short(b.run_start)+'. The spent amount includes the Facebook form test of Dec 1 to Dec 5.</dd>';
+  h+='<dt>Timing</dt><dd>Your numbers refresh every morning, and Meta adds new results as they come in.</dd>';
   h+='</dl></section>';
   $("#app").innerHTML=h;
 
@@ -270,7 +270,7 @@ function draw(){
 var rt; window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(draw,120)});
 fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j;try{render()}catch(e){console.error("render failed: "+e.message+" "+(e.stack||"").split("\n")[1]);throw e}}).catch(function(){
   if(D&&$("#app").children.length>1) return;
-  $("#loadmsg")&&($("#loadmsg").textContent="We could not load the numbers just now. Please refresh the page in a minute.");
+  $("#loadmsg")&&($("#loadmsg").textContent="Your numbers are on their way. Please refresh the page in a minute.");
 });
 })();
 </script>

@@ -33,6 +33,19 @@ main{padding-bottom:30px}
 .win .k{font-size:14.5px;font-weight:700;color:var(--muted)}
 .win .v{font-size:clamp(30px,7vw,42px);font-weight:800;color:var(--teal);line-height:1.1;letter-spacing:-.02em;margin:4px 0}
 .win .s{font-size:14px;color:var(--muted);line-height:1.35}
+.warm{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:16px}
+@media(max-width:760px){.warm{grid-template-columns:1fr}}
+.warm .size{background:linear-gradient(135deg,#0c2229,#1B4552);color:#fff;border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;justify-content:center}
+.warm .size .k{font-size:15px;font-weight:700;color:#F2B58F;letter-spacing:.04em;text-transform:uppercase}
+.warm .size .v{font-size:clamp(34px,7vw,48px);font-weight:800;line-height:1.1;margin:6px 0}
+.warm .size .s{font-size:15px;color:#CFE0E4}
+.warm .info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.warm .info p{margin:0 0 10px;font-size:17px}
+.warm .info p b{color:var(--teal)}
+.warm .res{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}
+.warm .res div{background:var(--bg);border-radius:12px;padding:10px 12px}
+.warm .res span{display:block;font-size:14px;color:var(--muted)}
+.warm .res b{font-size:24px;color:var(--teal)}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.cards{gap:10px}.card{padding:14px 13px}.card .v{font-size:27px}.card .s{font-size:13.5px}.card .k{font-size:14px}.strip .v{font-size:22px}.strip{grid-template-columns:1fr 1fr;gap:10px}}
@@ -238,6 +251,15 @@ function render(){
   h+='</div><div class="chartbox"><svg id="chart" role="img" aria-label="Daily chart"></svg><div class="readout" id="readout" aria-live="polite"></div><div class="legend">Each bar is one full day, starting '+short(D.first_delivery)+'. Today is added tomorrow.</div></div></section>';
 
   var run=D.ads.filter(function(a){return a.running}), old=D.ads.filter(function(a){return !a.running});
+  h+='<section class="warm-aud" id="warm"><h2>Your warm audience</h2><p class="lead-in">People who have already seen your ads and shown interest, and who your follow-up ads speak to again.</p>';
+  (D.warm_audiences||[]).forEach(function(a){
+    var low=a.count_low, hi=a.count_high;
+    var big=(low&&hi&&hi>low)?(n(low)+' to '+n(hi)):(low?('about '+n(low)):'');
+    h+='<div class="warm"><div class="size"><div class="k">People in your warm audience</div><div class="v">'+esc(big)+'</div><div class="s">'+(low&&hi&&hi>low?'Estimated by Meta':'')+'</div></div>';
+    h+='<div class="info"><p><b>Who they are.</b> '+esc(a.who)+'</p>'+(a.stay_text?'<p><b>How long they stay.</b> '+esc(a.stay_text)+'</p>':'');
+    h+='<p><b>Your follow-up ads'+(a.retarget_since?' since '+esc(a.retarget_since):'')+'.</b></p><div class="res"><div><span>People reached with follow-up ads</span><b>'+n(a.reached)+'</b></div><div><span>Visits to your page</span><b>'+n(a.page_visits)+'</b></div></div></div></div>';
+  });
+  h+='</section>';
   h+='<section><h2>Your ads</h2><p class="lead-in">The ads running right now, with how each one has done since '+short(D.first_delivery)+'. Tap a picture to see it larger.</p>';
   h+=adGroup(run);
   if(old.length){h+='<details><summary>Earlier ads ('+old.length+')</summary>'+adGroup(old)+'</details>'}
@@ -252,7 +274,8 @@ function render(){
   h+='<section class="notes"><h2>What these numbers mean</h2><dl>';
   h+='<dt>Signed contracts and signed work for every $1</dt><dd>The value of contracts signed by homeowners who came from your ads, divided by the total spent on ads.</dd>';
   h+='<dt>New customers and leads</dt><dd>Homeowners who reached Remarkable from your ads: by your website form, by the Facebook form, or by calling the number shown on your ad page.</dd>';
-  h+='<dt>People reached</dt><dd>The number of different people who saw at least one of your ads. Each person is counted once.</dd>';
+  h+='<dt>Your warm audience</dt><dd>People who watched a good part of your Offer Video. They already know your work, so your follow-up ads remind them about Remarkable and your offer.</dd>
+  <dt>People reached</dt><dd>The number of different people who saw at least one of your ads. Each person is counted once.</dd>';
   h+='<dt>Visits to your page</dt><dd>Someone tapped an ad and your landing page finished opening on their phone or computer.</dd>';
   h+='<dt>Form leads</dt><dd>Someone filled out a form after seeing your ads, and Meta credited it to your ads. This includes your website form and the Facebook form we tested Dec 1 to Dec 5.</dd>';
   h+='<dt>Taps on the call button</dt><dd>Someone tapped the call button on your page to call you.</dd>';

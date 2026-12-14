@@ -1,7 +1,7 @@
 {
  "client": "Remarkable Home Remodeling",
- "updated_pt": "Mon Dec 14, 2026 8:52 AM PT",
- "updated_iso": "2026-12-14T08:52:28-08:00",
+ "updated_pt": "Mon Dec 14, 2026 9:07 AM PT",
+ "updated_iso": "2026-12-14T09:07:29-08:00",
  "first_delivery": "2026-10-26",
  "first_delivery_label": "Oct 26",
  "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 12,604 people, brought 253 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
@@ -10,8 +10,8 @@
  "last_lead_label": "Dec 1",
  "budget": {
   "total": 3600.0,
-  "spent": 2351.13,
-  "remaining": 1248.87,
+  "spent": 2351.2,
+  "remaining": 1248.8,
   "pct_used": 65.3,
   "run_start": "2026-10-14",
   "run_end": "2027-01-14",
@@ -21,14 +21,14 @@
   "pct_time": 66.3
  },
  "totals": {
-  "spend": 2351.13,
+  "spend": 2351.2,
   "reach": 12604,
-  "impressions": 30861,
+  "impressions": 30862,
   "link_clicks": 421,
   "page_visits": 253,
   "leads": 3,
   "call_taps": 3,
-  "cost_per_lead": 783.71,
+  "cost_per_lead": 783.73,
   "cost_per_visit": 9.29
  },
  "lead_sources": {
@@ -39,9 +39,9 @@
   "last7": {
    "from_": "2026-12-07",
    "to": "2026-12-13",
-   "spend": 340.94,
+   "spend": 341.01,
    "reach": 1910,
-   "impressions": 3454,
+   "impressions": 3455,
    "link_clicks": 44,
    "page_visits": 30,
    "leads": 0,
@@ -551,9 +551,9 @@
   },
   {
    "date": "2026-12-13",
-   "spend": 65.52,
+   "spend": 65.59,
    "reach": 480,
-   "impressions": 652,
+   "impressions": 653,
    "link_clicks": 7,
    "page_visits": 6,
    "leads": 0,
@@ -617,9 +617,9 @@
    "status": "Running",
    "running": true,
    "thumb": "thumbs/ad-120254012235880514.jpg",
-   "spend": 63.81,
+   "spend": 63.88,
    "reach": 312,
-   "impressions": 996,
+   "impressions": 997,
    "link_clicks": 13,
    "page_visits": 11,
    "leads": 0,
@@ -765,7 +765,7 @@
   {
    "name": "Instagram",
    "reach": 4300,
-   "impressions": 9242,
+   "impressions": 9243,
    "link_clicks": 103,
    "share_pct": 29.9
   },
@@ -850,7 +850,7 @@
  "wins": {
   "contract_value": 7545,
   "contracts_signed": 1,
-  "spend": 2351.13,
+  "spend": 2351.2,
   "return_per_dollar": 3.21,
   "leads_total": 4,
   "meta_form_leads": 3,
@@ -858,5 +858,22 @@
   "site_visits_booked": 1,
   "call_taps": 3,
   "checked_pt": "Mon Dec 14, 2026 8:55 AM PT"
- }
+ },
+ "warm_audiences": [
+  {
+   "id": "120253932129970514",
+   "name": "RHR - Offer Video 50% Viewers - FB+IG",
+   "size_text": "about 1,000 to 1,200 people",
+   "count_low": 1000,
+   "count_high": 1200,
+   "who": "People who watched at least half of your Offer Video on Facebook or Instagram.",
+   "retention_days": 365,
+   "stay_text": "They stay in this audience for up to 365 days after they watch.",
+   "retarget_since": "Nov 11",
+   "reached": 672,
+   "page_visits": 55,
+   "link_clicks": 74,
+   "spend": 313.44
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T06:56:50-08:00",
- "generatedAtLabel": "Mon Dec 14, 2026 6:56 AM PT",
+ "generatedAt": "2026-12-14T15:55:52-08:00",
+ "generatedAtLabel": "Mon Dec 14, 2026 3:55 PM PT",
  "source": "SocialPilot QueuedPosts",
  "rawRows": 23,
  "clients": [
@@ -17,8 +17,8 @@
    "furthest": null
   },
   "East Lawn": {
-   "total": 7,
-   "video": 3,
+   "total": 6,
+   "video": 2,
    "nonvideo": 4,
    "furthest": "2026-12-29"
   },
@@ -29,45 +29,13 @@
    "furthest": "2026-12-18"
   },
   "SactoMoFo": {
-   "total": 1,
-   "video": 1,
+   "total": 0,
+   "video": 0,
    "nonvideo": 0,
-   "furthest": "2026-12-14"
+   "furthest": null
   }
  },
  "posts": [
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-14T09:00",
-   "date": "2026-12-14",
-   "time": "9:00 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "From sunny park gatherings to busy job-site crew lunches, food trucks turn any crowd into a real event. Street tacos, banh mi, loaded fries, burgers, and more - all served fast and fresh so everyone gets what they want.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/828d7ff9-3855-42de-8c9b-78ff8b5b6074.jpeg",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-14T12:30",
-   "date": "2026-12-14",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Shaded walkways, tall pines, and open green lawns give East Lawn East Sacramento a timeless sense of calm. Every corner of the historic grounds reflects generations of care for the families who gather here.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1796189158297-T-0ZSXhHI.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "RHR",
    "datetime": "2026-12-15T12:30",

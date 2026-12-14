@@ -1,17 +1,17 @@
 {
  "client": "Remarkable Home Remodeling",
- "updated_pt": "Mon Dec 14, 2026 8:38 AM PT",
- "updated_iso": "2026-12-14T08:38:08-08:00",
+ "updated_pt": "Mon Dec 14, 2026 8:52 AM PT",
+ "updated_iso": "2026-12-14T08:52:28-08:00",
  "first_delivery": "2026-10-26",
  "first_delivery_label": "Oct 26",
- "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 12,604 people, brought 253 visits to your page, and produced 3 leads.",
+ "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 12,604 people, brought 253 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
  "delivering": true,
  "last_lead_date": "2026-12-01",
  "last_lead_label": "Dec 1",
  "budget": {
   "total": 3600.0,
-  "spent": 2350.89,
-  "remaining": 1249.11,
+  "spent": 2351.13,
+  "remaining": 1248.87,
   "pct_used": 65.3,
   "run_start": "2026-10-14",
   "run_end": "2027-01-14",
@@ -21,14 +21,14 @@
   "pct_time": 66.3
  },
  "totals": {
-  "spend": 2350.89,
+  "spend": 2351.13,
   "reach": 12604,
-  "impressions": 30859,
+  "impressions": 30861,
   "link_clicks": 421,
   "page_visits": 253,
   "leads": 3,
   "call_taps": 3,
-  "cost_per_lead": 783.63,
+  "cost_per_lead": 783.71,
   "cost_per_visit": 9.29
  },
  "lead_sources": {
@@ -39,9 +39,9 @@
   "last7": {
    "from_": "2026-12-07",
    "to": "2026-12-13",
-   "spend": 340.7,
+   "spend": 340.94,
    "reach": 1910,
-   "impressions": 3452,
+   "impressions": 3454,
    "link_clicks": 44,
    "page_visits": 30,
    "leads": 0,
@@ -61,7 +61,7 @@
   "change_pct": {
    "spend": -31.4,
    "reach": -26.8,
-   "impressions": -36.7,
+   "impressions": -36.6,
    "link_clicks": -35.3,
    "page_visits": 172.7,
    "leads": -100.0,
@@ -551,9 +551,9 @@
   },
   {
    "date": "2026-12-13",
-   "spend": 65.28,
+   "spend": 65.52,
    "reach": 480,
-   "impressions": 650,
+   "impressions": 652,
    "link_clicks": 7,
    "page_visits": 6,
    "leads": 0,
@@ -569,9 +569,9 @@
    "status": "Running",
    "running": true,
    "thumb": "thumbs/ad-120253849106610514.jpg",
-   "spend": 1527.09,
+   "spend": 1527.6,
    "reach": 9715,
-   "impressions": 19739,
+   "impressions": 19742,
    "link_clicks": 219,
    "page_visits": 118,
    "leads": 2,
@@ -758,7 +758,7 @@
   {
    "name": "Facebook",
    "reach": 8803,
-   "impressions": 21412,
+   "impressions": 21414,
    "link_clicks": 312,
    "share_pct": 69.4
   },
@@ -776,5 +776,87 @@
    "link_clicks": 6,
    "share_pct": 0.7
   }
- ]
+ ],
+ "leads": [
+  {
+   "id": "L4",
+   "display_name": "Lucy M.",
+   "city": "Sacramento area",
+   "project": "Remodeling inquiry, 1 to 3 month timeline",
+   "when_iso": "2026-12-01T19:29:00-08:00",
+   "channel": "facebook_form",
+   "channel_label": "Facebook form",
+   "ad_id": "120254232531130514",
+   "status_key": "new",
+   "status_label": "New lead",
+   "contract_value": null,
+   "contract_signed_date": null,
+   "site_visit_booked": false,
+   "ad_name": "Get Quote Form",
+   "ad_thumb": "thumbs/ad-120254232531130514.jpg"
+  },
+  {
+   "id": "L3",
+   "display_name": "Rala D.",
+   "city": "Sacramento area",
+   "project": "Bathroom remodel: tub to shower",
+   "when_iso": "2026-11-17T07:21:00-08:00",
+   "channel": "website_form",
+   "channel_label": "Website form",
+   "ad_id": "120253849106610514",
+   "status_key": "in_conversation",
+   "status_label": "In conversation with Remarkable",
+   "contract_value": null,
+   "contract_signed_date": null,
+   "site_visit_booked": false,
+   "ad_name": "Offer Video",
+   "ad_thumb": "thumbs/ad-120253849106610514.jpg"
+  },
+  {
+   "id": "L2",
+   "display_name": "Mike A.",
+   "city": "Roseville",
+   "project": "Second-story addition over the garage",
+   "when_iso": "2026-11-16T11:29:00-08:00",
+   "channel": "website_form",
+   "channel_label": "Website form",
+   "ad_id": "120253849106610514",
+   "status_key": "site_visit",
+   "status_label": "Site visit stage",
+   "contract_value": null,
+   "contract_signed_date": null,
+   "site_visit_booked": true,
+   "ad_name": "Offer Video",
+   "ad_thumb": "thumbs/ad-120253849106610514.jpg"
+  },
+  {
+   "id": "L1",
+   "display_name": "Doreun R.",
+   "city": "Folsom",
+   "project": "Remodeling project",
+   "when_iso": "2026-11-09T02:50:00-08:00",
+   "channel": "call_from_ad",
+   "channel_label": "Call from your ad",
+   "ad_id": "120253849106610514",
+   "status_key": "contract_signed",
+   "status_label": "Contract signed",
+   "contract_value": 7545,
+   "contract_signed_date": "2026-11-24",
+   "site_visit_booked": false,
+   "ad_name": "Offer Video",
+   "ad_thumb": "thumbs/ad-120253849106610514.jpg"
+  }
+ ],
+ "wins": {
+  "contract_value": 7545,
+  "contracts_signed": 1,
+  "spend": 2351.13,
+  "return_per_dollar": 3.21,
+  "leads_total": 4,
+  "meta_form_leads": 3,
+  "calls_from_ads": 1,
+  "site_visits_booked": 1,
+  "call_taps": 3,
+  "checked_pt": "Mon Dec 14, 2026 8:55 AM PT"
+ }
 }

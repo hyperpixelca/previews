@@ -7,7 +7,7 @@
 <title>Remarkable Home Remodeling - Your Facebook and Instagram Ads</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <style>
-:root{--teal:#112E36;--orange:#D4642C;--slate:#415A77;--char:#333333;--bg:#F6F4F0;--card:#FFFFFF;--line:#E3DED5;--muted:#5C6368;--green:#2F7D4F;--soft:#FBEDE5;
+:root{--teal:#112E36;--teal2:#1B4552;--orange:#D4642C;--slate:#415A77;--char:#333333;--bg:#F6F4F0;--card:#FFFFFF;--line:#E3DED5;--muted:#5C6368;--green:#2F7D4F;--soft:#FBEDE5;--gold:#E7A23A;
 --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -17,33 +17,71 @@ body{margin:0;background:var(--bg);color:var(--char);font-family:var(--sans);fon
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .topbar img{height:46px;width:auto;display:block}
 .topbar .tag{font-size:14px;color:var(--muted)}
-.hero{background:var(--teal);color:#fff}
-.hero .wrap{padding-top:34px;padding-bottom:36px}
-.hero h1{margin:0 0 10px;font-size:clamp(28px,5.5vw,42px);line-height:1.1;letter-spacing:-.01em}
-.hero p.status{margin:0 0 12px;font-size:clamp(18px,3.2vw,22px);line-height:1.4;max-width:760px;color:#fff}
-.hero .upd{font-size:14px;color:#BFD0D4}
-.hero .bar{height:5px;width:90px;background:var(--orange);border-radius:3px;margin-bottom:18px}
+.hero{background:radial-gradient(1200px 400px at 85% -10%,#2a6272 0%,rgba(42,98,114,0) 60%),linear-gradient(135deg,#0c2229 0%,var(--teal) 55%,var(--teal2) 100%);color:#fff}
+.hero .wrap{padding-top:36px;padding-bottom:70px}
+.eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#F2B58F;font-weight:700;margin:0 0 10px}
+.hero h1{margin:0 0 12px;font-size:clamp(32px,7vw,56px);line-height:1.05;letter-spacing:-.02em;font-weight:800}
+.hero h1 em{font-style:normal;color:#F59B63}
+.hero p.status{margin:0 0 12px;font-size:clamp(18px,3.2vw,22px);line-height:1.4;max-width:780px;color:#E6EFF1}
+.hero .upd{font-size:14px;color:#A9C2C8}
 main{padding-bottom:30px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-22px;position:relative}
+.wins{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-48px;position:relative}
+@media(max-width:900px){.wins{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.wins{gap:10px}}
+.win{background:#fff;border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:16px;padding:16px 16px 14px;box-shadow:0 10px 28px rgba(17,46,54,.14)}
+.win.g{border-top-color:var(--green)}
+.win .k{font-size:14.5px;font-weight:700;color:var(--muted)}
+.win .v{font-size:clamp(30px,7vw,42px);font-weight:800;color:var(--teal);line-height:1.1;letter-spacing:-.02em;margin:4px 0}
+.win .s{font-size:14px;color:var(--muted);line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:480px){.cards{grid-template-columns:1fr 1fr;gap:10px}.card{padding:14px 13px}.card .v{font-size:27px}.card .s{font-size:13.5px}.card .k{font-size:14px}.strip .v{font-size:22px}.strip{grid-template-columns:1fr 1fr;gap:10px}}
+@media(max-width:480px){.cards{gap:10px}.card{padding:14px 13px}.card .v{font-size:27px}.card .s{font-size:13.5px}.card .k{font-size:14px}.strip .v{font-size:22px}.strip{grid-template-columns:1fr 1fr;gap:10px}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;box-shadow:0 1px 3px rgba(17,46,54,.06)}
 .card .k{font-size:15px;font-weight:600;color:var(--muted)}
-.card .v{font-size:clamp(32px,6vw,40px);font-weight:800;color:var(--teal);line-height:1.15;letter-spacing:-.01em;margin:4px 0}
+.card .v{font-size:clamp(30px,6vw,38px);font-weight:800;color:var(--teal);line-height:1.15;letter-spacing:-.01em;margin:4px 0}
 .card .s{font-size:14.5px;color:var(--muted);line-height:1.4}
 .meter{height:10px;background:#E8E4DC;border-radius:6px;overflow:hidden;margin:8px 0 4px}
 .meter span{display:block;height:100%;background:var(--orange);border-radius:6px}
 .meter.t span{background:var(--slate)}
-section{margin-top:34px}
-h2{font-size:clamp(22px,4vw,28px);line-height:1.2;margin:0 0 6px;color:var(--teal);letter-spacing:-.01em}
+section{margin-top:38px}
+h2{font-size:clamp(23px,4.2vw,30px);line-height:1.2;margin:0 0 6px;color:var(--teal);letter-spacing:-.01em}
 h2:after{content:"";display:block;width:44px;height:4px;background:var(--orange);border-radius:2px;margin-top:8px}
 .lead-in{margin:10px 0 16px;color:var(--muted);font-size:16px;max-width:760px}
-.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:14px}
 .strip .card{padding:14px 16px}
 .strip .v{font-size:26px}
 .budget{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:700px){.budget{grid-template-columns:1fr}}
 .big{font-size:20px;font-weight:700;color:var(--teal)}
+.people{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:760px){.people{grid-template-columns:1fr}}
+.person{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 6px 20px rgba(17,46,54,.08);position:relative;overflow:hidden}
+.person.won{border:2px solid var(--green);background:linear-gradient(180deg,#F1F9F4 0%,#fff 55%)}
+.person .top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.avatar{flex:0 0 52px;height:52px;width:52px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+.person.won .avatar{background:var(--green)}
+.person h3{margin:0;font-size:21px;line-height:1.2;color:var(--teal)}
+.person .city{font-size:15px;color:var(--muted)}
+.pill{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:4px 12px;margin:0 0 10px}
+.pill.contract_signed{background:var(--green);color:#fff}
+.pill.site_visit{background:#E3EAF2;color:var(--slate)}
+.pill.in_conversation{background:#DCEFF1;color:#1B5361}
+.pill.new{background:var(--soft);color:#9A4216}
+.value{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.person .proj{font-size:17px;font-weight:600;color:var(--char);margin:0 0 10px}
+.person dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:15px}
+.person dt{color:var(--muted)}
+.person dd{margin:0;font-weight:600}
+.person .adref{display:flex;align-items:center;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.person .adref img{width:44px;height:44px;border-radius:8px;object-fit:cover}
+.journey{display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.step{padding:18px 12px;text-align:center;position:relative;border-right:1px solid var(--line)}
+.step:last-child{border-right:0;background:#F1F9F4}
+.step .n{font-size:clamp(24px,5vw,36px);font-weight:800;color:var(--teal);line-height:1.1}
+.step:last-child .n{color:var(--green)}
+.step .l{font-size:14.5px;color:var(--muted);margin-top:4px;line-height:1.3}
+.step:not(:last-child):after{content:"";position:absolute;right:-9px;top:50%;margin-top:-9px;width:16px;height:16px;background:#fff;border-top:1px solid var(--line);border-right:1px solid var(--line);transform:rotate(45deg);z-index:1}
+@media(max-width:640px){.journey{grid-template-columns:1fr}.step{border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;text-align:left;padding:12px 16px}.step .n{min-width:92px}.step:last-child{border-bottom:0}.step:not(:last-child):after{display:none}}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:16px}
 th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line)}
 th:first-child,td:first-child{text-align:left}
@@ -51,7 +89,6 @@ thead th{background:var(--teal);color:#fff;font-weight:600;font-size:14.5px;line
 thead th small{display:block;font-weight:400;color:#BFD0D4;font-size:13px}
 tbody tr:last-child td{border-bottom:0}
 td.num{font-variant-numeric:tabular-nums;font-weight:600}
-.up{color:var(--green);font-weight:600}.down{color:#A63D1E;font-weight:600}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
 .tab{font:inherit;font-size:15px;font-weight:600;border:2px solid var(--teal);background:#fff;color:var(--teal);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
 .tab[aria-pressed="true"]{background:var(--teal);color:#fff}
@@ -61,13 +98,13 @@ td.num{font-variant-numeric:tabular-nums;font-weight:600}
 #chart text{font-family:var(--sans)}
 .readout{margin:10px 6px 4px;font-size:15.5px;min-height:3.2em;color:var(--char)}
 .readout b{color:var(--teal)}
+.readout .hl{display:inline-block;background:var(--soft);color:#9A4216;font-weight:700;border-radius:8px;padding:1px 8px;margin-top:4px}
 .legend{font-size:14px;color:var(--muted);margin:2px 6px 8px}
 .ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:14px}
 @media(max-width:480px){.ads{grid-template-columns:1fr}}
 .ad{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
 .ad .th{flex:0 0 108px}
 .ad .th img{width:108px;height:108px;object-fit:cover;border-radius:10px;display:block;background:#E8E4DC}
-.ad .th a{display:block}
 .ad h3{margin:0;font-size:18px;line-height:1.25;color:var(--teal)}
 .ad .meta{font-size:14px;color:var(--muted);margin:2px 0 8px}
 .chip{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;margin-right:6px;background:#E6F1EA;color:var(--green)}
@@ -78,7 +115,7 @@ td.num{font-variant-numeric:tabular-nums;font-weight:600}
 .kv div b{font-size:17px;color:var(--char)}
 details{margin-top:14px}
 summary{cursor:pointer;font-weight:700;color:var(--teal);font-size:17px;padding:10px 0}
-.grp{font-size:15px;font-weight:700;color:var(--slate);margin:18px 0 8px;text-transform:none}
+.grp{font-size:15px;font-weight:700;color:var(--slate);margin:18px 0 8px}
 .place{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .prow{display:grid;grid-template-columns:110px 1fr 210px;gap:12px;align-items:center;padding:8px 0;font-size:16px}
 .prow .pb{height:14px;background:#E8E4DC;border-radius:7px;overflow:hidden}
@@ -97,16 +134,15 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 40px;colo
   <div class="tag">Facebook and Instagram ads, prepared by Hyper Pixel</div>
 </div></div>
 <div class="hero"><div class="wrap">
-  <div class="bar"></div>
-  <h1>How your ads are doing</h1>
+  <p class="eyebrow">Your ads dashboard</p>
+  <h1 id="h1">How your ads are doing</h1>
   <p class="status" id="status">Loading your numbers...</p>
   <div class="upd" id="upd"></div>
 </div></div>
 <main class="wrap">
   <div id="app"><div class="err" id="loadmsg">Loading...</div></div>
 </main>
-<footer><div class="wrap">Numbers come straight from Meta (Facebook and Instagram) and refresh every morning. Totals at the top include today so far. This page is for you.</div></footer>
-
+<footer><div class="wrap">Numbers come straight from Meta (Facebook and Instagram) and your customer records, and refresh every morning. Totals at the top include today so far. This page is for you.</div></footer>
 <script>
 (function(){
 "use strict";
@@ -120,44 +156,71 @@ function pd(iso){var p=iso.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
 function short(iso){var d=pd(iso);return MON[d.getMonth()]+" "+d.getDate()}
 function long(iso){var d=pd(iso);return DOW[d.getDay()]+" "+MON[d.getMonth()]+" "+d.getDate()}
 function range(a,b){return short(a)+" to "+short(b)}
-
+function whenPT(iso){return new Date(iso).toLocaleString("en-US",{timeZone:"America/Los_Angeles",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" PT"}
+function dayPT(iso){return new Date(iso).toLocaleDateString("en-CA",{timeZone:"America/Los_Angeles"})}
 var METRICS=[
- {key:"spend",label:"Money spent",fmt:function(v){return usd(v)},axis:function(v){return usd(v,0)},word:"spent"},
- {key:"reach",label:"People reached",fmt:n,axis:n,word:"people reached"},
- {key:"link_clicks",label:"Taps that opened your page",fmt:n,axis:n,word:"taps on your ads that opened your page"},
- {key:"page_visits",label:"Visits to your page",fmt:n,axis:n,word:"visits to your page"},
- {key:"leads",label:"Leads",fmt:n,axis:n,word:"leads"},
- {key:"call_taps",label:"Taps on the call button",fmt:n,axis:n,word:"taps on the call button"}
+ {key:"spend",label:"Money spent",fmt:function(v){return usd(v)},axis:function(v){return usd(v,0)}},
+ {key:"reach",label:"People reached",fmt:n,axis:n},
+ {key:"link_clicks",label:"Taps that opened your page",fmt:n,axis:n},
+ {key:"page_visits",label:"Visits to your page",fmt:n,axis:n},
+ {key:"leads",label:"Leads",fmt:n,axis:n},
+ {key:"call_taps",label:"Taps on the call button",fmt:n,axis:n}
 ];
 var D=null, cur="spend", sel=null;
 
-function pctCell(c,p,key){
-  if(key==="leads"||key==="call_taps"||p===0||p==null) return "";
-  var ch=(c-p)/p*100; if(Math.abs(ch)<0.5) return "same";
-  var r=Math.round(Math.abs(ch));
-  return (ch>0?'<span class="up">up '+r+'%</span>':'<span class="down">down '+r+'%</span>');
+function initials(name){return name.split(" ").map(function(p){return p.charAt(0)}).join("").slice(0,2).toUpperCase()}
+
+function personCard(l){
+  var won=l.status_key==="contract_signed";
+  var h='<div class="person'+(won?' won':'')+'"><div class="top"><div class="avatar">'+esc(initials(l.display_name))+'</div><div><h3>'+esc(l.display_name)+'</h3><div class="city">'+esc(l.city)+'</div></div></div>';
+  h+='<span class="pill '+esc(l.status_key)+'">'+esc(l.status_label)+'</span>';
+  if(won&&l.contract_value) h+='<div class="value">'+usd(l.contract_value,0)+' signed</div>';
+  h+='<p class="proj">'+esc(l.project)+'</p><dl><dt>Came in</dt><dd>'+esc(l.channel_label)+'</dd><dt>When</dt><dd>'+esc(whenPT(l.when_iso))+'</dd>';
+  if(won&&l.contract_signed_date) h+='<dt>Contract</dt><dd>Signed '+short(l.contract_signed_date)+'</dd>';
+  h+='</dl>';
+  if(l.ad_name) h+='<div class="adref">'+((l.ad_thumb&&!/Get Quote/.test(l.ad_name))?'<img src="'+esc(l.ad_thumb)+'" alt="">':'')+'<span>From your ad: <b>'+esc(l.ad_name)+'</b></span></div>';
+  return h+'</div>';
 }
 
 function render(){
-  var b=D.budget,t=D.totals,w=D.windows;
+  var b=D.budget,t=D.totals,w=D.windows,W=D.wins||{},L=D.leads||[];
+  var hasWins=W.contract_value>0;
+  $("#h1").innerHTML=hasWins?'<em>'+usd(W.contract_value,0)+'</em> in signed work from your ads':'How your ads are doing';
   $("#status").textContent=D.status_line;
   $("#upd").textContent="Last updated "+D.updated_pt;
-  var leadSub=[];
-  if(D.lead_sources.website_form) leadSub.push(D.lead_sources.website_form+" from your website form");
-  if(D.lead_sources.facebook_form) leadSub.push(D.lead_sources.facebook_form+" from the December Facebook form test");
   var h='';
-  h+='<div class="cards">';
+  if(L.length){
+    h+='<div class="wins">';
+    h+='<div class="win g"><div class="k">Signed contracts</div><div class="v">'+usd(W.contract_value,0)+'</div><div class="s">'+n(W.contracts_signed)+' contract signed from your ads</div></div>';
+    h+='<div class="win g"><div class="k">Signed work for every $1 spent</div><div class="v">'+(W.return_per_dollar!=null?usd(W.return_per_dollar,2):"n/a")+'</div><div class="s">'+usd(W.contract_value,0)+' signed on '+usd(W.spend)+' of ads</div></div>';
+    h+='<div class="win"><div class="k">New customers and leads</div><div class="v">'+n(W.leads_total)+'</div><div class="s">'+n(W.meta_form_leads)+' from forms and '+n(W.calls_from_ads)+' call from your ad</div></div>';
+    h+='<div class="win"><div class="k">Site visits booked</div><div class="v">'+n(W.site_visits_booked)+'</div><div class="s">Roseville addition project</div></div>';
+    h+='</div>';
+    h+='<section><h2>Your new customers and leads</h2><p class="lead-in">Real homeowners who reached Remarkable from your ads, newest first.</p><div class="people">';
+    L.slice().sort(function(x,y){var a=x.status_key==='contract_signed'?1:0,b=y.status_key==='contract_signed'?1:0;return b-a||(y.when_iso>x.when_iso?1:-1)}).forEach(function(l){h+=personCard(l)});
+    h+='</div></section>';
+    h+='<section><h2>From ad to signed project</h2><div class="journey">';
+    h+='<div class="step"><div class="n">'+n(t.reach)+'</div><div class="l">People who saw your ads</div></div>';
+    h+='<div class="step"><div class="n">'+n(t.page_visits)+'</div><div class="l">Visits to your page</div></div>';
+    h+='<div class="step"><div class="n">'+n(W.leads_total)+'</div><div class="l">Leads and calls from your ads</div></div>';
+    h+='<div class="step"><div class="n">'+n(W.site_visits_booked)+'</div><div class="l">Site visit booked</div></div>';
+    h+='<div class="step"><div class="n">'+n(W.contracts_signed)+'</div><div class="l">Contract signed</div></div>';
+    h+='</div></section>';
+  }
+  h+='<section><h2>Your ad numbers</h2><div class="cards" style="margin-top:6px">';
   h+='<div class="card"><div class="k">Spent so far</div><div class="v">'+usd(b.spent)+'</div><div class="meter"><span style="width:'+Math.min(100,b.pct_used)+'%"></span></div><div class="s">'+b.pct_used.toFixed(0)+'% of your '+usd(b.total,0)+' budget</div></div>';
   h+='<div class="card"><div class="k">People reached</div><div class="v">'+n(t.reach)+'</div><div class="s">Different people who saw your ads since '+short(D.first_delivery)+'</div></div>';
   h+='<div class="card"><div class="k">Visits to your page</div><div class="v">'+n(t.page_visits)+'</div><div class="s">Times someone tapped an ad and your page opened</div></div>';
-  h+='<div class="card"><div class="k">Leads</div><div class="v">'+n(t.leads)+'</div><div class="s">'+esc(leadSub.join(", "))+(D.last_lead_label?'. Most recent: '+D.last_lead_label+'.':'')+'</div></div>';
+  var leadSub=[];
+  if(D.lead_sources.website_form) leadSub.push(D.lead_sources.website_form+" from your website form");
+  if(D.lead_sources.facebook_form) leadSub.push(D.lead_sources.facebook_form+" from the December Facebook form test");
+  h+='<div class="card"><div class="k">Form leads</div><div class="v">'+n(t.leads)+'</div><div class="s">'+esc(leadSub.join(", "))+(D.last_lead_label?'. Most recent: '+D.last_lead_label+'.':'')+'</div></div>';
   h+='</div>';
   h+='<div class="strip">';
-  h+='<div class="card"><div class="k">Taps on the call button</div><div class="v">'+n(t.call_taps)+'</div><div class="s">People who tapped to call you from your page.</div></div>';
+  h+='<div class="card"><div class="k">Taps on the call button</div><div class="v">'+n(t.call_taps)+'</div><div class="s">People who tapped to call you from your page.'+(W.calls_from_ads?' One call from your ad became a signed contract.':'')+'</div></div>';
   h+='<div class="card"><div class="k">Average cost per visit to your page</div><div class="v">'+(t.cost_per_visit!=null?usd(t.cost_per_visit):"n/a")+'</div><div class="s">Money spent divided by visits</div></div>';
-  h+='<div class="card"><div class="k">Average cost per lead</div><div class="v">'+(t.cost_per_lead!=null?usd(t.cost_per_lead):"n/a")+'</div><div class="s">Money spent divided by leads</div></div>';
   h+='<div class="card"><div class="k">Times your ads were shown</div><div class="v">'+n(t.impressions)+'</div><div class="s">Total times your ads appeared on screens</div></div>';
-  h+='</div>';
+  h+='</div></section>';
 
   h+='<section><h2>Your 3-month budget</h2><div class="budget">';
   h+='<div class="card"><div class="k">Budget used</div><div class="big">'+usd(b.spent)+' of '+usd(b.total,0)+'</div><div class="meter"><span style="width:'+Math.min(100,b.pct_used)+'%"></span></div><div class="s">'+usd(b.remaining)+' of the budget is left.</div></div>';
@@ -166,10 +229,7 @@ function render(){
 
   h+='<section><h2>This week and the week before</h2><p class="lead-in">The last 7 full days compared with the 7 days before them.</p>';
   h+='<table><thead><tr><th></th><th>Last 7 days<small>'+range(w.last7.from_,w.last7.to)+'</small></th><th>The 7 days before<small>'+range(w.prev7.from_,w.prev7.to)+'</small></th></tr></thead><tbody>';
-  METRICS.forEach(function(m){
-    var a=w.last7[m.key],p=w.prev7[m.key];
-    h+='<tr><td>'+m.label+'</td><td class="num">'+m.fmt(a)+'</td><td class="num">'+m.fmt(p)+'</td></tr>';
-  });
+  METRICS.forEach(function(m){h+='<tr><td>'+m.label+'</td><td class="num">'+m.fmt(w.last7[m.key])+'</td><td class="num">'+m.fmt(w.prev7[m.key])+'</td></tr>'});
   h+='</tbody></table></section>';
 
   h+='<section><h2>Day by day</h2><p class="lead-in">Pick what you want to see. Tap or click any bar to read that day.</p>';
@@ -190,11 +250,13 @@ function render(){
   h+='</div></section>';
 
   h+='<section class="notes"><h2>What these numbers mean</h2><dl>';
+  h+='<dt>Signed contracts and signed work for every $1</dt><dd>The value of contracts signed by homeowners who came from your ads, divided by the total spent on ads.</dd>';
+  h+='<dt>New customers and leads</dt><dd>Homeowners who reached Remarkable from your ads: by your website form, by the Facebook form, or by calling the number shown on your ad page.</dd>';
   h+='<dt>People reached</dt><dd>The number of different people who saw at least one of your ads. Each person is counted once.</dd>';
   h+='<dt>Visits to your page</dt><dd>Someone tapped an ad and your landing page finished opening on their phone or computer.</dd>';
-  h+='<dt>Leads</dt><dd>Someone filled out a form after seeing your ads, and Meta credited it to your ads. This includes your website form and the Facebook form we tested Dec 1 to Dec 5. Phone calls are shown separately as taps on the call button.</dd>';
+  h+='<dt>Form leads</dt><dd>Someone filled out a form after seeing your ads, and Meta credited it to your ads. This includes your website form and the Facebook form we tested Dec 1 to Dec 5.</dd>';
   h+='<dt>Taps on the call button</dt><dd>Someone tapped the call button on your page to call you.</dd>';
-  h+='<dt>Cost per lead and cost per visit</dt><dd>Money spent divided by the number of leads or visits. These are averages over the whole run.</dd>';
+  h+='<dt>Cost per visit</dt><dd>Money spent divided by the number of visits. This is an average over the whole run.</dd>';
   h+='<dt>Your budget</dt><dd>Your 3-month budget of '+usd(b.total,0)+' started '+short(b.run_start)+'. The spent amount includes the Facebook form test of Dec 1 to Dec 5.</dd>';
   h+='<dt>Timing</dt><dd>Your numbers refresh every morning, and Meta adds new results as they come in.</dd>';
   h+='</dl></section>';
@@ -223,7 +285,6 @@ function adGroup(list){
   });
   return h;
 }
-
 function niceMax(v,int){
   if(v<=0) return int?1:1;
   var p=Math.pow(10,Math.floor(Math.log10(v))), f=v/p, m=f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10;
@@ -265,7 +326,10 @@ function draw(){
   svg.querySelectorAll(".hit").forEach(function(r){r.addEventListener("click",function(){sel=+r.getAttribute("data-i");draw()})});
   var d=data[sel], today=(D.updated_iso||"").slice(0,10)===d.date;
   $("#readout").innerHTML='<b>'+long(d.date)+(today?' (today so far)':'')+':</b> '+usd(d.spend)+' spent, '+n(d.reach)+' people reached, '+n(d.link_clicks)+' taps that opened your page, '+n(d.page_visits)+' visits to your page, '+n(d.leads)+' '+(d.leads===1?'lead':'leads')+', '+n(d.call_taps)+' '+(d.call_taps===1?'tap':'taps')+' on the call button.';
+  var ev=(D.leads||[]).filter(function(l){return dayPT(l.when_iso)===d.date});
+  if(ev.length){$("#readout").innerHTML+='<br><span class="hl">'+ev.map(function(l){return esc(l.display_name)+' came in: '+esc(l.channel_label.toLowerCase())}).join(', ')+'</span>'}
 }
+
 
 var rt; window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(draw,120)});
 fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j;try{render()}catch(e){console.error("render failed: "+e.message+" "+(e.stack||"").split("\n")[1]);throw e}}).catch(function(){

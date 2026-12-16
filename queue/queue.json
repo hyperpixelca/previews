@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T06:55:19-08:00",
- "generatedAtLabel": "Wed Dec 16, 2026 6:55 AM PT",
+ "generatedAt": "2026-12-16T15:54:11-08:00",
+ "generatedAtLabel": "Wed Dec 16, 2026 3:54 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 32,
+ "rawRows": 42,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,10 +11,10 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 0,
-   "video": 0,
+   "total": 2,
+   "video": 2,
    "nonvideo": 0,
-   "furthest": null
+   "furthest": "2026-12-19"
   },
   "East Lawn": {
    "total": 6,
@@ -29,10 +29,10 @@
    "furthest": "2026-12-18"
   },
   "SactoMoFo": {
-   "total": 0,
+   "total": 2,
    "video": 0,
-   "nonvideo": 0,
-   "furthest": null
+   "nonvideo": 2,
+   "furthest": "2026-12-21"
   }
  },
  "posts": [
@@ -48,6 +48,38 @@
    "video": true,
    "caption": "Every family brings their own culture, rites, and traditions when honoring a loved one. At East Lawn, our role is to listen first and build a service around what matters most to them.",
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e96d67ec-4b85-40c3-97ff-32bc48bdc246.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-17T12:30",
+   "date": "2026-12-17",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Cater your event with SactoMoFo and give your guests a wide variety of menu options to choose from.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451133679-5L7ma127x.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
+  },
+  {
+   "client": "Bella Bru",
+   "datetime": "2026-12-17T17:30",
+   "date": "2026-12-17",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Pizza passed around, pasta twirled, burgers with fries, crab cakes, salmon and a cold beer or glass of wine. Bring the family, order a little of everything and let dinner turn into a night out at Bella Bru.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797443734330-0ky1BNVQTs.png",
    "images": 0,
    "kind": "video",
    "rows": 2
@@ -86,6 +118,22 @@
    "rows": 3
   },
   {
+   "client": "Bella Bru",
+   "datetime": "2026-12-19T09:00",
+   "date": "2026-12-19",
+   "time": "9:00 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Flaky croissants, chocolate chip cookies and more, all from our own Bella Bru Bakery and waiting for you in Carmichael and Natomas.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797444236544-Ylr_eE-Cph.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
    "client": "East Lawn",
    "datetime": "2026-12-21T17:00",
    "date": "2026-12-21",
@@ -101,6 +149,22 @@
    "images": 3,
    "kind": "carousel",
    "rows": 3
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-21T17:30",
+   "date": "2026-12-21",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Every guest has a favorite, and catering with SactoMoFo means plenty of menu options so everyone finds theirs.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451140587-xNp48VX9c.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
   },
   {
    "client": "East Lawn",

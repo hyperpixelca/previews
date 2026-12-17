@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T16:36:12-08:00",
- "generatedAtLabel": "Wed Dec 16, 2026 4:36 PM PT",
+ "generatedAt": "2026-12-16T17:39:52-08:00",
+ "generatedAtLabel": "Wed Dec 16, 2026 5:39 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 85,
+ "rawRows": 83,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -14,11 +14,11 @@
    "total": 5,
    "video": 2,
    "nonvideo": 3,
-   "furthest": "2026-12-29"
+   "furthest": "2027-01-06"
   },
   "East Lawn": {
-   "total": 12,
-   "video": 4,
+   "total": 11,
+   "video": 3,
    "nonvideo": 8,
    "furthest": "2027-01-12"
   },
@@ -36,22 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-16T17:30",
-   "date": "2026-12-16",
-   "time": "5:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Every family brings their own culture, rites, and traditions when honoring a loved one. At East Lawn, our role is to listen first and build a service around what matters most to them.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e96d67ec-4b85-40c3-97ff-32bc48bdc246.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-17T12:30",
@@ -83,23 +67,6 @@
    "images": 0,
    "kind": "video",
    "rows": 2
-  },
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-18T12:30",
-   "date": "2026-12-18",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP"
-   ],
-   "video": false,
-   "caption": "Pizza and wine, a pairing that never misses.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454212777-2oKf92P3a.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 3
   },
   {
    "client": "East Lawn",
@@ -135,22 +102,6 @@
    "rows": 3
   },
   {
-   "client": "Bella Bru",
-   "datetime": "2026-12-19T09:00",
-   "date": "2026-12-19",
-   "time": "9:00 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Flaky croissants, chocolate chip cookies and more, all from our own Bella Bru Bakery and waiting for you in Carmichael and Natomas.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797444236544-Ylr_eE-Cph.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
    "client": "SactoMoFo",
    "datetime": "2026-12-19T11:30",
    "date": "2026-12-19",
@@ -183,6 +134,22 @@
    "images": 4,
    "kind": "carousel",
    "rows": 4
+  },
+  {
+   "client": "Bella Bru",
+   "datetime": "2026-12-20T09:00",
+   "date": "2026-12-20",
+   "time": "9:00 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Flaky croissants, chocolate chip cookies and more, all from our own Bella Bru Bakery and waiting for you in Carmichael and Natomas.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797444236544-Ylr_eE-Cph.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
   },
   {
    "client": "East Lawn",
@@ -410,6 +377,23 @@
    "video": false,
    "caption": "The flag and clock at the East Lawn Memorial Park entrance welcome visitors to our East Sacramento grounds, a landmark in the neighborhood for generations.",
    "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797455989747-VjFHbJwc6.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "Bella Bru",
+   "datetime": "2027-01-06T12:30",
+   "date": "2027-01-06",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Pizza and wine, a pairing that never misses.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454212777-2oKf92P3a.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 3

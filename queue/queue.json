@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T15:54:11-08:00",
- "generatedAtLabel": "Wed Dec 16, 2026 3:54 PM PT",
+ "generatedAt": "2026-12-16T16:36:12-08:00",
+ "generatedAtLabel": "Wed Dec 16, 2026 4:36 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 42,
+ "rawRows": 85,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,28 +11,28 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 2,
+   "total": 5,
    "video": 2,
-   "nonvideo": 0,
-   "furthest": "2026-12-19"
+   "nonvideo": 3,
+   "furthest": "2026-12-29"
   },
   "East Lawn": {
+   "total": 12,
+   "video": 4,
+   "nonvideo": 8,
+   "furthest": "2027-01-12"
+  },
+  "RHR": {
+   "total": 3,
+   "video": 1,
+   "nonvideo": 2,
+   "furthest": "2026-12-22"
+  },
+  "SactoMoFo": {
    "total": 6,
    "video": 2,
    "nonvideo": 4,
-   "furthest": "2026-12-29"
-  },
-  "RHR": {
-   "total": 1,
-   "video": 1,
-   "nonvideo": 0,
-   "furthest": "2026-12-18"
-  },
-  "SactoMoFo": {
-   "total": 2,
-   "video": 0,
-   "nonvideo": 2,
-   "furthest": "2026-12-21"
+   "furthest": "2026-12-31"
   }
  },
  "posts": [
@@ -85,6 +85,23 @@
    "rows": 2
   },
   {
+   "client": "Bella Bru",
+   "datetime": "2026-12-18T12:30",
+   "date": "2026-12-18",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Pizza and wine, a pairing that never misses.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454212777-2oKf92P3a.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
    "client": "East Lawn",
    "datetime": "2026-12-18T13:00",
    "date": "2026-12-18",
@@ -93,11 +110,11 @@
     "FB",
     "IG"
    ],
-   "video": false,
-   "caption": "Planning ahead can ease later decisions and give your family peace of mind.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800534920-ibYmweExP.webp",
-   "images": 3,
-   "kind": "carousel",
+   "video": true,
+   "caption": "However you hold your loved ones close this holiday season, we are honored to remember alongside you.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e709888a-2142-4314-8483-30e3f721bbab.png",
+   "images": 0,
+   "kind": "video",
    "rows": 2
   },
   {
@@ -134,21 +151,54 @@
    "rows": 2
   },
   {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-19T11:30",
+   "date": "2026-12-19",
+   "time": "11:30 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Choices, choices, choices. When you cater with SactoMoFo, that is exactly the point.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e8ee1db7-d261-48f8-aec4-9f12a6c36165.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "RHR",
+   "datetime": "2026-12-19T12:30",
+   "date": "2026-12-19",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "LinkedIn",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Four kitchens, four islands, and every one of them built for gathering. White countertops with a dark wood island, a walnut island with white shaker cabinets and bar stools, a gray island with open shelving under vaulted beams, and a bright white kitchen with a mosaic backsplash and big windows over the sink.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451989206-guqM7kd0E.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 4
+  },
+  {
    "client": "East Lawn",
    "datetime": "2026-12-21T17:00",
    "date": "2026-12-21",
    "time": "5:00 PM",
    "platforms": [
     "FB",
-    "IG",
-    "GBP Sierra Hills"
+    "IG"
    ],
-   "video": false,
-   "caption": "At East Lawn Sierra Hills, a lounge, reception room, and chapel are ready when families need a quiet place to come together.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800540561-zVUl7G2ZM.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 3
+   "video": true,
+   "caption": "Wherever this season finds you, we hope you feel surrounded by care. From all of us at East Lawn, we wish you peace and comfort this holiday season.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/45ad77e8-7184-42e5-a796-8874f2a7e9cb.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
   },
   {
    "client": "SactoMoFo",
@@ -165,6 +215,24 @@
    "images": 4,
    "kind": "carousel",
    "rows": 2
+  },
+  {
+   "client": "RHR",
+   "datetime": "2026-12-22T08:30",
+   "date": "2026-12-22",
+   "time": "8:30 AM",
+   "platforms": [
+    "FB",
+    "IG",
+    "LinkedIn",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Fresh interiors change the way a home feels. An open living room with a white brick fireplace and dark hardwood floors, a sitting area with a deep blue accent wall and warm wood furniture, a dining room with a wood table and chairs under pendant lights, and a kitchen island with seating that opens right into the living space.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797452003082-IumVpgSG9.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 4
   },
   {
    "client": "East Lawn",
@@ -199,6 +267,55 @@
    "rows": 2
   },
   {
+   "client": "Bella Bru",
+   "datetime": "2026-12-27T12:30",
+   "date": "2026-12-27",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Dinner is served at Bella Bru.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454226185-2MKTnCM8D.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-27T12:30",
+   "date": "2026-12-27",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": true,
+   "caption": "Full trays, happy guests and a crowd that keeps coming back for more. That is what makes catering with SactoMoFo worth it.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e1899549-8d7d-4f9b-a5c6-f54545a1d959.png",
+   "images": 0,
+   "kind": "video",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-29T09:00",
+   "date": "2026-12-29",
+   "time": "9:00 AM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "A great catered event gives every guest options, and that is exactly what SactoMoFo brings to the table.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451143498-89TNY5kUX.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
+  },
+  {
    "client": "East Lawn",
    "datetime": "2026-12-29T10:30",
    "date": "2026-12-29",
@@ -213,6 +330,140 @@
    "images": 0,
    "kind": "video",
    "rows": 2
+  },
+  {
+   "client": "Bella Bru",
+   "datetime": "2026-12-29T17:30",
+   "date": "2026-12-29",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Reminiscing about those summer patio afternoons 🥶",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454232591-6UwK6SACg.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2026-12-30T13:00",
+   "date": "2026-12-30",
+   "time": "1:00 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Planning ahead can ease later decisions and give your family peace of mind.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800534920-ibYmweExP.webp",
+   "images": 3,
+   "kind": "carousel",
+   "rows": 2
+  },
+  {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-31T12:00",
+   "date": "2026-12-31",
+   "time": "12:00 PM",
+   "platforms": [
+    "FB",
+    "IG"
+   ],
+   "video": false,
+   "caption": "Happy guests, good company and plenty of choices. That is what catering with SactoMoFo looks like.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451146589-iOCsg9qtc.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 2
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2027-01-02T17:00",
+   "date": "2027-01-02",
+   "time": "5:00 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP Sierra Hills"
+   ],
+   "video": false,
+   "caption": "At East Lawn Sierra Hills, a lounge, reception room, and chapel are ready when families need a quiet place to come together.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800540561-zVUl7G2ZM.webp",
+   "images": 3,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2027-01-05T12:30",
+   "date": "2027-01-05",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP East Sac"
+   ],
+   "video": false,
+   "caption": "The flag and clock at the East Lawn Memorial Park entrance welcome visitors to our East Sacramento grounds, a landmark in the neighborhood for generations.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797455989747-VjFHbJwc6.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2027-01-07T09:00",
+   "date": "2027-01-07",
+   "time": "9:00 AM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP Elk Grove"
+   ],
+   "video": false,
+   "caption": "The Creekside columbarium at East Lawn Elk Grove, with its stone lion and curved memorial walls, is a quiet place for remembrance.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797456001218-XDplqE8hu.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2027-01-09T17:30",
+   "date": "2027-01-09",
+   "time": "5:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP Sierra Hills"
+   ],
+   "video": false,
+   "caption": "At East Lawn Sierra Hills, the Eternal Flame Monument stands among open lawns and tall trees.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797456007041-gjjNeW_5V.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
+  },
+  {
+   "client": "East Lawn",
+   "datetime": "2027-01-12T12:30",
+   "date": "2027-01-12",
+   "time": "12:30 PM",
+   "platforms": [
+    "FB",
+    "IG",
+    "GBP South Sac"
+   ],
+   "video": false,
+   "caption": "Inside the chapel at East Lawn South Sacramento, warm wood pews and colorful stained glass create a calm setting for services.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797456013106-D51KGzaGc.jpg",
+   "images": 4,
+   "kind": "carousel",
+   "rows": 3
   }
  ]
 }

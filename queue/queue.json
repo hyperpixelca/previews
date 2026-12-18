@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17T16:02:32-08:00",
- "generatedAtLabel": "Thu Dec 17, 2026 4:02 PM PT",
+ "generatedAt": "2026-12-18T06:55:54-08:00",
+ "generatedAtLabel": "Fri Dec 18, 2026 6:55 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 77,
+ "rawRows": 70,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -11,8 +11,8 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 5,
-   "video": 2,
+   "total": 4,
+   "video": 1,
    "nonvideo": 3,
    "furthest": "2027-01-06"
   },
@@ -36,22 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-17T17:30",
-   "date": "2026-12-17",
-   "time": "5:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Pizza passed around, pasta twirled, burgers with fries, crab cakes, salmon and a cold beer or glass of wine. Bring the family, order a little of everything and let dinner turn into a night out at Bella Bru.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797443734330-0ky1BNVQTs.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "East Lawn",
    "datetime": "2026-12-18T13:00",

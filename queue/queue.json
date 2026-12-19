@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-19T06:55:46-08:00",
- "generatedAtLabel": "Sat Dec 19, 2026 6:55 AM PT",
+ "generatedAt": "2026-12-19T15:55:09-08:00",
+ "generatedAtLabel": "Sat Dec 19, 2026 3:55 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 61,
+ "rawRows": 58,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -29,29 +29,13 @@
    "furthest": "2026-12-22"
   },
   "SactoMoFo": {
-   "total": 5,
-   "video": 2,
+   "total": 4,
+   "video": 1,
    "nonvideo": 3,
    "furthest": "2026-12-31"
   }
  },
  "posts": [
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-19T11:30",
-   "date": "2026-12-19",
-   "time": "11:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Choices, choices, choices. When you cater with SactoMoFo, that is exactly the point.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e8ee1db7-d261-48f8-aec4-9f12a6c36165.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-20T09:00",

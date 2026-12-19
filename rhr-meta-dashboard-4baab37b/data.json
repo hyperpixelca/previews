@@ -1,35 +1,35 @@
 {
  "client": "Remarkable Home Remodeling",
- "updated_pt": "Fri Dec 18, 2026 5:42 AM PT",
- "updated_iso": "2026-12-18T05:42:25-08:00",
+ "updated_pt": "Sat Dec 19, 2026 5:39 AM PT",
+ "updated_iso": "2026-12-19T05:39:38-08:00",
  "first_delivery": "2026-10-26",
  "first_delivery_label": "Oct 26",
- "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 14,362 people, brought 272 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
+ "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 14,366 people, brought 273 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
  "delivering": true,
  "last_lead_date": "2026-12-01",
  "last_lead_label": "Dec 1",
  "budget": {
   "total": 3600.0,
-  "spent": 2544.89,
-  "remaining": 1055.11,
-  "pct_used": 70.7,
+  "spent": 2550.45,
+  "remaining": 1049.55,
+  "pct_used": 70.8,
   "run_start": "2026-10-14",
   "run_end": "2027-01-14",
   "days_total": 92,
-  "days_elapsed": 65,
-  "days_left": 27,
-  "pct_time": 70.7
+  "days_elapsed": 66,
+  "days_left": 26,
+  "pct_time": 71.7
  },
  "totals": {
-  "spend": 2544.89,
-  "reach": 14362,
-  "impressions": 33944,
-  "link_clicks": 446,
-  "page_visits": 272,
+  "spend": 2550.45,
+  "reach": 14366,
+  "impressions": 33978,
+  "link_clicks": 447,
+  "page_visits": 273,
   "leads": 3,
   "call_taps": 4,
-  "cost_per_lead": 848.3,
-  "cost_per_visit": 9.36
+  "cost_per_lead": 850.15,
+  "cost_per_visit": 9.34
  },
  "lead_sources": {
   "website_form": 2,
@@ -37,33 +37,33 @@
  },
  "windows": {
   "last7": {
-   "from_": "2026-12-11",
-   "to": "2026-12-17",
-   "spend": 297.07,
-   "reach": 2933,
-   "impressions": 4254,
-   "link_clicks": 38,
-   "page_visits": 29,
-   "leads": 0,
-   "call_taps": 1
-  },
-  "prev7": {
-   "from_": "2026-12-04",
-   "to": "2026-12-10",
-   "spend": 414.92,
-   "reach": 2389,
-   "impressions": 4711,
-   "link_clicks": 60,
+   "from_": "2026-12-12",
+   "to": "2026-12-18",
+   "spend": 275.47,
+   "reach": 2787,
+   "impressions": 3986,
+   "link_clicks": 35,
    "page_visits": 27,
    "leads": 0,
    "call_taps": 1
   },
+  "prev7": {
+   "from_": "2026-12-05",
+   "to": "2026-12-11",
+   "spend": 365.99,
+   "reach": 2178,
+   "impressions": 4200,
+   "link_clicks": 53,
+   "page_visits": 29,
+   "leads": 0,
+   "call_taps": 1
+  },
   "change_pct": {
-   "spend": -28.4,
-   "reach": 22.8,
-   "impressions": -9.7,
-   "link_clicks": -36.7,
-   "page_visits": 7.4,
+   "spend": -24.7,
+   "reach": 28.0,
+   "impressions": -5.1,
+   "link_clicks": -34.0,
+   "page_visits": -6.9,
    "leads": null,
    "call_taps": 0.0
   }
@@ -592,8 +592,18 @@
   {
    "date": "2026-12-17",
    "spend": 11.4,
-   "reach": 122,
-   "impressions": 144,
+   "reach": 123,
+   "impressions": 145,
+   "link_clicks": 1,
+   "page_visits": 1,
+   "leads": 0,
+   "call_taps": 0
+  },
+  {
+   "date": "2026-12-18",
+   "spend": 5.56,
+   "reach": 30,
+   "impressions": 34,
    "link_clicks": 1,
    "page_visits": 1,
    "leads": 0,
@@ -609,11 +619,11 @@
    "status": "Running",
    "running": true,
    "thumb": "thumbs/ad-120253849106610514.jpg",
-   "spend": 1721.29,
-   "reach": 11363,
-   "impressions": 22824,
-   "link_clicks": 244,
-   "page_visits": 137,
+   "spend": 1726.85,
+   "reach": 11366,
+   "impressions": 22858,
+   "link_clicks": 245,
+   "page_visits": 138,
    "leads": 2,
    "call_taps": 3
   },
@@ -797,17 +807,17 @@
  "placements": [
   {
    "name": "Facebook",
-   "reach": 10555,
-   "impressions": 24482,
-   "link_clicks": 337,
-   "share_pct": 72.1
+   "reach": 10557,
+   "impressions": 24516,
+   "link_clicks": 338,
+   "share_pct": 72.2
   },
   {
    "name": "Instagram",
    "reach": 4302,
    "impressions": 9257,
    "link_clicks": 103,
-   "share_pct": 27.3
+   "share_pct": 27.2
   },
   {
    "name": "Threads",
@@ -890,14 +900,14 @@
  "wins": {
   "contract_value": 7545,
   "contracts_signed": 1,
-  "spend": 2544.89,
+  "spend": 2550.45,
   "return_per_dollar": 2.96,
   "leads_total": 4,
   "meta_form_leads": 3,
   "calls_from_ads": 1,
   "site_visits_booked": 1,
   "call_taps": 4,
-  "checked_pt": "Fri Dec 18, 2026 5:42 AM PT"
+  "checked_pt": "Sat Dec 19, 2026 5:45 AM PT"
  },
  "warm_audiences": [
   {

@@ -159,3 +159,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offse
  .bgrid div{font-size:12px;padding:8px 0}
  .service-index{grid-template-columns:1fr 1fr}
 }
+
+/* DRAFT 2026-12-19: one line under Add to quote, added state, client list at bottom (Jack services review) */
+.service-link{border-bottom:0}
+.service-link.added span{color:var(--ink)}
+.content-feature .service-link.added span{color:var(--ion)}
+.brands-bottom{background:#1a1a1a;color:var(--paper)}
+.brands-bottom .brands{margin:0;padding:36px 72px 40px;border-top:0}
+@media(max-width:1100px){.brands-bottom .brands{padding:28px 40px 32px}}
+@media(max-width:760px){.brands-bottom .brands{padding:24px 20px 28px}}

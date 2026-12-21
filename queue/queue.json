@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T06:59:32-08:00",
- "generatedAtLabel": "Mon Dec 21, 2026 6:59 AM PT",
+ "generatedAt": "2026-12-21T08:20:42-08:00",
+ "generatedAtLabel": "Mon Dec 21, 2026 8:20 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 51,
+ "rawRows": 47,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -29,9 +29,9 @@
    "furthest": "2026-12-22"
   },
   "SactoMoFo": {
-   "total": 4,
+   "total": 5,
    "video": 1,
-   "nonvideo": 3,
+   "nonvideo": 4,
    "furthest": "2026-12-31"
   }
  },
@@ -69,6 +69,21 @@
    "rows": 2
   },
   {
+   "client": "SactoMoFo",
+   "datetime": "2026-12-22T08:00",
+   "date": "2026-12-22",
+   "time": "8:00 AM",
+   "platforms": [
+    "GBP"
+   ],
+   "video": false,
+   "caption": "Wondering how food truck catering works in Sacramento? It starts with a catering request that includes your date, guest count, and location, followed by a quote and a signed contract to lock in your date. Our new blog walks through the booking steps, payment options like vouchers and open tabs, and what a food truck needs at your event site.",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797866084581-odOWLoCPe.jpg",
+   "images": 1,
+   "kind": "single",
+   "rows": 1
+  },
+  {
    "client": "RHR",
    "datetime": "2026-12-22T08:30",
    "date": "2026-12-22",
@@ -81,7 +96,7 @@
    ],
    "video": false,
    "caption": "Fresh interiors change the way a home feels. An open living room with a white brick fireplace and dark hardwood floors, a sitting area with a deep blue accent wall and warm wood furniture, a dining room with a wood table and chairs under pendant lights, and a kitchen island with seating that opens right into the living space.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797452006001-rzUOFyNbl.jpg",
+   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797452003082-IumVpgSG9.jpg",
    "images": 4,
    "kind": "carousel",
    "rows": 4

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T15:58:12-08:00",
- "generatedAtLabel": "Mon Dec 21, 2026 3:58 PM PT",
+ "generatedAt": "2026-12-22T07:03:17-08:00",
+ "generatedAtLabel": "Tue Dec 22, 2026 7:03 AM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 52,
+ "rawRows": 60,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,8 +17,8 @@
    "furthest": "2027-01-06"
   },
   "East Lawn": {
-   "total": 10,
-   "video": 2,
+   "total": 9,
+   "video": 1,
    "nonvideo": 8,
    "furthest": "2027-01-14"
   },
@@ -29,45 +29,13 @@
    "furthest": "2026-12-22"
   },
   "SactoMoFo": {
-   "total": 5,
+   "total": 4,
    "video": 1,
-   "nonvideo": 4,
+   "nonvideo": 3,
    "furthest": "2026-12-31"
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-21T17:00",
-   "date": "2026-12-21",
-   "time": "5:00 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Wherever this season finds you, we hope you feel surrounded by care. From all of us at East Lawn, we wish you peace and comfort this holiday season.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/45ad77e8-7184-42e5-a796-8874f2a7e9cb.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-21T17:30",
-   "date": "2026-12-21",
-   "time": "5:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Every guest has a favorite, and catering with SactoMoFo means plenty of menu options so everyone finds theirs.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451140587-xNp48VX9c.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-22T08:00",

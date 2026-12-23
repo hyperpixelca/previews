@@ -178,7 +178,7 @@
 <div class="sec pb"><div class="tname" id="tname"></div><div class="price"><span id="tprice"></span><small>/mo</small></div><div style="margin-top:10px"><span class="prop inv">Proposed</span></div><div class="ln" id="tline"></div><div class="adn" id="adn">We manage your ad budget toward calls, leads and return on investment.</div></div>
 <p class="adn show" id="assetnote" role="status" style="padding:16px 0">We publish and manage your posts using the photos and video you provide, or the content from your Content shoot.</p><div class="tip" id="tip"><span id="tiptx"></span><a class="tadd" id="tadd"></a></div>
 <a class="btn" href="#lead" id="tolead">Request a quote</a><a class="alt" href="contact.html">Or book a call</a><div id="pform"><div class="lab pfl">Your details</div></div>
-<div class="onb pb" id="onb">No setup fees on marketing services. Choose a 6-month or 1-year agreement in your quote.</div>
+<div class="onb pb" id="onb">Choose a 6-month or 1-year agreement. Your quote confirms your final scope and pricing.</div>
 </div></aside></div>
 </section><section class="lead" id="lead"><div><div class="lab" style="color:var(--red)">03 &nbsp;Send us your mix</div><h2>Like what you built<span class="sq"></span></h2><p class="ld">Send it over and we'll reach out to talk it through.</p>
 <div class="mix"><div class="lab">Your mix</div><ul id="mixlist"></ul><div class="tot"><b><span id="mixname"></span> <span class="prop inv">Proposed</span></b><span><span id="mixprice"></span><small>/mo</small></span></div><a class="edit" href="#top">Change your picks above.</a></div></div>
@@ -226,7 +226,7 @@ function render(){
  if(!n)items.push('<li class="open">No services selected yet.</li>');
  $('inc').innerHTML=items.join('');
  $('tname').textContent=t.name; $('mprice').textContent=t.price; $('tprice').textContent=t.price;
- $('onb').textContent='No setup fees on marketing services. Choose a 6-month or 1-year agreement in your quote.';
+ $('onb').textContent='Choose a 6-month or 1-year agreement. Your quote confirms your final scope and pricing.';
  $('tline').textContent='Estimated monthly total. Your quote will show any bundle savings and confirm your final scope and pricing.';
  $('assetnote').hidden=!(on.includes('social')&&!on.includes('content'));
  $('tolead').setAttribute('aria-disabled',String(!n));

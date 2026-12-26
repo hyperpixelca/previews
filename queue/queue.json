@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T06:53:26-08:00",
- "generatedAtLabel": "Sat Dec 26, 2026 6:53 AM PT",
+ "generatedAt": "2026-12-26T15:55:35-08:00",
+ "generatedAtLabel": "Sat Dec 26, 2026 3:55 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 39,
+ "rawRows": 37,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -17,9 +17,9 @@
    "furthest": "2027-01-06"
   },
   "East Lawn": {
-   "total": 9,
+   "total": 8,
    "video": 1,
-   "nonvideo": 8,
+   "nonvideo": 7,
    "furthest": "2027-01-14"
   },
   "RHR": {
@@ -36,22 +36,6 @@
   }
  },
  "posts": [
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-26T13:00",
-   "date": "2026-12-26",
-   "time": "1:00 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Did you know you can still have a full funeral and celebration of life, even with cremation?",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800552261-GF7kJC_h5.webp",
-   "images": 1,
-   "kind": "single",
-   "rows": 2
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-27T12:30",

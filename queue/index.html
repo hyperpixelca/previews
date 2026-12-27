@@ -9,7 +9,7 @@
 <style>
 :root{--bg:#0B1020;--panel:#111833;--line:#2A3555;--soft:#1E2742;--head:#E8EEF9;--text:#FFFFFF;--muted:#B8C4DD;--dim:#9FB0D0;
 --v:#5EEAD4;--nv:#FBBF24;--far:#C4B5FD;--red:#FF6B6B;--sun:#F9A8D4;
---bb:#7FB79A;--el:#93C5FD;--rhr:#F9A8D4;--smf:#EF6723}
+--bb:#7FB79A;--el:#93C5FD;--smf:#EF6723}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
 .wrap{max-width:1200px;margin:0 auto;padding:16px 12px calc(32px + env(safe-area-inset-bottom))}
@@ -86,13 +86,13 @@ h1{margin:0;font-size:24px;letter-spacing:.5px;color:var(--text)}
     <span><b style="background:var(--v)"></b>VIDEO</span><span><b style="background:var(--nv)"></b>NON-VIDEO</span>
     <span>On phones, the chip edge shows VIDEO or NON-VIDEO</span>
     <span><b style="background:var(--bb)"></b>Bella Bru</span><span><b style="background:var(--el)"></b>East Lawn</span>
-    <span><b style="background:var(--rhr)"></b>RHR</span><span><b style="background:var(--smf)"></b>SactoMoFo</span>
+    <span><b style="background:var(--smf)"></b>SactoMoFo</span>
   </div>
   <div class="foot">Read-only view of queued SocialPilot posts. Refreshed twice a day. Times are Pacific.</div>
 </div>
 <script>
-const COLORS={"Bella Bru":"var(--bb)","East Lawn":"var(--el)","RHR":"var(--rhr)","SactoMoFo":"var(--smf)"};
-const NAMES={"RHR":"Remarkable (RHR)"};
+const COLORS={"Bella Bru":"var(--bb)","East Lawn":"var(--el)","SactoMoFo":"var(--smf)"};
+const NAMES={};
 const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 let D=null, filter=new Set(), view=localStorage.getItem('qview')||(innerWidth<600?'cal':'cal'), cur=null, sel=null;

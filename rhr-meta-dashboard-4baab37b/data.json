@@ -1,35 +1,35 @@
 {
  "client": "Remarkable Home Remodeling",
- "updated_pt": "Sat Dec 26, 2026 5:40 AM PT",
- "updated_iso": "2026-12-26T05:40:26-08:00",
+ "updated_pt": "Sun Dec 27, 2026 5:32 AM PT",
+ "updated_iso": "2026-12-27T05:32:06-08:00",
  "first_delivery": "2026-10-26",
  "first_delivery_label": "Oct 26",
- "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 14,699 people, brought 277 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
+ "status_line": "Your ads are running. Since Oct 26, when they started showing, they have reached 14,803 people, brought 277 visits to your page, and sent 4 new customers and leads your way, including 1 signed contract.",
  "delivering": true,
  "last_lead_date": "2026-12-01",
  "last_lead_label": "Dec 1",
  "budget": {
   "total": 3600.0,
-  "spent": 2619.73,
-  "remaining": 980.27,
-  "pct_used": 72.8,
+  "spent": 2623.63,
+  "remaining": 976.37,
+  "pct_used": 72.9,
   "run_start": "2026-10-14",
   "run_end": "2027-01-14",
   "days_total": 92,
-  "days_elapsed": 73,
-  "days_left": 19,
-  "pct_time": 79.3
+  "days_elapsed": 74,
+  "days_left": 18,
+  "pct_time": 80.4
  },
  "totals": {
-  "spend": 2619.73,
-  "reach": 14699,
-  "impressions": 34951,
-  "link_clicks": 452,
+  "spend": 2623.63,
+  "reach": 14803,
+  "impressions": 35042,
+  "link_clicks": 453,
   "page_visits": 277,
   "leads": 3,
   "call_taps": 4,
-  "cost_per_lead": 873.24,
-  "cost_per_visit": 9.46
+  "cost_per_lead": 874.54,
+  "cost_per_visit": 9.47
  },
  "lead_sources": {
   "website_form": 2,
@@ -37,33 +37,33 @@
  },
  "windows": {
   "last7": {
-   "from_": "2026-12-19",
-   "to": "2026-12-25",
-   "spend": 69.26,
-   "reach": 636,
-   "impressions": 970,
+   "from_": "2026-12-20",
+   "to": "2026-12-26",
+   "spend": 69.93,
+   "reach": 672,
+   "impressions": 1015,
    "link_clicks": 5,
    "page_visits": 4,
    "leads": 0,
    "call_taps": 0
   },
   "prev7": {
-   "from_": "2026-12-12",
-   "to": "2026-12-18",
-   "spend": 275.47,
-   "reach": 2787,
-   "impressions": 3986,
-   "link_clicks": 35,
-   "page_visits": 27,
+   "from_": "2026-12-13",
+   "to": "2026-12-19",
+   "spend": 264.96,
+   "reach": 2732,
+   "impressions": 3776,
+   "link_clicks": 33,
+   "page_visits": 26,
    "leads": 0,
    "call_taps": 1
   },
   "change_pct": {
-   "spend": -74.9,
-   "reach": -77.2,
-   "impressions": -75.7,
-   "link_clicks": -85.7,
-   "page_visits": -85.2,
+   "spend": -73.6,
+   "reach": -75.4,
+   "impressions": -73.1,
+   "link_clicks": -84.8,
+   "page_visits": -84.6,
    "leads": null,
    "call_taps": -100.0
   }
@@ -678,6 +678,16 @@
    "page_visits": 0,
    "leads": 0,
    "call_taps": 0
+  },
+  {
+   "date": "2026-12-26",
+   "spend": 0.79,
+   "reach": 50,
+   "impressions": 52,
+   "link_clicks": 0,
+   "page_visits": 0,
+   "leads": 0,
+   "call_taps": 0
   }
  ],
  "ads": [
@@ -689,10 +699,10 @@
    "status": "Running",
    "running": true,
    "thumb": "thumbs/ad-120253849106610514.jpg",
-   "spend": 1796.13,
-   "reach": 11689,
-   "impressions": 23831,
-   "link_clicks": 250,
+   "spend": 1800.03,
+   "reach": 11771,
+   "impressions": 23922,
+   "link_clicks": 251,
    "page_visits": 142,
    "leads": 2,
    "call_taps": 3
@@ -877,17 +887,17 @@
  "placements": [
   {
    "name": "Facebook",
-   "reach": 10917,
-   "impressions": 25489,
-   "link_clicks": 343,
-   "share_pct": 72.9
+   "reach": 10987,
+   "impressions": 25580,
+   "link_clicks": 344,
+   "share_pct": 73.0
   },
   {
    "name": "Instagram",
    "reach": 4302,
    "impressions": 9257,
    "link_clicks": 103,
-   "share_pct": 26.5
+   "share_pct": 26.4
   },
   {
    "name": "Threads",
@@ -970,14 +980,14 @@
  "wins": {
   "contract_value": 7545,
   "contracts_signed": 1,
-  "spend": 2619.73,
+  "spend": 2623.63,
   "return_per_dollar": 2.88,
   "leads_total": 4,
   "meta_form_leads": 3,
   "calls_from_ads": 1,
   "site_visits_booked": 1,
   "call_taps": 4,
-  "checked_pt": "Sat Dec 26, 2026 5:40 AM PT"
+  "checked_pt": "Sun Dec 27, 2026 5:32 AM PT"
  },
  "warm_audiences": [
   {

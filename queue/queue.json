@@ -1,12 +1,11 @@
 {
- "generatedAt": "2026-12-27T06:56:16-08:00",
- "generatedAtLabel": "Sun Dec 27, 2026 6:56 AM PT",
+ "generatedAt": "2026-12-27T12:47:52-08:00",
+ "generatedAtLabel": "Sun Dec 27, 2026 12:47 PM PT",
  "source": "SocialPilot QueuedPosts",
  "rawRows": 37,
  "clients": [
   "Bella Bru",
   "East Lawn",
-  "RHR",
   "SactoMoFo"
  ],
  "summary": {
@@ -21,12 +20,6 @@
    "video": 1,
    "nonvideo": 7,
    "furthest": "2027-01-14"
-  },
-  "RHR": {
-   "total": 0,
-   "video": 0,
-   "nonvideo": 0,
-   "furthest": null
   },
   "SactoMoFo": {
    "total": 3,

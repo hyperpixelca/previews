@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T12:47:52-08:00",
- "generatedAtLabel": "Sun Dec 27, 2026 12:47 PM PT",
+ "generatedAt": "2026-12-27T15:54:37-08:00",
+ "generatedAtLabel": "Sun Dec 27, 2026 3:54 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 37,
+ "rawRows": 31,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -10,9 +10,9 @@
  ],
  "summary": {
   "Bella Bru": {
-   "total": 3,
+   "total": 2,
    "video": 0,
-   "nonvideo": 3,
+   "nonvideo": 2,
    "furthest": "2027-01-06"
   },
   "East Lawn": {
@@ -22,46 +22,13 @@
    "furthest": "2027-01-14"
   },
   "SactoMoFo": {
-   "total": 3,
-   "video": 1,
+   "total": 2,
+   "video": 0,
    "nonvideo": 2,
    "furthest": "2026-12-31"
   }
  },
  "posts": [
-  {
-   "client": "Bella Bru",
-   "datetime": "2026-12-27T12:30",
-   "date": "2026-12-27",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG",
-    "GBP"
-   ],
-   "video": false,
-   "caption": "Dinner is served at Bella Bru.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797454226185-2MKTnCM8D.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 3
-  },
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-27T12:30",
-   "date": "2026-12-27",
-   "time": "12:30 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Full trays, happy guests and a crowd that keeps coming back for more. That is what makes catering with SactoMoFo worth it.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/e1899549-8d7d-4f9b-a5c6-f54545a1d959.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-29T09:00",

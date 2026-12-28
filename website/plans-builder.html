@@ -1,267 +1,337 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build your plan | hyperpixel.</title><link rel="stylesheet" href="common.css"><style>
-.plans{padding:64px 72px 96px}
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:64px;align-items:end;margin-bottom:44px}
-.head h1{font-size:84px;line-height:.94;letter-spacing:-.045em;font-weight:800}
-.head .serif{font-size:28px;margin-bottom:12px}
-.head p{font-size:19px;line-height:1.45}
-.credit{margin-top:16px;display:flex;gap:12px;align-items:center;font-family:'SM';font-size:14px;letter-spacing:.06em}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:56px;align-items:start}
-.list{border-top:2px solid var(--ink)}
-.opt{display:grid;grid-template-columns:48px 1fr 92px;align-items:center;padding:22px 8px 22px 0;border-bottom:1.5px solid var(--rule);width:100%;text-align:left;position:relative}
-.opt .n{font-family:'SM';font-size:14px;color:var(--red);align-self:start;padding-top:6px}
-.opt h3{font-size:24px;letter-spacing:-.02em}
-.opt .sc{font-family:'SM';font-size:12px;line-height:1.55;color:var(--slate);margin-top:6px;max-width:600px}
-.opt .sc .prop{font-size:9.5px;padding:0 5px;margin-left:6px;border-width:1px}
-.sw{justify-self:end;width:64px;height:34px;border:2px solid var(--ink);position:relative;background:var(--paper)}
-.sw:after{content:'';position:absolute;top:4px;left:4px;width:22px;height:22px;background:var(--ink);transition:left .15s}
-.opt.on .sw{background:var(--ink)}.opt.on .sw:after{left:34px;background:var(--paper)}
-.opt.on{background:#E9E3D4}
-.opt.locked{background:#EAE4D6;cursor:default}
-.opt.locked .sw{background:var(--red);border-color:var(--red)}.opt.locked .sw:after{left:34px;background:var(--paper)}
-.lk,.rc{font-family:'SM';font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-left:10px;vertical-align:middle}
-.lk{color:var(--red)}
-.rc{display:none;background:var(--mustard);color:var(--ink);padding:2px 8px}
-.opt.rec{box-shadow:inset 6px 0 0 var(--mustard)}.opt.rec .rc{display:inline-block}.opt.rec .n{padding-left:14px}
-.fine{font-family:'SM';font-size:12px;color:var(--slate);margin-top:18px;line-height:1.6}
-.rail{display:flex;flex-direction:column;gap:20px}
-.goal{border-top:6px solid var(--mustard);background:#F7F4EC;padding:28px 30px 28px;border-left:1.5px solid var(--rule);border-right:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule)}
-.lab{font-family:'SM';font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
-.goal h2{font-size:28px;letter-spacing:-.025em;margin:8px 0 18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1.5px solid var(--ink);padding:9px 13px;font-size:15px;font-weight:600;line-height:1.2;background:var(--paper)}
-.chip.on{background:var(--ink);color:var(--paper)}
-.recbox{display:none;margin-top:22px;border-top:1.5px solid var(--rule);padding-top:20px}
-.recbox.show{display:block}
-.recbox .why{font-size:17px;line-height:1.45;margin:8px 0 16px}
-.recrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-top:1.5px solid var(--rule)}
-.recrow .t{font-size:15px;line-height:1.4}.recrow .t b{display:block;font-family:'SM';font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:700;margin-bottom:3px}
-.recrow .t .pp{font-family:'SM';font-size:12px;color:var(--slate);margin-top:4px;display:flex;gap:8px;align-items:center}
-.add{font-weight:700;font-size:14px;padding:10px 14px;background:var(--ink);color:var(--paper);white-space:nowrap}
-.add.done{background:none;color:var(--ink);border:1.5px solid var(--ink)}
-.panel{background:var(--ink);color:var(--paper);padding:32px 32px 30px}
-.panel .lab{color:#B8B4AA}
-.wn{font-family:'SM';font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid #6b6b6b;color:#B8B4AA;padding:2px 6px;margin-left:8px}
-.pname{font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:12px 0 4px}
-.fits{display:none;margin-top:10px;font-family:'SM';font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--mustard);color:var(--ink);padding:3px 8px}
-.fits.show{display:inline-block}
-.strong{list-style:none;margin:18px 0 0}
-.strong li{font-size:17px;line-height:1.4;padding:9px 0 9px 22px;position:relative;border-top:1px solid #333}
-.strong li:before{content:'';position:absolute;left:0;top:16px;width:9px;height:9px;background:var(--ion)}
-.meter{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}
-.seg{height:14px;border:1.5px solid #4a4a4a}.seg.fill{background:var(--paper);border-color:var(--paper)}.seg.fill.c{background:var(--red);border-color:var(--red)}.seg.slot{border-color:var(--ion);border-style:dashed}
-.sec{margin-top:24px;padding-top:20px;border-top:1.5px solid #3a3a3a}
-.cr{display:flex;justify-content:space-between;align-items:baseline}
-.cr b{font-size:15px;font-weight:600}
-.inc{list-style:none;margin-top:12px}
-.inc li{font-family:'SM';font-size:12.5px;line-height:1.5;color:#DCD8CE;padding:5px 0 5px 18px;position:relative}
-.inc li:before{content:'+';position:absolute;left:0;color:var(--ion)}
-.inc li.open{color:var(--ion)}
-.inc li.open:before{content:'\25A1'}
-.prow{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
-.price{font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1}
-.price small{font-size:18px;font-weight:600;letter-spacing:0}
-.tname{font-size:15px;font-weight:600;margin-bottom:6px}
-.ln{font-family:'SM';font-size:12px;color:#B8B4AA;margin-top:10px}
-.adn{display:none;font-family:'SM';font-size:12px;color:var(--paper);margin-top:8px}
-.adn.show{display:block}
-.tip{display:none;margin-top:18px;border:1.5px solid var(--mustard);padding:13px 15px;font-size:15px;line-height:1.45}
-.tip.show{display:block}
-.tip .tadd{display:block;margin-top:10px;font-family:'SM';font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mustard)}
-.panel .btn{display:block;margin-top:22px;background:var(--red);color:var(--paper)}
-.onb{font-family:'SM';font-size:12px;line-height:1.6;color:#B8B4AA;margin-top:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.handle{display:none}
-@media (max-width:760px){
- body{padding-bottom:150px}
- .plans{padding:28px 20px 32px}
- .head{display:block;margin-bottom:22px}.head h1{font-size:50px}.head .serif{font-size:21px;margin:14px 0 8px}.head p{font-size:16px}.credit{font-size:12px}
- .grid{display:flex;flex-direction:column-reverse;gap:0}
- .rail{display:block}
- .goal{padding:20px 18px;margin-bottom:24px}.goal h2{font-size:23px;margin-bottom:14px}.chip{font-size:14px;padding:8px 11px}
- .recbox .why{font-size:15px}
- .opt{grid-template-columns:34px 1fr 60px;padding:14px 0}
- .opt h3{font-size:19px}.opt .sc{font-size:11px}.opt .n{font-size:12px}
- .sw{width:54px;height:30px}.sw:after{width:18px;height:18px}.opt.on .sw:after,.opt.locked .sw:after{left:28px}
- .lk,.rc{margin:4px 0 0;width:max-content}.lk{display:block}.opt.rec .rc{display:block}
- .panel{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 20px 18px;max-height:132px;overflow:hidden;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
- .panel.open{max-height:76vh;overflow:auto}
- .handle{display:block;width:44px;height:4px;background:#5a5a5a;margin:0 auto 12px}
- .pname{font-size:26px;margin:6px 0 2px}
- .peek{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
- .price{font-size:40px}
- .strong li{font-size:15px}
- .panel:not(.open) .fits{display:none!important}.panel.open .mp{display:none}
-}
-@media (min-width:761px){.peek{display:block}.mp{display:none}}
-.mp{text-align:right;padding-top:18px}.mpp{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:6px}.mpp small{font-size:13px;font-weight:600}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recommended Packages | Hyper Pixel</title>
+<meta name="description" content="Recommended monthly digital marketing packages from Hyper Pixel in Sacramento: Social Media & Content, Google Ads & Reviews, Local Search, Growth Engine, and Full Service.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="preview.css?v=700">
+<script src="preview.js?v=701"></script>
+<style>
+  .pk-hero{padding:64px 72px 48px;display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:end;border-bottom:2px solid var(--ink)}
+  .pk-hero .eb{margin-bottom:16px}
+  .pk-hero h1{font-size:80px;line-height:.94;letter-spacing:-.045em;font-weight:800}
+  .pk-hero .serif{font-size:28px;line-height:1.2;margin-bottom:12px;display:block}
+  .pk-hero p{font-size:19px;line-height:1.45;color:#262626;max-width:500px}
+  .pk-hero-cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px}
 
-.lead{background:var(--paper2);border-top:2px solid var(--ink);padding:88px 72px 96px;display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:start;scroll-margin-top:20px}
-.lead h2{font-size:64px;line-height:.96;letter-spacing:-.04em;font-weight:800;margin:14px 0 18px}
-.lead .ld{font-size:19px;line-height:1.45;max-width:440px}
-.mix{margin-top:36px;background:var(--ink);color:var(--paper);padding:26px 28px}
-.mix .lab{color:#B8B4AA}
-.mix ul{list-style:none;margin:14px 0 18px;padding:0}
-.mix li{position:relative;padding:7px 0 7px 22px;border-top:1px solid #333;font-size:16px;font-weight:600}
-.mix li:before{content:'';position:absolute;left:0;top:14px;width:9px;height:9px;background:var(--ion)}
-.mix li.c:before{background:var(--red)}
-.mix .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--paper);padding-top:14px}
-.mix .tot b{display:flex;align-items:center;gap:10px;font-size:15px;font-family:'SM';letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-.mix .tot>span{font-size:40px;font-weight:800;letter-spacing:-.03em}.mix .tot>span small{font-size:16px;font-weight:600}
-.mix .edit{display:block;margin-top:12px;font-family:'SM';font-size:12px;color:var(--ion)}
-.lf{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
-.lf label{display:block}.lf .full{grid-column:1/-1}
-.lf .lab{display:block;margin-bottom:8px;color:var(--ink)}.lf .lab i{font-style:normal;color:var(--red)}
-.lf input,.lf textarea{width:100%;box-sizing:border-box;font:500 18px/1.4 'IT',sans-serif;color:var(--ink);background:var(--paper);border:0;border-bottom:2px solid var(--ink);padding:14px 14px;border-radius:0;outline:none}
-.lf input:focus,.lf textarea:focus{box-shadow:inset 0 -3px 0 var(--red);border-color:var(--red)}
-.lf textarea{min-height:120px;resize:vertical}
-.lf .row{grid-column:1/-1;display:flex;align-items:center;gap:24px;margin-top:6px}
-.lf .btn{border:0;background:var(--red);color:var(--paper);font-family:'IT',sans-serif}
-.lf .row p{font-family:'SM';font-size:12px;line-height:1.6;color:var(--slate);margin:0}
-.thanks{display:none;border-top:6px solid var(--red);background:var(--paper);padding:36px 34px}
-.thanks h3{font-size:44px;line-height:1;letter-spacing:-.03em;font-weight:800;margin:12px 0 14px}
-.thanks p{font-size:18px;line-height:1.45;margin:0}
-.lead.sent .lf{display:none}.lead.sent .thanks{display:block}
-.panel .alt{display:block;text-align:center;margin-top:12px;font-family:'SM';font-size:12px;color:#B8B4AA;text-decoration:underline}
-@media (max-width:760px){
- .lead{display:block;padding:44px 20px 56px}
- .lead h2{font-size:42px}.lead .ld{font-size:16px}
- .mix{margin:24px 0 30px;padding:20px}.mix .tot{flex-direction:column;align-items:flex-start;gap:6px}.mix .tot b{white-space:nowrap}.mix .tot>span{font-size:36px}
- .lf{grid-template-columns:1fr;gap:18px}
- .lf .row{display:block}.lf .btn{width:100%;margin-bottom:12px}
- .thanks{padding:26px 22px}.thanks h3{font-size:34px}
- .mix{margin:24px 0 0;padding:20px 20px 4px}
- .fcol{background:var(--ink);color:var(--paper);padding:20px 20px 24px;border-top:1px solid #333}
- .fcol .lf .lab{color:#B8B4AA}
- .fcol .lf input,.fcol .lf textarea{background:#222;color:var(--paper);border-bottom-color:#555;font-size:17px}
- .fcol .lf input::placeholder,.fcol .lf textarea::placeholder{color:#8A877F}
- .fcol .lf .row p{color:#B8B4AA}
- .fcol .thanks{border-top-width:4px;color:var(--ink)}
- .lead{display:none}
- #pform{display:none;margin-top:6px;border-top:1px solid #333;padding-top:20px}
+  .pk-filter-bar{padding:24px 72px;border-bottom:1.5px solid var(--rule);background:var(--paper2);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+  .pk-filter-lbl{font-family:'SM';font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+  .pk-filters{display:flex;flex-wrap:wrap;gap:8px}
+  .pk-pill{font-family:'SM';font-size:12px;letter-spacing:.04em;padding:9px 14px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);transition:background .12s,color .12s}
+  .pk-pill:hover{border-color:var(--red)}
+  .pk-pill.on{background:var(--ink);color:var(--paper)}
 
- .panel.form.open{max-height:92vh}
- .panel:not(.open) #pform{display:none!important}
- .panel.open #pform{display:block}
- #pform .lf .row{display:none}
- .panel.sent #tolead,.panel.sent .alt{display:none}
- #pform .pnote{font-family:'SM';font-size:12px;color:#B8B4AA;margin:14px 0 0}
- .pfl{margin-bottom:16px;color:var(--mustard)!important}
- .panel .thanks .lab{color:var(--slate)}
- #pform .fcol{background:none;padding:0;border:0}
- #pform .alt2{display:block;text-align:center;margin-top:14px;font-family:'SM';font-size:12px;color:#B8B4AA;text-decoration:underline}
- .panel.sent .lf{display:none}.panel.sent .thanks{display:block}
-}
+  .pk-sec{padding:56px 72px 72px}
+  .pk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:stretch}
 
+  .pk-card{background:#F7F4EC;border:2px solid var(--ink);border-top-width:6px;padding:28px 28px 26px;display:flex;flex-direction:column;transition:opacity .15s,transform .15s}
+  .pk-card.accent-red{border-top-color:var(--red)}
+  .pk-card.accent-mustard{border-top-color:var(--mustard)}
+  .pk-card.accent-slate{border-top-color:var(--slate)}
+  .pk-card.accent-ion{border-top-color:var(--ion)}
+  .pk-card.featured{background:var(--ink);color:var(--paper);border-color:var(--ink);border-top-color:var(--red)}
+  .pk-card.dim{opacity:.38}
 
+  .pk-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+  .pk-num{font-family:'SM';font-size:12px;letter-spacing:.12em;color:var(--slate)}
+  .pk-card.featured .pk-num{color:#B8B4AA}
+  .pk-badge{font-family:'SM';font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;background:var(--mustard);color:var(--ink)}
+  .pk-card.featured .pk-badge{background:var(--red);color:var(--paper)}
 
-@media (max-width:760px){section.lead#lead{display:none!important}}
+  .pk-card h2{font-size:30px;line-height:1.05;letter-spacing:-.03em;font-weight:800;margin-bottom:10px}
+  .pk-best{font-size:16px;line-height:1.45;color:#2e2e2e;margin-bottom:18px;min-height:46px}
+  .pk-card.featured .pk-best{color:#D8D2C3}
 
-.lf input,.lf textarea,.fcol .lf input,.fcol .lf textarea,#pform .lf input{background:#fff!important;color:var(--ink)!important;border-bottom:3px solid var(--red)!important}
-.lf input:focus{box-shadow:inset 0 -2px 0 var(--red)}
-.lf input.err::placeholder,.fcol .lf input.err::placeholder,#pform .lf input.err::placeholder{color:var(--red)!important;font-style:italic;opacity:1}
-#assetnote[hidden]{display:none} .opt:focus-visible{outline:3px solid var(--red);outline-offset:3px} #tolead[aria-disabled="true"]{opacity:.5} button:disabled{opacity:.5;cursor:not-allowed}
-</style><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="preview.css?v=700"><script src="preview.js?v=701"></script></head><body><div class="w" id="top">
-<div class="review"><span><b>DRAFT</b> Plans / in company review</span><span class="long">Internal mockup for Hyper Pixel. Not live. All prices proposed, pending Jack's approval.</span></div><nav class="top"><a href="index.html"><img src="assets/marks/hyperpixel-A-primary-color.svg" alt="hyperpixel."></a><ul><li class=""><a href="services.html">Services</a></li><li class=""><a href="ai-team-setup.html">AI marketing</a></li><li class="on"><a href="plans-builder.html">Plans</a></li><li class=""><a href="how-we-work.html">How we work</a></li><li class=""><a href="about.html">About</a></li><li><a class="btn" href="contact.html">Book a call</a></li></ul><div class="burger"></div></nav>
-<section class="plans"><div class="head"><div><div class="eb">Plans &nbsp;/&nbsp; build your plan</div><h1>Pick your <span style="white-space:nowrap">services<span class="sq"></span></span></h1></div>
-<div><div class="serif">Seven services. One team.</div><p>Choose one service or build a mix. Start from a goal for suggestions, then adjust.</p><div class="credit pb">Content $1,000. All other services $500/mo each. <span class="prop">Proposed</span></div></div></div>
-<div class="grid"><div><div class="list"><button class="opt" data-k="content" role="switch" aria-checked="false"><span class="n">01</span><div><h3>Content<span class="rc">Recommended</span></h3><div class="sc">One 3-hour photo and video shoot, with professionally edited photos and video clips edited as reels<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="social" role="switch" aria-checked="false"><span class="n">02</span><div><h3>Social media<span class="rc">Recommended</span></h3><div class="sc">12 to 15 posts a month, with a mix of photos, carousels and 6 edited reels, posted to Facebook, Instagram, TikTok and YouTube, plus daily accounts and inbox management. Add Content for photos and video shot on location.<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="web" role="switch" aria-checked="false"><span class="n">03</span><div><h3>Websites<span class="rc">Recommended</span></h3><div class="sc">Content and layout updates, a weekly blog post, on-page basics (titles, meta descriptions, alt text), photo and video swaps, and form checks. We can also add new pages, redesigns and custom features as your business grows.<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="email" role="switch" aria-checked="false"><span class="n">04</span><div><h3>Email and newsletters<span class="rc">Recommended</span></h3><div class="sc">Two branded email campaigns each month, plus an automated email sequence we build and maintain.<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="ads" role="switch" aria-checked="false"><span class="n">05</span><div><h3>Paid ads<span class="rc">Recommended</span></h3><div class="sc">Audience targeting, ad creative, budget management and ROI tracking on Meta or Google<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="reviews" role="switch" aria-checked="false"><span class="n">06</span><div><h3>Reviews<span class="rc">Recommended</span></h3><div class="sc">Review requests, monitoring, replies to all reviews and a monthly recap<span class="prop">Proposed</span></div></div><span class="sw"></span></button><button class="opt" data-k="seo" role="switch" aria-checked="false"><span class="n">07</span><div><h3>Search/SEO + AI answers<span class="rc">Recommended</span></h3><div class="sc">Monthly tracking of the questions customers ask AI, plus one refreshed answer page<span class="prop">Proposed</span></div></div><span class="sw"></span></button></div><p class="fine">We manage your ad budget on Meta or Google toward calls and leads. We also build new websites as one-time projects.</p></div>
-<aside class="rail">
-<div class="goal"><div class="lab">01 &nbsp;Start from a goal</div><h2>What are you looking for?</h2><div class="chips"><button class="chip" data-g="leads">Get more calls and leads</button><button class="chip" data-g="social">Grow my social following</button><button class="chip" data-g="search">Show up on Google and AI search</button><button class="chip" data-g="regulars">Bring back regulars</button><button class="chip" data-g="event">Fill an event or launch something new</button><button class="chip" data-g="rep">Build trust and reputation</button></div>
-<div class="recbox" id="recbox"><div class="lab">Our suggestion</div><p class="why" id="why"></p>
-<div class="recrow"><div class="t"><b>Suggested 3-service mix</b><span id="r3t"></span><div class="pp pb"><span id="r3p">$2,000</span>/mo, with bundle savings shown in your quote <span class="prop">Proposed</span></div></div><button class="add" id="r3b">Add these</button></div>
-<div class="recrow"><div class="t"><b>Suggested 5-service mix</b><span id="r5t"></span><div class="pp pb"><span id="r5p">$3,000</span>/mo, with bundle savings shown in your quote <span class="prop">Proposed</span></div></div><button class="add" id="r5b">Add both</button></div>
-</div></div>
-<div class="panel" id="panel"><div class="handle"></div>
-<div class="peek" id="peek"><div><div class="lab">02 &nbsp;Your mix <span class="wn">Working name</span></div><div class="pname" id="pname"></div><span class="fits" id="fits"></span></div>
-<div class="mp pb"><div class="mpp"><span id="mprice"></span><small>/mo</small></div><span class="prop inv">Proposed</span></div></div>
-<ul class="strong" id="strong"></ul>
-<div class="sec"><div class="cr"><div class="lab">Included each month</div><b id="cnt"></b></div><div class="meter"><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div><div class="seg"></div></div><ul class="inc" id="inc"></ul></div>
-<div class="sec pb"><div class="tname" id="tname"></div><div class="price"><span id="tprice"></span><small>/mo</small></div><div style="margin-top:10px"><span class="prop inv">Proposed</span></div><div class="ln" id="tline"></div><div class="adn" id="adn">We manage your ad budget toward calls, leads and return on investment.</div></div>
-<p class="adn show" id="assetnote" role="status" style="padding:16px 0">We publish and manage your posts using the photos and video you provide, or the content from your Content shoot.</p><div class="tip" id="tip"><span id="tiptx"></span><a class="tadd" id="tadd"></a></div>
-<a class="btn" href="#lead" id="tolead">Request a quote</a><a class="alt" href="contact.html">Or book a call</a><div id="pform"><div class="lab pfl">Your details</div></div>
-<div class="onb pb" id="onb">Choose a 6-month or 1-year agreement. Your quote confirms your final scope and pricing.</div>
-</div></aside></div>
-</section><section class="lead" id="lead"><div><div class="lab" style="color:var(--red)">03 &nbsp;Send us your mix</div><h2>Like what you built<span class="sq"></span></h2><p class="ld">Send it over and we'll reach out to talk it through.</p>
-<div class="mix"><div class="lab">Your mix</div><ul id="mixlist"></ul><div class="tot"><b><span id="mixname"></span> <span class="prop inv">Proposed</span></b><span><span id="mixprice"></span><small>/mo</small></span></div><a class="edit" href="#top">Change your picks above.</a></div></div>
-<div class="fcol"><form class="lf" id="lf" novalidate><input type="hidden" name="services" id="f_credits"><input type="hidden" name="plan" id="f_plan"><input type="hidden" name="total" id="f_total"><input type="hidden" name="goal" id="f_goal">
-<label><span class="lab">Business name <i>*</i></span><input name="business" data-fn="business name" required autocomplete="organization"></label>
-<label><span class="lab">Your name <i>*</i></span><input name="name" id="f_name" data-fn="your name" required autocomplete="name"></label>
-<label class="full"><span class="lab">Email <i>*</i></span><input type="email" name="email" data-fn="email" required autocomplete="email"></label>
-<div class="row"><button class="btn" type="submit">Request my quote</button><p>Preview only. No quote request is sent.</p></div></form>
-<div class="thanks" id="thanks"><div class="lab">Mix received</div><h3>Thanks<span id="tyname"></span>. We've got it<span class="sq"></span></h3><p>We'll be in touch. In a hurry? <a href="contact.html" style="text-decoration:underline">Book a call</a>.</p><p class="lab" style="margin-top:18px;font-size:12px">Preview only. Nothing is sent yet.</p></div></div></section>
-<footer class="ft"><img src="assets/marks/hyperpixel-A-primary-reverse.svg" alt="hyperpixel."><div class="mono">2 Scripps Drive, Suite 205<br>Sacramento, CA 95825<br>(916) 607-4190<br>hyperpixelca@gmail.com<br><a href="questions.html" style="color:inherit;text-decoration:underline">Questions</a></div></footer></div><script>
-const R={"note": "Use the goal suggestions as a starting point, and choose any services you want. Your quote will show any bundle savings.", "labels": {"social": "Social media", "web": "Websites", "email": "Email", "ads": "Paid ads", "reviews": "Reviews", "seo": "Search + AI answers", "content": "Content"}, "goals": [{"key": "leads", "label": "Get more calls and leads", "rec3": ["ads", "web"], "rec5": ["seo", "reviews"], "why": "Ads bring people in, the website turns visits into calls, and search plus reviews keep leads coming after the ads stop."}, {"key": "social", "label": "Grow my social following", "rec3": ["social", "ads"], "rec5": ["email", "reviews"], "why": "Fresh photos and reels every month, with ads to put them in front of new local people."}, {"key": "search", "label": "Show up on Google and AI search", "rec3": ["seo", "reviews"], "rec5": ["web", "social"], "why": "Google and AI tools lean on your own site, real photos and a steady stream of reviews."}, {"key": "regulars", "label": "Bring back regulars", "rec3": ["email", "social"], "rec5": ["reviews", "ads"], "why": "Stay in front of people who already know you, with a monthly newsletter and regular posts."}, {"key": "event", "label": "Fill an event or launch something new", "rec3": ["social", "ads"], "rec5": ["email", "web"], "why": "Build buzz on social, push it with ads, and send it to your list."}, {"key": "rep", "label": "Build trust and reputation", "rec3": ["reviews", "seo"], "rec5": ["social", "web"], "why": "More and better reviews, answered quickly, and correct details wherever people look you up."}], "strong_lines": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call.", "A full lead generation setup."], "ad_note": "We manage your ad budget toward calls, leads and return on investment.", "weights": {"social": {"leads": 0, "social": 3, "search": 0, "regulars": 1, "rep": 0}, "web": {"leads": 2, "social": 0, "search": 1.5, "regulars": 0, "rep": 0.5}, "email": {"leads": 0, "social": 0, "search": 0, "regulars": 3, "rep": 0}, "ads": {"leads": 3, "social": 1.5, "search": 0, "regulars": 0, "rep": 0}, "reviews": {"leads": 0.5, "social": 0, "search": 1, "regulars": 0.5, "rep": 3}, "seo": {"leads": 1, "social": 0, "search": 3, "regulars": 0, "rep": 0.5}}, "pair_lines": {"social+web": "Posts and reels send people to a website that stays current and ready for them.", "social+email": "Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "social+ads": "Your monthly photos and reels get posted, then ads put them in front of new local people.", "social+reviews": "Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "social+seo": "Social keeps you in front of people every week, and search work helps them find you when they look.", "web+email": "The newsletter brings people back, and the website is current when they arrive.", "web+ads": "Ads bring people in, and the website turns those clicks into calls and bookings.", "web+reviews": "A well-kept website and fresh reviews help first-time visitors decide to call.", "web+seo": "Google and AI tools lean on your own site, so search work and site care support each other.", "email+ads": "Ads find new customers, and the newsletter keeps them coming back.", "email+reviews": "The newsletter brings regulars back, and review requests turn their visits into public reviews.", "email+seo": "Search helps new people find you, and the newsletter turns them into regulars.", "ads+reviews": "Ads bring new people in, and good reviews help them decide to call.", "ads+seo": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop.", "reviews+seo": "More reviews and correct details help you show up in local search and AI answers."}, "tips": [{"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}], "combos": {"": {"name": "Choose your services", "goal": null, "secondary": null, "desc": "Start with any one service, or choose a goal for suggestions. Choose any services you want.", "strong": [], "desc_source": "fixed", "tip": null, "scores": {"leads": 0, "social": 0, "search": 0, "regulars": 0, "rep": 0}}, "social": {"name": "Social growth mix", "goal": "social", "secondary": null, "desc": "Monthly photos and reels, posted for you.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 0, "social": 3, "search": 0, "regulars": 1, "rep": 0}}, "web": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Your website kept current and secure, using fresh photos from the shoot.", "strong": [], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 2, "social": 0, "search": 1.5, "regulars": 0, "rep": 0.5}}, "email": {"name": "Repeat business mix", "goal": "regulars", "secondary": null, "desc": "A monthly newsletter built from your own photos.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 0, "social": 0, "search": 0, "regulars": 3, "rep": 0}}, "ads": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads built from your own photos and clips.", "strong": [], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3, "social": 1.5, "search": 0, "regulars": 0, "rep": 0}}, "reviews": {"name": "Reputation mix", "goal": "rep", "secondary": null, "desc": "Review requests and replies, plus photos to use anywhere.", "strong": ["Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 0.5, "social": 0, "search": 1, "regulars": 0.5, "rep": 3}}, "seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Search and AI answer work, backed by real photos of your business.", "strong": [], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 1, "social": 0, "search": 3, "regulars": 0, "rep": 0.5}}, "social,web": {"name": "Social growth and lead generation mix", "goal": "social", "secondary": "leads", "desc": "Posts and reels send people to a website that stays current and ready for them.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 2, "social": 3, "search": 1.5, "regulars": 1, "rep": 0.5}}, "social,email": {"name": "Repeat business and social growth mix", "goal": "regulars", "secondary": "social", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 0, "social": 3, "search": 0, "regulars": 4, "rep": 0}}, "social,ads": {"name": "Social growth mix", "goal": "social", "secondary": null, "desc": "Your monthly photos and reels get posted, then ads put them in front of new local people.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3, "social": 4.5, "search": 0, "regulars": 1, "rep": 0}}, "social,reviews": {"name": "Social growth and reputation mix", "goal": "social", "secondary": "rep", "desc": "Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 0.5, "social": 3, "search": 1, "regulars": 1.5, "rep": 3}}, "social,seo": {"name": "Social growth and AI search mix", "goal": "social", "secondary": "search", "desc": "Social keeps you in front of people every week, and search work helps them find you when they look.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 1, "social": 3, "search": 3, "regulars": 1, "rep": 0.5}}, "web,email": {"name": "Repeat business and lead generation mix", "goal": "regulars", "secondary": "leads", "desc": "The newsletter brings people back, and the website is current when they arrive.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 2, "social": 0, "search": 1.5, "regulars": 3, "rep": 0.5}}, "web,ads": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings.", "strong": ["Strong for turning ad clicks into calls and bookings."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5, "social": 1.5, "search": 1.5, "regulars": 0, "rep": 0.5}}, "web,reviews": {"name": "Reputation and lead generation mix", "goal": "rep", "secondary": "leads", "desc": "A well-kept website and fresh reviews help first-time visitors decide to call.", "strong": ["Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 2.5, "social": 0, "search": 2.5, "regulars": 0.5, "rep": 3.5}}, "web,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other.", "strong": [], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 3, "social": 0, "search": 4.5, "regulars": 0, "rep": 1.0}}, "email,ads": {"name": "Lead generation and repeat business mix", "goal": "leads", "secondary": "regulars", "desc": "Ads find new customers, and the newsletter keeps them coming back.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3, "social": 1.5, "search": 0, "regulars": 3, "rep": 0}}, "email,reviews": {"name": "Repeat business and reputation mix", "goal": "regulars", "secondary": "rep", "desc": "The newsletter brings regulars back, and review requests turn their visits into public reviews.", "strong": ["Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 0.5, "social": 0, "search": 1, "regulars": 3.5, "rep": 3}}, "email,seo": {"name": "AI search and repeat business mix", "goal": "search", "secondary": "regulars", "desc": "Search helps new people find you, and the newsletter turns them into regulars.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 1, "social": 0, "search": 3, "regulars": 3, "rep": 0.5}}, "ads,reviews": {"name": "Lead generation and reputation mix", "goal": "leads", "secondary": "rep", "desc": "Ads bring new people in, and good reviews help them decide to call.", "strong": ["Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3.5, "social": 1.5, "search": 1, "regulars": 0.5, "rep": 3}}, "ads,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop.", "strong": [], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4, "social": 1.5, "search": 3, "regulars": 0, "rep": 0.5}}, "reviews,seo": {"name": "AI search and reputation mix", "goal": "search", "secondary": "rep", "desc": "More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for local search and AI answers.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 1.5, "social": 0, "search": 4, "regulars": 0.5, "rep": 3.5}}, "social,web,email": {"name": "Repeat business and social growth mix", "goal": "regulars", "secondary": "social", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 2, "social": 3, "search": 1.5, "regulars": 4, "rep": 0.5}}, "social,web,ads": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5, "social": 4.5, "search": 1.5, "regulars": 1, "rep": 0.5}}, "social,web,reviews": {"name": "Reputation and social growth mix", "goal": "rep", "secondary": "social", "desc": "A well-kept website and fresh reviews help first-time visitors decide to call.", "strong": ["Strong for staying visible every week.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 2.5, "social": 3, "search": 2.5, "regulars": 1.5, "rep": 3.5}}, "social,web,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 3, "social": 3, "search": 4.5, "regulars": 1, "rep": 1.0}}, "social,email,ads": {"name": "Social growth and repeat business mix", "goal": "social", "secondary": "regulars", "desc": "Your monthly photos and reels get posted, then ads put them in front of new local people.", "strong": ["Strong for staying visible every week.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3, "social": 4.5, "search": 0, "regulars": 4, "rep": 0}}, "social,email,reviews": {"name": "Repeat business mix", "goal": "regulars", "secondary": null, "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 0.5, "social": 3, "search": 1, "regulars": 4.5, "rep": 3}}, "social,email,seo": {"name": "Repeat business and social growth mix", "goal": "regulars", "secondary": "social", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 1, "social": 3, "search": 3, "regulars": 4, "rep": 0.5}}, "social,ads,reviews": {"name": "Social growth and lead generation mix", "goal": "social", "secondary": "leads", "desc": "Your monthly photos and reels get posted, then ads put them in front of new local people.", "strong": ["Strong for staying visible every week.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3.5, "social": 4.5, "search": 1, "regulars": 1.5, "rep": 3}}, "social,ads,seo": {"name": "Social growth and lead generation mix", "goal": "social", "secondary": "leads", "desc": "Your monthly photos and reels get posted, then ads put them in front of new local people.", "strong": ["Strong for staying visible every week."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4, "social": 4.5, "search": 3, "regulars": 1, "rep": 0.5}}, "social,reviews,seo": {"name": "AI search and reputation mix", "goal": "search", "secondary": "rep", "desc": "More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 1.5, "social": 3, "search": 4, "regulars": 1.5, "rep": 3.5}}, "web,email,ads": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 5, "social": 1.5, "search": 1.5, "regulars": 3, "rep": 0.5}}, "web,email,reviews": {"name": "Repeat business and reputation mix", "goal": "regulars", "secondary": "rep", "desc": "The newsletter brings regulars back, and review requests turn their visits into public reviews.", "strong": ["Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 2.5, "social": 0, "search": 2.5, "regulars": 3.5, "rep": 3.5}}, "web,email,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 3, "social": 0, "search": 4.5, "regulars": 3, "rep": 1.0}}, "web,ads,reviews": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5.5, "social": 1.5, "search": 2.5, "regulars": 0.5, "rep": 3.5}}, "web,ads,seo": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings.", "strong": ["Strong for turning ad clicks into calls and bookings."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 6, "social": 1.5, "search": 4.5, "regulars": 0, "rep": 1.0}}, "web,reviews,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other.", "strong": ["Strong for local search and AI answers.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 3.5, "social": 0, "search": 5.5, "regulars": 0.5, "rep": 4.0}}, "email,ads,reviews": {"name": "Lead generation and repeat business mix", "goal": "leads", "secondary": "regulars", "desc": "Ads bring new people in, and good reviews help them decide to call.", "strong": ["Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3.5, "social": 1.5, "search": 1, "regulars": 3.5, "rep": 3}}, "email,ads,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop.", "strong": ["Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4, "social": 1.5, "search": 3, "regulars": 3, "rep": 0.5}}, "email,reviews,seo": {"name": "AI search and repeat business mix", "goal": "search", "secondary": "regulars", "desc": "More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 1.5, "social": 0, "search": 4, "regulars": 3.5, "rep": 3.5}}, "ads,reviews,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop.", "strong": ["Strong for local search and AI answers.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4.5, "social": 1.5, "search": 4, "regulars": 0.5, "rep": 3.5}}, "social,web,email,ads": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5, "social": 4.5, "search": 1.5, "regulars": 4, "rep": 0.5}}, "social,web,email,reviews": {"name": "Repeat business and reputation mix", "goal": "regulars", "secondary": "rep", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back. A well-kept website and fresh reviews help first-time visitors decide to call.", "strong": ["Strong for staying visible every week.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 2.5, "social": 3, "search": 2.5, "regulars": 4.5, "rep": 3.5}}, "social,web,email,seo": {"name": "AI search and repeat business mix", "goal": "search", "secondary": "regulars", "desc": "Google and AI tools lean on your own site, so search work and site care support each other. Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for repeat business."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 3, "social": 3, "search": 4.5, "regulars": 4, "rep": 1.0}}, "social,web,ads,reviews": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5.5, "social": 4.5, "search": 2.5, "regulars": 1.5, "rep": 3.5}}, "social,web,ads,seo": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Social keeps you in front of people every week, and search work helps them find you when they look.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 6, "social": 4.5, "search": 4.5, "regulars": 1, "rep": 1.0}}, "social,web,reviews,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other. Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 3.5, "social": 3, "search": 5.5, "regulars": 1.5, "rep": 4.0}}, "social,email,ads,reviews": {"name": "Social growth and repeat business mix", "goal": "social", "secondary": "regulars", "desc": "Your monthly photos and reels get posted, then ads put them in front of new local people. The newsletter brings regulars back, and review requests turn their visits into public reviews.", "strong": ["Strong for staying visible every week.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 3.5, "social": 4.5, "search": 1, "regulars": 4.5, "rep": 3}}, "social,email,ads,seo": {"name": "Social growth and lead generation mix", "goal": "social", "secondary": "leads", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back. Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop.", "strong": ["Strong for staying visible every week.", "Strong for repeat business.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4, "social": 4.5, "search": 3, "regulars": 4, "rep": 0.5}}, "social,email,reviews,seo": {"name": "Repeat business and AI search mix", "goal": "regulars", "secondary": "search", "desc": "Social reaches new people, and the newsletter keeps the ones who already know you coming back. More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 1.5, "social": 3, "search": 4, "regulars": 4.5, "rep": 3.5}}, "social,ads,reviews,seo": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop. Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4.5, "social": 4.5, "search": 4, "regulars": 1.5, "rep": 3.5}}, "web,email,ads,reviews": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. The newsletter brings regulars back, and review requests turn their visits into public reviews.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 5.5, "social": 1.5, "search": 2.5, "regulars": 3.5, "rep": 3.5}}, "web,email,ads,seo": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Search helps new people find you, and the newsletter turns them into regulars.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Strong for repeat business.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 6, "social": 1.5, "search": 4.5, "regulars": 3, "rep": 1.0}}, "web,email,reviews,seo": {"name": "Search and AI answers mix", "goal": "search", "secondary": null, "desc": "Google and AI tools lean on your own site, so search work and site care support each other. The newsletter brings regulars back, and review requests turn their visits into public reviews.", "strong": ["Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 3.5, "social": 0, "search": 5.5, "regulars": 3.5, "rep": 4.0}}, "web,ads,reviews,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Strong for local search and AI answers.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 6.5, "social": 1.5, "search": 5.5, "regulars": 0.5, "rep": 4.0}}, "email,ads,reviews,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads find new customers, and the newsletter keeps them coming back. More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4.5, "social": 1.5, "search": 4, "regulars": 3.5, "rep": 3.5}}, "social,web,email,ads,reviews": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 5.5, "social": 4.5, "search": 2.5, "regulars": 4.5, "rep": 3.5}}, "social,web,email,ads,seo": {"name": "Lead generation mix", "goal": "leads", "secondary": null, "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. Social keeps you in front of people every week, and search work helps them find you when they look.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for repeat business.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "reviews", "text": "Tip: reviews are one of the biggest things Google and AI tools look at."}, "scores": {"leads": 6, "social": 4.5, "search": 4.5, "regulars": 4, "rep": 1.0}}, "social,web,email,reviews,seo": {"name": "AI search and repeat business mix", "goal": "search", "secondary": "regulars", "desc": "Google and AI tools lean on your own site, so search work and site care support each other. Social reaches new people, and the newsletter keeps the ones who already know you coming back.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call."], "desc_source": "pair line (Design Bot)", "tip": {"add": "ads", "text": "Tip: a small ad budget gets your posts seen beyond current followers."}, "scores": {"leads": 3.5, "social": 3, "search": 5.5, "regulars": 4.5, "rep": 4.0}}, "social,web,ads,reviews,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for local search and AI answers.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 6.5, "social": 4.5, "search": 5.5, "regulars": 1.5, "rep": 4.0}}, "social,email,ads,reviews,seo": {"name": "Lead generation and social growth mix", "goal": "leads", "secondary": "social", "desc": "Ads bring leads now, while search and AI answers build leads that keep coming after the ads stop. Regular posts keep you visible, and steady reviews give new people a reason to trust what they see.", "strong": ["Strong for staying visible every week.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "web", "text": "Tip: add Website so ad traffic lands on a page built to convert."}, "scores": {"leads": 4.5, "social": 4.5, "search": 4, "regulars": 4.5, "rep": 3.5}}, "web,email,ads,reviews,seo": {"name": "Lead generation and AI search mix", "goal": "leads", "secondary": "search", "desc": "Ads bring people in, and the website turns those clicks into calls and bookings. More reviews and correct details help you show up in local search and AI answers.", "strong": ["Strong for turning ad clicks into calls and bookings.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": {"add": "social", "text": "Tip: social helps grow the list your newsletter goes to."}, "scores": {"leads": 6.5, "social": 1.5, "search": 5.5, "regulars": 3.5, "rep": 4.0}}, "social,web,email,ads,reviews,seo": {"name": "Full Service mix", "goal": "all", "secondary": null, "desc": "Every service working from the same monthly shoot. Social, ads, search, reviews, email and your website all pull in the same direction.", "strong": ["Strong for staying visible every week.", "Strong for turning ad clicks into calls and bookings.", "Strong for local search and AI answers.", "Strong for repeat business.", "Builds trust before people ever call.", "A full lead generation setup."], "desc_source": "pair line (Design Bot)", "tip": null, "scores": {"leads": 6.5, "social": 4.5, "search": 5.5, "regulars": 4.5, "rep": 4.0}}}}, INC={"content": "One 3-hour photo and video shoot, with professionally edited photos and video clips edited as reels", "social": "12 to 15 posts a month, including photos, carousels and 6 edited reels, on Facebook, Instagram, TikTok and YouTube", "web": "Content and layout updates, a weekly blog post and on-page basics", "email": "Two branded email campaigns each month and one automated email sequence", "ads": "Audience targeting, ad creative, budget management and ROI tracking", "reviews": "Review requests, monitoring and replies", "seo": "Monthly tracking of the questions customers ask AI, plus one refreshed answer page"}, ORDER=["content","social","web","email","ads","reviews","seo"];
-const opts=[...document.querySelectorAll('button.opt')];
-let goal=null;
-const $=id=>document.getElementById(id);
-const PRICES={content:1000,social:500,web:500,email:500,ads:500,reviews:500,seo:500};
-const money=n=>"$"+n.toLocaleString("en-US");
-function quoteFor(keys){return {name:keys.length===1?"1 service":keys.length+" services",price:money(keys.reduce((sum,k)=>sum+PRICES[k],0))}}
-function sel(){return ORDER.filter(k=>opts.find(o=>o.dataset.k===k).classList.contains('on'))}
-function setOn(keys){opts.forEach(o=>{if(keys.includes(o.dataset.k))o.classList.add('on')});render()}
-function render(){
- const on=sel(), n=on.length, t=quoteFor(on), c=R.combos[on.filter(k=>k!=='content').join(',')];
- opts.forEach(o=>o.setAttribute('aria-checked',o.classList.contains('on')));
- document.querySelectorAll('.chip').forEach(ch=>ch.classList.toggle('on',ch.dataset.g===goal));
- const g=R.goals.find(x=>x.key===goal);
- $('recbox').classList.toggle('show',!!g);
- opts.forEach(o=>o.classList.toggle('rec',!!g&&(['content',...g.rec3].includes(o.dataset.k)||(on.length>=2&&g.rec5.includes(o.dataset.k)&&g.rec3.every(k=>on.includes(k))))));
- if(g){
-  $('why').textContent=g.why;
-  const L=k=>R.labels[k];
-  $('r3t').textContent='Content + '+g.rec3.map(L).join(' + ');
-  $('r5t').textContent='+ '+g.rec5.map(L).join(' + ');
-  const sm=a=>a.reduce((t,k)=>t+PRICES[k],0), m3=sm(['content',...g.rec3]);
-  $('r3p').textContent='$'+m3.toLocaleString(); $('r5p').textContent='$'+(m3+sm(g.rec5)).toLocaleString();
-  const d3=['content',...g.rec3].every(k=>on.includes(k)), d5=d3&&g.rec5.every(k=>on.includes(k));
-  $('r3b').textContent=d3?'Added':'Add these'; $('r3b').classList.toggle('done',d3);
-  $('r5b').textContent=d5?'Added':'Add both'; $('r5b').classList.toggle('done',d5);
- }
- $('pname').textContent=n===0?'Choose your services':n===1?R.labels[on[0]]:c.name;
- $('strong').innerHTML=(n===0?[R.combos[''].desc]:n===1?[INC[on[0]]]:c.strong.length?c.strong:['Your selected services, working together.']).map(s=>'<li>'+s+'</li>').join('');
- const matches=g&&g.rec3.every(k=>on.includes(k));
- $('fits').classList.toggle('show',!!matches); if(g)$('fits').textContent='Fits your goal: '+g.label.toLowerCase();
- $('cnt').textContent=n+' of 7 services';
- document.querySelectorAll('.seg').forEach((s,i)=>{s.className='seg'+(i<n?' fill':'')});
- const items=on.map(k=>'<li>'+INC[k]+' <b>'+money(PRICES[k])+'/mo</b></li>');
- if(!n)items.push('<li class="open">No services selected yet.</li>');
- $('inc').innerHTML=items.join('');
- $('tname').textContent=t.name; $('mprice').textContent=t.price; $('tprice').textContent=t.price;
- $('onb').textContent='Choose a 6-month or 1-year agreement. Your quote confirms your final scope and pricing.';
- $('tline').textContent='Estimated monthly total. Your quote will show any bundle savings and confirm your final scope and pricing.';
- $('assetnote').hidden=!(on.includes('social')&&!on.includes('content'));
- $('tolead').setAttribute('aria-disabled',String(!n));
- $('lf').querySelector('[type="submit"]').disabled=!n;
- $('adn').classList.toggle('show',on.includes('ads'));
- // one gap tip, only when a gap exists; hidden when picks match the chosen goal's starter set
- const starter=g&&(on.join()===ORDER.filter(k=>g.rec3.includes(k)).join()||on.join()===ORDER.filter(k=>g.rec3.concat(g.rec5).includes(k)).join());
- const tip=c.tip&&!starter?c.tip:null;
- $('tip').classList.toggle('show',!!tip);
- if(tip){$('tiptx').textContent=tip.text;$('tadd').textContent='+ Add '+R.labels[tip.add]+' ('+money(PRICES[tip.add])+'/mo).';}
- const mixItems=on.map(k=>'<li>'+R.labels[k]+' - '+money(PRICES[k])+'/mo</li>');
- $('mixlist').innerHTML=mixItems.join('')||'<li>No services selected yet.</li>'; $('mixname').textContent=t.name; $('mixprice').textContent=t.price;
- $('f_credits').value=on.join(','); $('f_plan').value=t.name; $('f_total').value=t.price+'/mo'; $('f_goal').value=g?g.label:'';
+  .pb{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;padding:16px 0;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule);margin-bottom:18px}
+  .pk-card.featured .pb{border-color:#333}
+  .pb .amt{font-size:42px;font-weight:800;letter-spacing:-.04em;line-height:1}
+  .pb .per{font-family:'SM';font-size:13px;color:var(--slate)}
+  .pk-card.featured .pb .per{color:#B8B4AA}
+  .pb .prop{margin-left:auto}
 
-}
-opts.forEach(o=>o.addEventListener('click',()=>{o.classList.toggle('on');render()}));
-document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{goal=goal===ch.dataset.g?null:ch.dataset.g;render()}));
-$('r3b').onclick=()=>{const g=R.goals.find(x=>x.key===goal);setOn(['content',...g.rec3])};
-$('r5b').onclick=()=>{const g=R.goals.find(x=>x.key===goal);setOn(['content',...g.rec3,...g.rec5])};
-$('tadd').onclick=()=>{const c=R.combos[sel().filter(k=>k!=='content').join(',')];if(c.tip)setOn([c.tip.add])};
-$('peek').onclick=()=>$('panel').classList.toggle('open');
-// hash: #goal=leads&on=ads,web&open
-const h=new URLSearchParams(location.hash.slice(1));
-goal=h.get('goal'); const pre=(h.get('on')||'').split(',');
-opts.forEach(o=>{if(pre.includes(o.dataset.k))o.classList.add('on')});
-if(h.has('open'))$('panel').classList.add('open');
-const mq=matchMedia('(max-width:760px)');
-$('panel').insertBefore($('pform'),$('tolead'));
-function placeForm(){const fc=document.querySelector('.fcol');if(mq.matches){$('pform').appendChild(fc)}else{document.querySelector('.lead').appendChild(fc)}}
-placeForm();mq.addEventListener('change',placeForm);
-$('tolead').onclick=e=>{if(!sel().length){e.preventDefault();return}if(mq.matches){e.preventDefault();if(!$('panel').classList.contains('open')){$('panel').classList.add('open');return}$('lf').requestSubmit()}};
+  .pk-inc-lbl{font-family:'SM';font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-bottom:10px}
+  .pk-card.featured .pk-inc-lbl{color:#B8B4AA}
+  .pk-list{list-style:none;margin-bottom:18px;flex:1}
+  .pk-list li{position:relative;padding:8px 0 8px 20px;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.4}
+  .pk-list li:last-child{border-bottom:none}
+  .pk-card.featured .pk-list li{border-color:#2b2b2b}
+  .pk-list li:before{content:'';position:absolute;left:0;top:15px;width:8px;height:8px;background:var(--red)}
+  .pk-list li strong{font-weight:700}
 
-$('lf').addEventListener('submit',e=>{e.preventDefault();if(!sel().length)return;const f=e.target;const bad=[...f.querySelectorAll('[required]')].filter(i=>!i.value.trim()||(i.type==='email'&&!/.+@.+\..+/.test(i.value)));f.querySelectorAll('input').forEach(clr);if(bad.length){bad.forEach(i=>{i.classList.add('err');i.value='';i.placeholder='missing '+(i.dataset.fn||i.name)+' here'});bad[0].focus();return}const n=$('f_name').value.trim().split(' ')[0];$('tyname').textContent=n?', '+n:'';$('lead').classList.add('sent');$('panel').classList.add('sent');if(mq.matches){$('thanks').scrollIntoView({behavior:'smooth',block:'start'})}else{$('lead').scrollIntoView({behavior:'smooth'})}});
-render();
+  .pk-note{font-family:'SM';font-size:11.5px;line-height:1.5;color:var(--slate);margin-bottom:18px}
+  .pk-card.featured .pk-note{color:#B8B4AA}
 
-function clr(i){i.classList.remove('err');i.placeholder=i.dataset.ph||''}
-$('lf').querySelectorAll('input').forEach(i=>{i.dataset.ph=i.placeholder;i.addEventListener('input',()=>clr(i))});
-</script></body></html>
+  .pk-card .btn{width:100%;font-size:16px;padding:15px 20px;margin-top:auto}
+  .pk-card.featured .btn{background:var(--red);color:var(--paper)}
+
+  .pk-custom{padding:64px 72px;background:var(--paper2);border-top:2px solid var(--ink);display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+  .pk-custom h2{font-size:48px;letter-spacing:-.035em;line-height:1;font-weight:800;margin-bottom:14px}
+  .pk-custom p{font-size:19px;line-height:1.45;color:#262626;max-width:560px}
+  .pk-custom-right{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+  .pk-custom-btns{display:flex;flex-wrap:wrap;gap:12px}
+  .pk-custom-fine{font-family:'SM';font-size:12px;line-height:1.55;color:var(--slate)}
+
+  @media (max-width:1180px){
+    .pk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:900px){
+    .pk-hero{padding:44px 32px 36px;grid-template-columns:1fr;gap:24px}
+    .pk-hero h1{font-size:56px}
+    .pk-filter-bar{padding:20px 32px}
+    .pk-sec{padding:40px 32px 56px}
+    .pk-custom{padding:48px 32px;grid-template-columns:1fr;gap:24px}
+    .pk-custom h2{font-size:38px}
+  }
+  @media (max-width:760px){
+    .pk-hero{padding:32px 20px 28px}
+    .pk-hero h1{font-size:44px}
+    .pk-hero .serif{font-size:22px}
+    .pk-hero p{font-size:17px}
+    .pk-filter-bar{padding:16px 20px}
+    .pk-pill{font-size:11px;padding:7px 10px}
+    .pk-sec{padding:32px 20px 44px}
+    .pk-grid{grid-template-columns:1fr;gap:20px}
+    .pk-card{padding:22px 20px}
+    .pk-card h2{font-size:26px}
+    .pk-best{min-height:0}
+    .pb .amt{font-size:36px}
+    .pk-custom{padding:40px 20px}
+    .pk-custom h2{font-size:32px}
+    .pk-custom p{font-size:17px}
+    .pk-custom-btns .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="review">
+    <span><b>DRAFT</b> Plans / Recommended packages</span>
+    <span class="long">Internal mockup for Hyper Pixel. Proposed package pricing for Jack and Joe review.</span>
+  </div>
+
+  <nav class="top">
+    <a href="index.html"><img src="assets/marks/hyperpixel-A-primary-color.svg" alt="hyperpixel."></a>
+    <ul>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="ai-team-setup.html">AI marketing</a></li>
+      <li class="on"><a aria-current="page" href="plans-builder.html">Plans</a></li>
+      <li><a href="how-we-work.html">How we work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="btn" href="contact.html">Book a call</a></li>
+    </ul>
+    <div class="burger"></div>
+  </nav>
+
+  <main id="main">
+    <section class="pk-hero">
+      <div>
+        <div class="eb">Plans &amp; packages</div>
+        <h1>Recommended packages<span class="sq"></span></h1>
+      </div>
+      <div>
+        <span class="serif">Proven combos built for Sacramento businesses.</span>
+        <p>Six straightforward monthly packages based on what actually works together. Pick the closest fit and we'll dial in the exact scope on a 15-minute call.</p>
+        <div class="pk-hero-cta">
+          <a class="btn red" href="contact.html">Book a 15-min call</a>
+          <a class="btn ghost" href="services.html">View all services</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="pk-filter-bar" aria-label="Filter packages by goal">
+      <span class="pk-filter-lbl">Filter by goal</span>
+      <div class="pk-filters">
+        <button type="button" class="pk-pill on" data-filter="all">All 6 packages</button>
+        <button type="button" class="pk-pill" data-filter="social">Social &amp; content</button>
+        <button type="button" class="pk-pill" data-filter="leads">More calls &amp; leads</button>
+        <button type="button" class="pk-pill" data-filter="search">Google &amp; AI search</button>
+        <button type="button" class="pk-pill" data-filter="regulars">Repeat customers</button>
+        <button type="button" class="pk-pill" data-filter="full">Full team</button>
+      </div>
+    </div>
+
+    <section class="pk-sec">
+      <div class="pk-grid">
+
+        <article class="pk-card accent-red" data-tags="social">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 01</span>
+            <span class="pk-badge">Most popular</span>
+          </div>
+          <h2>Social Media &amp; Content</h2>
+          <p class="pk-best">For businesses that want real photos, edited reels, and consistent posting every week.</p>
+          <div class="pb">
+            <span class="amt">$1,500</span>
+            <span class="per">/ month</span>
+            <span class="prop">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">What's included</div>
+          <ul class="pk-list">
+            <li><strong>Content ($1,000)</strong> - One 3-hour on-location photo &amp; video shoot, edited photos, and reels</li>
+            <li><strong>Social media ($500)</strong> - 12 to 15 posts/mo across Facebook, Instagram, TikTok &amp; YouTube (including 6 reels) plus daily inbox management</li>
+          </ul>
+          <p class="pk-note">Already have your own steady photo &amp; video library? Social media management starts at $500/mo.</p>
+          <a class="btn red" href="contact.html">Ask about this package</a>
+        </article>
+
+        <article class="pk-card accent-mustard" data-tags="leads">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 02</span>
+            <span class="pk-badge">Fastest leads</span>
+          </div>
+          <h2>Google Ads &amp; Reviews</h2>
+          <p class="pk-best">For local businesses that want more phone calls right now, backed by 5-star proof.</p>
+          <div class="pb">
+            <span class="amt">$1,000</span>
+            <span class="per">/ month</span>
+            <span class="prop">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">What's included</div>
+          <ul class="pk-list">
+            <li><strong>Paid ads ($500)</strong> - Audience targeting, ad creative, budget management &amp; ROI tracking on Google or Meta</li>
+            <li><strong>Reviews ($500)</strong> - Review requests, monitoring, replies to every review &amp; monthly recap</li>
+          </ul>
+          <p class="pk-note">Ad spend is paid directly to Google or Meta so you always own your ad account and data.</p>
+          <a class="btn" href="contact.html">Ask about this package</a>
+        </article>
+
+        <article class="pk-card accent-ion" data-tags="search">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 03</span>
+            <span class="pk-badge">Search + AI</span>
+          </div>
+          <h2>Local Search &amp; Reputation</h2>
+          <p class="pk-best">For showing up first when Sacramento customers search Google, Maps, and AI tools.</p>
+          <div class="pb">
+            <span class="amt">$1,500</span>
+            <span class="per">/ month</span>
+            <span class="prop">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">What's included</div>
+          <ul class="pk-list">
+            <li><strong>Search/SEO + AI answers ($500)</strong> - Monthly AI-question tracking + one refreshed answer page</li>
+            <li><strong>Reviews ($500)</strong> - Review requests, monitoring, replies to all reviews &amp; monthly recap</li>
+            <li><strong>Websites ($500)</strong> - Layout &amp; copy updates, weekly blog post, on-page SEO basics &amp; form checks</li>
+          </ul>
+          <p class="pk-note">Built to compound month over month so leads keep coming even without paid ad spend.</p>
+          <a class="btn" href="contact.html">Ask about this package</a>
+        </article>
+
+        <article class="pk-card accent-slate" data-tags="regulars social">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 04</span>
+            <span class="pk-badge">Retention</span>
+          </div>
+          <h2>Bring Back Regulars</h2>
+          <p class="pk-best">For restaurants, cafes, salons, and local spots turning past visitors into repeat customers.</p>
+          <div class="pb">
+            <span class="amt">$1,500</span>
+            <span class="per">/ month</span>
+            <span class="prop">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">What's included</div>
+          <ul class="pk-list">
+            <li><strong>Social media ($500)</strong> - 12 to 15 posts/mo + daily account &amp; inbox management</li>
+            <li><strong>Email &amp; newsletters ($500)</strong> - Two branded campaigns/mo + an automated email sequence</li>
+            <li><strong>Reviews ($500)</strong> - Review requests, monitoring, replies &amp; monthly recap</li>
+          </ul>
+          <p class="pk-note">Need fresh monthly photography and reels? Add our on-location Content shoot ($1,000/mo).</p>
+          <a class="btn" href="contact.html">Ask about this package</a>
+        </article>
+
+        <article class="pk-card accent-mustard" data-tags="leads social">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 05</span>
+            <span class="pk-badge">Growth</span>
+          </div>
+          <h2>Growth Engine</h2>
+          <p class="pk-best">For pairing real on-location creative with paid reach and a website built to convert.</p>
+          <div class="pb">
+            <span class="amt">$2,500</span>
+            <span class="per">/ month</span>
+            <span class="prop">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">What's included</div>
+          <ul class="pk-list">
+            <li><strong>Content ($1,000)</strong> - Monthly 3-hour photo &amp; video shoot, edited photos &amp; reels</li>
+            <li><strong>Social media ($500)</strong> - 12 to 15 posts/mo across FB, IG, TikTok &amp; YouTube</li>
+            <li><strong>Paid ads ($500)</strong> - Google or Meta campaign management &amp; ROI tracking</li>
+            <li><strong>Websites ($500)</strong> - Content updates, weekly blog post, on-page SEO &amp; form checks</li>
+          </ul>
+          <p class="pk-note">Ad spend paid directly to Google or Meta. Bundle savings confirmed in your final quote.</p>
+          <a class="btn" href="contact.html">Ask about this package</a>
+        </article>
+
+        <article class="pk-card featured" data-tags="full leads social search regulars">
+          <div class="pk-top">
+            <span class="pk-num">PACKAGE 06</span>
+            <span class="pk-badge">All 7 services</span>
+          </div>
+          <h2>Full-Service Marketing Team</h2>
+          <p class="pk-best">Hand your entire marketing operation to one always-on Sacramento team.</p>
+          <div class="pb">
+            <span class="amt">$4,000</span>
+            <span class="per">/ month</span>
+            <span class="prop inv">Proposed</span>
+          </div>
+          <div class="pk-inc-lbl">Everything included</div>
+          <ul class="pk-list">
+            <li><strong>Content + Social media</strong> - Monthly 3-hour shoot, reels, 12-15 posts/mo &amp; inbox management</li>
+            <li><strong>Websites + Search/SEO + AI answers</strong> - Ongoing site updates, weekly blog &amp; AI search visibility</li>
+            <li><strong>Paid ads + Email + Reviews</strong> - Google/Meta ads, 2 newsletters/mo, automations &amp; full review care</li>
+          </ul>
+          <p class="pk-note">Your full marketing ops team with one weekly rhythm and clear reporting. Ad spend separate.</p>
+          <a class="btn red" href="contact.html">Book a Full-Service call</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="pk-custom">
+      <div>
+        <div class="eb">Custom mix</div>
+        <h2>Want to start with just one service<span class="sq"></span></h2>
+        <p>No problem. Every package above can be adjusted, or you can start with a single service at $500/mo (or $1,000/mo for monthly on-location photo &amp; video) and add more when you're ready.</p>
+      </div>
+      <div class="pk-custom-right">
+        <div class="pk-custom-btns">
+          <a class="btn red" href="contact.html">Request a custom quote</a>
+          <a class="btn ghost" href="tel:+19166074190">Call (916) 607-4190</a>
+        </div>
+        <p class="pk-custom-fine">Month-to-month clarity. All prices shown are proposed rates for review; final scope and any bundle savings are confirmed on your call.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <img src="assets/marks/hyperpixel-A-primary-reverse.svg" alt="hyperpixel.">
+    <div class="mono">2 Scripps Drive, Suite 205<br>Sacramento, CA 95825<br>(916) 607-4190<br>hyperpixelca@gmail.com<br><a href="questions.html" style="color:inherit;text-decoration:underline">Questions</a></div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var pills = document.querySelectorAll('.pk-pill');
+  var cards = document.querySelectorAll('.pk-card');
+  pills.forEach(function(pill){
+    pill.addEventListener('click', function(){
+      pills.forEach(function(p){ p.classList.remove('on'); });
+      pill.classList.add('on');
+      var f = pill.getAttribute('data-filter');
+      cards.forEach(function(card){
+        if (f === 'all') {
+          card.classList.remove('dim');
+        } else {
+          var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+          card.classList.toggle('dim', tags.indexOf(f) === -1);
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

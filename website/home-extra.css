@@ -31,7 +31,7 @@
 /* homepage AI check feature */
 .aif{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:96px 72px;border-top:2px solid #161616;background:#F0ECE1}
 .aif h2{font-size:64px;letter-spacing:-.035em;line-height:1;margin-bottom:22px;max-width:620px}
-.aif-l p{font-size:19px;line-height:1.5;color:#536372;max-width:540px;margin-bottom:32px}
+.aif-l p{font-size:19px;line-height:1.5;color:#536372;max-width:540px;margin-top:16px}
 .aif .mono-l{font-family:'SM',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#B23A2C;margin-bottom:18px}
 .aif-b{display:block;border:2px solid #161616;background:#F7F4EC;padding:28px 30px;text-decoration:none;color:#161616}
 .aif-h{display:flex;justify-content:space-between;align-items:start;gap:16px;padding-bottom:16px;border-bottom:2px solid #161616;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.1}
@@ -44,7 +44,7 @@
 @media (max-width:760px){.aif{grid-template-columns:minmax(0,1fr);gap:36px;padding:56px 20px}.aif>*{min-width:0}.aif h2{font-size:40px}.aif-l p{font-size:17px}.aif-b{padding:22px 20px}.aif-h{font-size:18px}.aif-r{font-size:16px}}
 
 /* homepage featured package in What we run */
-.fpk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.15fr) minmax(0,.8fr);background:#161616;color:#F0ECE1;border-top:8px solid #B23A2C;margin-bottom:56px}
+.fpk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.15fr) minmax(0,.8fr);background:#161616;color:#F0ECE1;border-top:8px solid #B23A2C;margin-top:56px;scroll-margin-top:24px}
 .fpk-main,.fpk-inc,.fpk-buy{padding:44px 40px}
 .fpk-inc{border-left:1.5px solid #3a3a3a}
 .fpk-buy{background:#E7E1D2;color:#161616;display:flex;flex-direction:column;justify-content:center}
@@ -72,7 +72,7 @@
  .fpk-all{grid-column:2;justify-self:center;margin-top:8px}
 }
 @media (max-width:760px){
- .fpk{grid-template-columns:minmax(0,1fr);margin-bottom:32px}
+ .fpk{grid-template-columns:minmax(0,1fr);margin-top:16px}
  .fpk-main{padding:26px 22px 22px}
  .fpk-inc{border-left:0;padding:0 22px 26px}
  .fpk-buy{padding:24px 22px 18px}
@@ -83,5 +83,4 @@
  .fpk-inc li:before{top:17px}
  .fpk-price{font-size:48px}
  .fpk-prop{margin:12px 0 20px}
- .fpk+.row{border-top:2px solid var(--ink)}
 }

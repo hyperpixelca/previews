@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="common.css">
 <link rel="stylesheet" href="pages.css">
 <link rel="stylesheet" href="preview.css?v=700">
-<script src="preview.js?v=702"></script>
+<script src="preview.js?v=703"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -332,7 +332,7 @@
   var SVC={content:'Photo & Video',social:'Social Media',web:'Websites',email:'Email',ads:'Paid Ads',reviews:'Reviews',seo:'SEO & AI Search'};
   var qs=new URLSearchParams(location.search);
   var want=(qs.get('svc')||qs.get('service')||'').split(',');
-  ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){var el=document.getElementById('f-'+k.replace('_','-'));if(el&&qs.get(k))el.value=qs.get(k);});
+  ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){var el=document.getElementById('f-'+k.replace('_','-'));var v=(window.hypxUtm||{})[k]||qs.get(k);if(el&&v)el.value=v;});
   document.querySelectorAll('.ch-chip').forEach(function(c){
     want.forEach(function(k){ if(SVC[k] && c.textContent.trim()===SVC[k]) c.classList.add('on'); });
   });

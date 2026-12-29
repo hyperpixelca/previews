@@ -238,6 +238,7 @@
           <textarea id="f-msg" name="message" rows="3" placeholder="Tell us a little about your goals or best time to call."></textarea>
         </div>
 
+        <input type="hidden" id="f-utm-source" name="utm_source"><input type="hidden" id="f-utm-medium" name="utm_medium"><input type="hidden" id="f-utm-campaign" name="utm_campaign"><input type="hidden" id="f-utm-content" name="utm_content">
         <button class="btn red ch-submit" type="submit">Request my call</button>
         <p class="ch-trust">You'll hear back from Jack or Joe within one business day. Spam protection and instant alerts built in.</p>
 
@@ -329,7 +330,9 @@
 
   // Preselect a service chip from ?svc= (Services page links)
   var SVC={content:'Photo & Video',social:'Social Media',web:'Websites',email:'Email',ads:'Paid Ads',reviews:'Reviews',seo:'SEO & AI Search'};
-  var want=(new URLSearchParams(location.search).get('svc')||'').split(',');
+  var qs=new URLSearchParams(location.search);
+  var want=(qs.get('svc')||qs.get('service')||'').split(',');
+  ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){var el=document.getElementById('f-'+k.replace('_','-'));if(el&&qs.get(k))el.value=qs.get(k);});
   document.querySelectorAll('.ch-chip').forEach(function(c){
     want.forEach(function(k){ if(SVC[k] && c.textContent.trim()===SVC[k]) c.classList.add('on'); });
   });

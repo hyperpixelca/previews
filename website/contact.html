@@ -326,6 +326,13 @@
     });
   }
 
+
+  // Preselect a service chip from ?svc= (Services page links)
+  var SVC={content:'Photo & Video',social:'Social Media',web:'Websites',email:'Email',ads:'Paid Ads',reviews:'Reviews',seo:'SEO & AI Search'};
+  var want=(new URLSearchParams(location.search).get('svc')||'').split(',');
+  document.querySelectorAll('.ch-chip').forEach(function(c){
+    want.forEach(function(k){ if(SVC[k] && c.textContent.trim()===SVC[k]) c.classList.add('on'); });
+  });
   document.querySelectorAll('.ch-chip').forEach(function(chip){
     chip.addEventListener('click', function(){
       chip.classList.toggle('on');

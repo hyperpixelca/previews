@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Website updates | Hyper Pixel</title><link rel="stylesheet" href="portal.css"></head><body data-s="start">
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="M20 11l-8 8a5 5 0 01-7-7l8-8a3.5 3.5 0 015 5l-8 8a2 2 0 01-3-3l7-7"/></symbol>
+<symbol id="rt" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="lt" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="msg" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol><symbol id="pen" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16zM14 6l4 4"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v4h16v-4"/></symbol><symbol id="play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M10 9l5 3-5 3z"/></symbol></defs></svg>
+<div class="app">
+<header class="top"><img src="assets/hyperpixel-A-primary-color.svg" alt="hyperpixel."><span class="name">TCRA website</span><span class="sp"></span><span class="tag mono">Sample</span><span class="who" aria-label="Vicki">V</span></header>
+<main><div class="side">
+<section class="pane" data-p="start">
+ <h1>Hi Vicki<span class="sq"></span></h1>
+ <div class="jobs"><button class="job" data-go="pres"><span class="ic"><svg class="i"><use href="#pen"/></svg></span>President's message</button><button class="job" data-go="event"><span class="ic"><svg class="i"><use href="#cal"/></svg></span>Add an event</button><button class="job" data-soon="1"><span class="ic"><svg class="i"><use href="#doc"/></svg></span>Post a document</button><button class="job" data-soon="1"><span class="ic"><svg class="i"><use href="#img"/></svg></span>Add photos</button><button class="job wide" data-go="sem"><span class="ic"><svg class="i"><use href="#play"/></svg></span>Add a seminar</button></div>
+ <div class="ask"><textarea id="req" aria-label="Your request" placeholder="Or just tell us what to change"></textarea>
+  <div class="askbar"><button class="attach"><svg class="i"><use href="#clip"/></svg>Attach</button><button class="btn sm" id="go" disabled>Next</button></div></div>
+ <div class="recent"><span class="mono">Recent</span>
+  <div class="r"><div><b>Board minutes</b><small>Yesterday</small></div><button class="link">Undo</button></div>
+  <div class="r"><div><b>12 photos added</b><small>Last week</small></div><button class="link">Undo</button></div></div>
+</section>
+
+<section class="pane" data-p="event">
+ <div class="row"><button class="back" data-go="start"><svg class="i"><use href="#lt"/></svg>Back</button><button class="alt" data-go="flyer"><svg class="i"><use href="#up"/></svg>Fill from flyer</button></div>
+ <h1>New event<span class="sq"></span></h1>
+ <div class="fields">
+  <label class="w">Title<input data-k="title" placeholder="Event name"></label>
+  <label class="w">Date<input data-k="date" placeholder="Pick a date"></label>
+  <label>Time<input data-k="time" placeholder="Pick a time"></label>
+  <div><span class="lab">Time zone</span><div class="seg" id="tz"><button aria-pressed="true">Central</button><button aria-pressed="false">Eastern</button></div></div>
+  <label class="w">Place<input data-k="place" placeholder="Venue or Zoom"></label>
+  <label class="w">Registration link <span class="opt">(optional)</span><input data-k="link" placeholder="Paste link"></label>
+  <div class="w"><span class="lab">Image <span class="opt">(optional)</span></span><button class="upl" id="upl"><svg class="i"><use href="#img"/></svg>Add image</button><div class="files" id="hasimg" style="padding:5px 0 0"><span class="chip"><span class="thumb"></span>spring-mixer.png</span></div></div>
+ </div>
+ <div class="actions"><button class="btn red pub" data-go="live">Publish</button><button class="btn ghost edit">Edit</button></div>
+</section>
+
+<section class="pane" data-p="pres">
+ <button class="back" data-go="start"><svg class="i"><use href="#lt"/></svg>Back</button>
+ <h1>President's message<span class="sq"></span></h1>
+ <div class="fields">
+  <div class="w photo"><img src="assets/president.jpg" alt=""><button class="link">Change photo</button></div>
+  <label class="w">Name<input data-m="name" value="Valerie Gilliam, CRR, RPR"></label>
+  <label class="w">Role<input data-m="role" value="2026-2027 TCRA President"></label>
+  <label class="w">Message<textarea data-m="msg" rows="10"></textarea></label>
+ </div>
+ <div class="actions"><button class="btn red pub" data-go="live">Publish</button><button class="btn ghost edit">Edit</button></div>
+</section>
+
+<section class="pane" data-p="sem">
+ <div class="row"><button class="back" data-go="start"><svg class="i"><use href="#lt"/></svg>Back</button><span class="mono stepn">1 of 2</span></div>
+ <h1>New seminar<span class="sq"></span></h1>
+ <div class="fields">
+  <label class="w">Title<input data-q="title"></label>
+  <label class="w">Description<textarea data-q="desc" rows="4"></textarea></label>
+  <label class="w">Vimeo link<input data-q="vimeo"></label>
+  <label>CEUs<input data-q="ceu"></label>
+ </div>
+ <div class="actions"><button class="btn" data-go="sem-test">Next</button></div>
+</section>
+<section class="pane" data-p="sem-test">
+ <div class="row"><button class="back" data-go="sem"><svg class="i"><use href="#lt"/></svg>Back</button><span class="mono stepn">2 of 2</span></div>
+ <h1>Test and price<span class="sq"></span></h1>
+ <div class="fields">
+  <label>Member price<input data-q="price"></label>
+  <label>Nonmember price<input data-q="price2"></label>
+  <div class="w"><span class="lab">Quiz questions</span><div class="quizf"><svg class="i"><use href="#doc"/></svg><div><b>quiz-questions.docx</b><small>10 questions found</small></div><button class="link">Replace</button></div></div>
+  <div class="w qprev"><b>1. What score passes this quiz?</b><span class="ans"><svg class="i"><use href="#ok"/></svg>70%</span><span>50%</span><span>100%</span><button class="link">See all 10</button></div>
+ </div>
+ <div class="actions"><button class="btn red" data-go="sem-sent">Send for review</button></div>
+</section>
+<section class="pane" data-p="sem-sent">
+ <div class="done-ic"><svg class="i"><use href="#ok"/></svg></div>
+ <h1>Sent for review<span class="sq"></span></h1>
+ <p class="lead">Hyper Pixel will check it before it goes live.</p>
+ <ul class="checks"><li class="d">Seminar page</li><li class="d">CEU Webinars list</li><li>Checkout</li><li>Quiz and certificate</li></ul>
+ <div class="actions"><button class="btn" data-go="start">New update</button></div>
+</section>
+<section class="pane" data-p="live">
+ <div class="done-ic"><svg class="i"><use href="#ok"/></svg></div>
+ <h1>It's live<span class="sq"></span></h1>
+ <p class="lead" id="livetxt"></p>
+ <button class="link" style="align-self:flex-start">View page</button>
+ <div class="actions"><button class="btn" data-go="start">New update</button><button class="btn ghost" id="undo">Undo</button></div>
+</section>
+</div>
+
+<section class="view">
+ <div class="bar"><span class="mono" id="pgname"></span><span class="st mono" id="st"></span></div>
+ <div class="tools"><div class="seg" id="ba"><button>Before</button><button aria-pressed="true">After</button></div><div class="seg" id="sv"><button aria-pressed="true">Page</button><button>List</button></div><div class="seg dev" id="dev"><button aria-pressed="true">Desktop</button><button>Phone</button></div></div>
+ <div class="canvas"><div class="site" id="site">
+  <div class="nav"><span>About</span><span>Events</span><span>CEU Webinars</span><span>Reasons To Join</span><span>Resources</span><span>Student Corner</span><span>Contact TCRA</span></div>
+  <div class="hd"><img src="assets/tcra-logo.png" alt="TCRA"><div><b>TCRA</b><small>Tennessee Court Reporters Association</small></div><span class="pill">JOIN TCRA</span></div>
+  <div id="home"><div class="hero"><b>Tennessee Court Reporters Association</b><span class="pill">FIND A REPORTER</span><span class="pill">FIND A CART/CAPTIONER</span></div>
+   <div class="home"><div class="pm" id="pm"><div class="pmh"><img src="assets/president.jpg" alt="Valerie Gilliam"><h2>President's Message<br>By <span data-n="name"></span><br><span data-n="role"></span></h2></div><p data-n="msg"></p></div>
+   <aside class="cu"><h4>Coming Up</h4><div class="ci"><i>JAN<b>14</b></i>Board Meeting</div><div class="ci"><i>MAY<b>7</b></i>2027 Annual Convention</div></aside></div></div>
+  <div class="pg" id="semv">
+  <div id="semp"><h2 data-r="title"></h2><p class="ceu"><span data-r="ceu"></span> CEUs</p><p class="desc" data-r="desc"></p>
+   <div class="vid"><i></i><span>vimeo</span></div>
+   <div class="test"><h3>Ready to Take the Test?</h3><b>Member Price: <span data-r="price"></span> &nbsp;&#183;&nbsp; Nonmember Price: <span data-r="price2"></span></b><span class="buy">Purchase Test Access</span></div></div>
+  <div id="seml"><h2>CEU Webinars</h2>
+   <div class="li mark"><h3><span data-r="title" style="text-transform:uppercase"></span> <span data-r="ceu"></span> CEUs</h3><span class="pill">VIEW SEMINAR</span></div>
+   <div class="li"><h3>NCRA BOOTCAMP RECAP SEMINAR (2025) 0.15 CEUs</h3><span class="pill">NCRA BOOTCAMP SEMINAR</span></div>
+   <div class="li"><h3>THE TRIAL THAT BROUGHT DOWN AN ICON (2026) 1.0 CEU</h3><span class="pill">HOFFA TRIAL SEMINAR</span></div></div>
+ </div>
+ <div class="pg" id="events"><h2>Upcoming Events</h2>
+   <article class="ev new" id="newev"><div class="date" id="dt"><span id="mon">MAR</span><b id="day">13</b></div><div class="flyer" id="fl"><small>TCRA</small><b>Spring Member Mixer</b><span>Sat, Mar 13, 2027<br>6:00 PM</span></div>
+    <div><h3 data-o="title"></h3><p><span data-o="date"></span> at <span data-o="time"></span> <span id="tzo">Central</span><br><span data-o="place"></span></p><span class="pill" id="reg">REGISTER</span></div></article>
+   <article class="ev"><div class="date">APR<b>17</b></div><div><h3>Sample Networking Lunch</h3><p>Sat, Apr 17, 2027 at 12:00 PM Central</p></div></article>
+   <article class="ev"><div class="date">JUN<b>12</b></div><div><h3>Sample Summer Social</h3><p>Sat, Jun 12, 2027 at 5:00 PM Central</p></div></article>
+  </div></div></div>
+</section></main>
+<nav class="switcher"><span class="mono">Mockup</span></nav>
+</div><script src="portal.js"></script></body></html>

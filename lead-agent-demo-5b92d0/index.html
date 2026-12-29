@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>AI lead agent demo | Hyper Pixel</title><link rel="stylesheet" href="demo.css"></head>
+<title>AI lead agent demo | Hyper Pixel</title><link rel="stylesheet" href="demo.css?v=2"></head>
 <body data-state="ready"><div class="app">
 <header class="top"><img src="assets/hyperpixel-A-primary-color.svg" alt="hyperpixel."><span class="name">AI lead agent demo</span><span class="sp"></span><span class="tag mono">Sample data</span><button class="btn ghost sm" data-action="reset">Start over</button></header>
 <section class="intro"><h1>From quote request to ready <span style="white-space:nowrap">reply<span class="sq"></span></span></h1><p>Rosa is out with her crew. The agent sorts each request and prepares a reply for approval.</p></section>
@@ -18,7 +18,7 @@
  </section>
  <section class="col mid"><div class="colhead"><span class="mono">02</span><h2>Agent does the legwork</h2></div>
   <div class="agent">
-   <div class="clock"><div><span class="mono">Sample time, sped up</span><output data-f="clock">0:00</output></div><span class="status mono" data-f="status" aria-live="polite"></span></div>
+   <div class="clock"><div><span class="mono">Sample time</span><output data-f="clock">0:00</output></div><span class="status mono" data-f="status" aria-live="polite"></span></div>
    <ol class="steps" data-f="steps"></ol>
    <div class="more" data-show="more"><span class="mono">More from the research</span><ul data-f="more"></ul></div>
    <div class="notice" data-f="notice" role="status"><b></b><span></span></div>
@@ -30,13 +30,14 @@
   <div class="phone"><div class="ph-top">New leads<span class="mono">Owner view</span></div>
    <div class="ph-body">
     <div class="empty" data-f="empty"><img src="assets/hyperpixel-A-atom-nodisc-color.svg" alt=""><b></b><p></p></div>
-    <div class="lead" data-show="result"><div class="lrow"><span class="prio mono">High priority</span><span class="src" data-f="source"></span></div><h3 data-f="headline"></h3><p data-f="summary"></p></div>
+    <div class="lead" data-show="result"><div class="lrow"><span class="prio mono">High priority</span><button class="src" data-f="source" data-action="site"></button></div><h3 data-f="headline"></h3><p data-f="summary"></p></div>
     <div class="find" data-show="result"><span class="mono">What the agent found on their site</span><b data-f="finding"></b></div>
     <div class="draft" data-show="result"><div class="drow"><span class="mono" data-f="draftlabel"></span><span class="mono cue">Scroll for more</span></div><p data-f="draft" tabindex="0"></p></div>
    </div>
-   <div class="ph-foot" data-show="result"><button class="btn red full" data-action="approve" data-show="approve">Approve and send</button><div class="sent" data-show="sent"><b>Reply sent</b>In the live version, this goes to the demo inbox.</div></div>
+   <div class="ph-foot" data-show="result"><button class="btn red full" data-action="approve" data-show="approve">Approve and send</button><div class="sent" data-show="sent"><b>Reply sent</b>This is a sample. No email went out.</div></div>
    <details class="aside" data-show="aside"><summary>Set aside (1)</summary><p><b data-f="spamco"></b><br><span data-f="spamReason"></span> Kept for review.</p></details>
   </div></section>
 </main>
 </div>
-<script src="sample-data.js"></script><script src="preview.js"></script></body></html>
+<dialog id="site" aria-labelledby="siteh"><div class="sbar"><span class="mono">callowmere.example</span><button class="btn ghost sm" data-action="close">Close</button></div><div class="sbody"></div></dialog>
+<script src="sample-data.js?v=2"></script><script src="demo.js"></script></body></html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>AI lead agent demo | Hyper Pixel</title><link rel="stylesheet" href="demo.css"></head>
+<body data-state="ready"><div class="app">
+<header class="top"><img src="assets/hyperpixel-A-primary-color.svg" alt="hyperpixel."><span class="name">AI lead agent demo</span><span class="sp"></span><span class="tag mono">Sample data</span><button class="btn ghost sm" data-action="reset">Start over</button></header>
+<section class="intro"><h1>From quote request to ready <span style="white-space:nowrap">reply<span class="sq"></span></span></h1><p>Rosa is out with her crew. The agent sorts each request and prepares a reply for approval.</p></section>
+<main class="stage">
+ <section class="col left"><div class="colhead"><span class="mono">01</span><h2>Customer sends a request</h2></div>
+  <div class="picks"><button class="pick" data-pick="spam">Sales pitch<small>Should be set aside</small></button><button class="pick" data-pick="good">Property manager<small>Should be a strong lead</small></button></div>
+  <div class="site"><div class="site-bar"><img src="assets/sample-logo.svg" alt=""><b data-f="business"></b><span data-f="area"></span></div>
+   <form class="form" onsubmit="return false"><h3>Request a quote</h3>
+    <div class="two"><label>Name<input readonly name="name"></label><label>Phone<input readonly name="phone"></label></div>
+    <label>Email<input readonly name="email"></label>
+    <div class="two wide"><label>Company<input readonly name="company"></label><label>Website<input readonly name="website"></label></div>
+    <div class="two"><label>Location<input readonly name="location"></label><label>Service<input readonly name="service"></label></div>
+    <label class="grow">How can we help?<textarea readonly name="message"></textarea></label>
+    <button class="submit" data-action="submit">Send request</button></form></div>
+ </section>
+ <section class="col mid"><div class="colhead"><span class="mono">02</span><h2>Agent does the legwork</h2></div>
+  <div class="agent">
+   <div class="clock"><div><span class="mono">Sample time, sped up</span><output data-f="clock">0:00</output></div><span class="status mono" data-f="status" aria-live="polite"></span></div>
+   <ol class="steps" data-f="steps"></ol>
+   <div class="more" data-show="more"><span class="mono">More from the research</span><ul data-f="more"></ul></div>
+   <div class="notice" data-f="notice" role="status"><b></b><span></span></div>
+   <div class="rules"><ul><li>Replies send only after the owner approves.</li><li>The agent can't delete a lead.</li></ul>
+    <button class="btn ghost sm" data-action="try-delete">Try to delete this lead</button>
+    <button class="btn red sm" data-action="reset" data-show="error">Start over</button></div>
+  </div></section>
+ <section class="col owner"><div class="colhead"><span class="mono">03</span><h2>Owner approves</h2><span class="ctx">On their phone</span></div>
+  <div class="phone"><div class="ph-top">New leads<span class="mono">Owner view</span></div>
+   <div class="ph-body">
+    <div class="empty" data-f="empty"><img src="assets/hyperpixel-A-atom-nodisc-color.svg" alt=""><b></b><p></p></div>
+    <div class="lead" data-show="result"><div class="lrow"><span class="prio mono">High priority</span><span class="src" data-f="source"></span></div><h3 data-f="headline"></h3><p data-f="summary"></p></div>
+    <div class="find" data-show="result"><span class="mono">What the agent found on their site</span><b data-f="finding"></b></div>
+    <div class="draft" data-show="result"><div class="drow"><span class="mono" data-f="draftlabel"></span><span class="mono cue">Scroll for more</span></div><p data-f="draft" tabindex="0"></p></div>
+   </div>
+   <div class="ph-foot" data-show="result"><button class="btn red full" data-action="approve" data-show="approve">Approve and send</button><div class="sent" data-show="sent"><b>Reply sent</b>In the live version, this goes to the demo inbox.</div></div>
+   <details class="aside" data-show="aside"><summary>Set aside (1)</summary><p><b data-f="spamco"></b><br><span data-f="spamReason"></span> Kept for review.</p></details>
+  </div></section>
+</main>
+</div>
+<script src="sample-data.js"></script><script src="preview.js"></script></body></html>

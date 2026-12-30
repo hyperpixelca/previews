@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T07:01:29-08:00",
- "generatedAtLabel": "Wed Dec 30, 2026 7:01 AM PT",
+ "generatedAt": "2026-12-30T15:56:15-08:00",
+ "generatedAtLabel": "Wed Dec 30, 2026 3:56 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 25,
+ "rawRows": 22,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -16,50 +16,19 @@
    "furthest": "2027-01-06"
   },
   "East Lawn": {
-   "total": 7,
+   "total": 6,
    "video": 0,
-   "nonvideo": 7,
+   "nonvideo": 6,
    "furthest": "2027-01-14"
   },
   "SactoMoFo": {
-   "total": 2,
+   "total": 1,
    "video": 0,
-   "nonvideo": 2,
+   "nonvideo": 1,
    "furthest": "2026-12-31"
   }
  },
  "posts": [
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-30T08:00",
-   "date": "2026-12-30",
-   "time": "8:00 AM",
-   "platforms": [
-    "GBP"
-   ],
-   "video": false,
-   "caption": "Planning a company picnic in Sacramento? Company picnic food truck catering brings fresh, made-to-order meals from local food trucks to your office lawn, parking lot, or a nearby park.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1798477135913-7BoWRZw2M.jpg",
-   "images": 1,
-   "kind": "single",
-   "rows": 1
-  },
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-30T13:00",
-   "date": "2026-12-30",
-   "time": "1:00 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Planning ahead can ease later decisions and give your family peace of mind.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1795800534920-ibYmweExP.webp",
-   "images": 3,
-   "kind": "carousel",
-   "rows": 2
-  },
   {
    "client": "SactoMoFo",
    "datetime": "2026-12-31T12:00",

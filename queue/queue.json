@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T06:59:10-08:00",
- "generatedAtLabel": "Tue Dec 29, 2026 6:59 AM PT",
+ "generatedAt": "2026-12-29T16:00:58-08:00",
+ "generatedAtLabel": "Tue Dec 29, 2026 4:00 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 31,
+ "rawRows": 27,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -16,51 +16,19 @@
    "furthest": "2027-01-06"
   },
   "East Lawn": {
-   "total": 8,
-   "video": 1,
+   "total": 7,
+   "video": 0,
    "nonvideo": 7,
    "furthest": "2027-01-14"
   },
   "SactoMoFo": {
-   "total": 2,
+   "total": 1,
    "video": 0,
-   "nonvideo": 2,
+   "nonvideo": 1,
    "furthest": "2026-12-31"
   }
  },
  "posts": [
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-29T09:00",
-   "date": "2026-12-29",
-   "time": "9:00 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "A great catered event gives every guest options, and that is exactly what SactoMoFo brings to the table.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451143498-89TNY5kUX.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
-  {
-   "client": "East Lawn",
-   "datetime": "2026-12-29T10:30",
-   "date": "2026-12-29",
-   "time": "10:30 AM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": true,
-   "caption": "Walking in to see a loved one for the first time is deeply personal, and thoughtful details can bring real comfort. At East Lawn, we honor all cultures, rites, and traditions so every family feels truly welcomed and at ease.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/ae95b210-8ef8-484d-b4f6-24abe5a0193e.png",
-   "images": 0,
-   "kind": "video",
-   "rows": 2
-  },
   {
    "client": "Bella Bru",
    "datetime": "2026-12-29T17:30",

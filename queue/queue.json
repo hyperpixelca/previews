@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T07:08:08-08:00",
- "generatedAtLabel": "Thu Dec 31, 2026 7:08 AM PT",
+ "generatedAt": "2026-12-31T15:53:45-08:00",
+ "generatedAtLabel": "Thu Dec 31, 2026 3:53 PM PT",
  "source": "SocialPilot QueuedPosts",
- "rawRows": 22,
+ "rawRows": 20,
  "clients": [
   "Bella Bru",
   "East Lawn",
@@ -22,29 +22,13 @@
    "furthest": "2027-01-14"
   },
   "SactoMoFo": {
-   "total": 1,
+   "total": 0,
    "video": 0,
-   "nonvideo": 1,
-   "furthest": "2026-12-31"
+   "nonvideo": 0,
+   "furthest": null
   }
  },
  "posts": [
-  {
-   "client": "SactoMoFo",
-   "datetime": "2026-12-31T12:00",
-   "date": "2026-12-31",
-   "time": "12:00 PM",
-   "platforms": [
-    "FB",
-    "IG"
-   ],
-   "video": false,
-   "caption": "Happy guests, good company and plenty of choices. That is what catering with SactoMoFo looks like.",
-   "thumb": "https://sp-production-image.s3.amazonaws.com/1462969/1797451146589-iOCsg9qtc.jpg",
-   "images": 4,
-   "kind": "carousel",
-   "rows": 2
-  },
   {
    "client": "East Lawn",
    "datetime": "2027-01-02T17:00",
